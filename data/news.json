@@ -1,6 +1,231 @@
 {
-  "updatedAt": "2026-11-29T19:19:53.283226+00:00",
+  "updatedAt": "2026-11-30T01:57:22.825500+00:00",
   "articles": [
+    {
+      "title": "Historisk högerseger i Spaniens parlamentsval",
+      "description": "Det blir ett regeringsskifte i Spanien och högerledaren Alberto Núñez Feijóo från Partido Popular tar över som premiärminister, efter att socialdemokraten Pedro Sánchez suttit åtta år vid makten. \"I dag har Spanien talat med tydlig röst”, sa högerledaren i segertalet. Men Partido Popular måste ta stöd av högernationalistiska Vox – ett historiskt skifte. Retoriken har hårdnat, bland annat mot migrationen. \"Uppdraget är slutfört, Sánchez får lämna för vi sparkade ut honom”, ropade Vox partiledare ",
+      "link": "https://www.sverigesradio.se/artikel/9352518",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-30T00:57:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Första snön lägger sig i Göteborg - Göteborgs-Posten",
+      "description": "Första snön lägger sig i Göteborg Göteborgs-Posten",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWI2M3hSS3pwVTVIMmxCSEM2dUcxRWVtbUpPLXBYM21ZVExtTGVrZW5zWHZJSHJSWFJFY3gtNnVvMzNZQTd3VlNnVy15R3Y5b1FNWktpcWE2dlNuaTR0b2owYzZaNEFoeTFCZ2R3VlVTcDVRTWdQSUV3d1hfTVo0bEtkRk16eVppcWJBT2wxVlJHckxwM0tMbldzZjFVMnptQVFPV3puSUE?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-30T00:07:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Martin Ådahl (C) tänker rösta rött till Kristersson (M)",
+      "description": "Under söndagen beslutade Centerpartiets förtroenderåd att partiet ska rösta ja till Ulf Kristersson under måndagens statsministeromröstning. Centerpartiets ekonomisk-politiska talesperson Martin Ådahl tänker dock rösta nej till Ulf Kristersson under måndagen. ”Det starka mandatet som jag vet att jag har från mina väljare – att stå upp för de här principerna, att det ändå i det här särskilda fallet får gå först”, säger Martin Ådahl i SVT:s Agenda under söndagskvällen.",
+      "link": "https://www.sverigesradio.se/artikel/9352512",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-29T23:58:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Sirius kan ta första guldet – fans tar tåget till Göteborg - Sveriges Radio",
+      "description": "Sirius kan ta första guldet – fans tar tåget till Göteborg Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjBlMlkzV0JYS05wUF9yR2pOU1NTRXc4WVFuZXNJRzE2eC1LRWlRMDU1VmRid094d0lvZThRMHpRZmZGS09CajY3WHFJVTZ6dktoRVQwRXVVNV83Vjd1bzdZWEdVZDd4Q1FmYjZqbTZmRE9WRlpqZHFoSkktbHdSYWdhMnc0Y3AxNkpVZ19jTQ?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T23:44:57+00:00",
+      "impact": true
+    },
+    {
+      "title": "Damberg (S): C:s linje om SD är ett luftslott",
+      "description": "Mikael Damberg (S) vill pressa den nya regeringen i riksdagen och kallar Centerpartiets bild av samarbetets oberoende från Sverigedemokraterna för ett ”luftslott”. Tidigare under söndagen beslutade Centerpartiets förtroenderåd att man kommer rösta ja till Ulf Kristersson (M), under måndagens statsministeromröstning i riksdagen. ”Det är uppenbart att Centerpartiets partiledning har drivit igenom ett beslut som är väldigt kontroversiellt inom Centerpartiet”, säger Mikael Damberg.",
+      "link": "https://www.sverigesradio.se/artikel/9352511",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-29T23:36:00+00:00",
+      "impact": true
+    },
+    {
+      "title": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact - Britannica",
+      "description": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact Britannica",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HNmJ3clJKQTExMFBrYTBIeWM5SkZFd1BiZlJicjhuOEZSa2wwMjlUbU0zX3RfT3hzSDl1QUJSUnBabGRaTHlVaFBBREZnWHkySDJNdVZaS1hRS20zcU9OdDVQVlA0c3A1c0ZNS2g0TkFqdw?oc=5",
+      "source": "Sweden English",
+      "category": "Sweden",
+      "published": "2026-11-29T22:59:37+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Glue Data Catalog now supports built-in lineage for data and AI assets",
+      "description": "AWS Glue Data Catalog (GDC) now captures lineage for your data and AI assets automatically, helping you to see how data moves through your pipelines and understand how datasets and models depend on each other. With this capability, you can evaluate data dependencies to make changes without disrupting production applications, troubleshoot pipeline issues, and trace models back to their training data. Lineage is now built into the catalog and on by default for Amazon SageMaker AI and supported ver",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T22:49:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Certificate Manager announces Essentials and Pro plans",
+      "description": "Today, AWS Certificate Manager (ACM) announces the general availability of ACM plans, Essentials and Pro. ACM plans give central security and platform teams in multi-account AWS environments one view of the certificates across the accounts and Regions in their AWS organization, and let them act on those certificates from one place. Previously, finding or acting on a certificate meant signing in to each account and Region, or building cross-account scripts. To get started, choose a plan from your",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T22:30:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Rödgröna besvikelsen: Försökt få partier att samarbeta",
+      "description": "De rödgröna partiernas besvikelse är total efter C:s högersväng. På vissa håll anklagar man varandra för sammanbrottet. – Jag tror att det finns anledning för alla oss att titta på vad vi hade kunnat göra annorlunda, säger Amanda Lind (MP) i Agenda.",
+      "link": "https://www.svt.se/nyheter/inrikes/rodgrona-besvikelsen-forsokt-fa-partier-att-samarbeta",
+      "source": "SVT Sverige",
+      "category": "Sweden",
+      "published": "2026-11-29T22:27:07+00:00",
+      "impact": false
+    },
+    {
+      "title": "Daniel Alling: Många menar att Sánchez får skylla sig själv",
+      "description": "Spaniens premiärminister Pedro Sánchez utlyste söndagens nyval i Spanien, efter valresultatet slagits fast under söndagskvällen står det klart att han förlorar makten. Sveriges Radios internationella korrespondent Daniel Alling, på plats vid socialistpartiet PSOE:s högkvarter i Madrid, beskriver stämningen som bister efter valförlusten. ”Frågan är om han kan sitta kvar som partiledare”, säger Daniel Alling om Pedro Sánchez framtid.",
+      "link": "https://www.sverigesradio.se/artikel/9352503",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-29T22:18:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C. - PBS",
+      "description": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C. PBS",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjRFaVBwdHljdjkzZHV3Ymc1NnEtRXdEemZqS0hSeFN4czhaaGZwNklZTGduTHZUSjRoX1AwTUZCWXlNNkc4aDNvUHBacGVpSXBIUklxZ1JQbktscnhWd2FCNVRGUFR4SUhHYVVxMTR5YkNYSzEzMWtON1dmZXJ5alJLMXFtVlBBSTJ5cGt5M3pLaHg3MVlpSnFXbXVPMXhiMmVHdmcySmZyVTE0T05JMGhMbW5uWkhYM2c2MGNaWEYtMHE2RWh6ZmpXVdIB0AFBVV95cUxOUjZ3ckc3cFZCbXlTVGNxQXAxODVDR2FOUGZPUWozNGlMMlBEcDVoR1ZFTG5nUmR5NVBJcVdEOWFGRnF3WlpEUERJWlRRUHhxN2E5MlBXVGpDa2lGRnFjQldhR3BPeFliQ3F4eF9QZVBLS0h2N1Jqc0I3amcxclJ0MlN3cUFlWXlhWnZFZzAxb1ktUDRHT2czS2U5NjFYQXFHek5id0VQZE1SZWo4WTNkRUxfSno3X3B4dHRfVk14anktaVdkaWE4OGlqREJ1ZEZs?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-29T21:40:21+00:00",
+      "impact": false
+    },
+    {
+      "title": "Major OPEC+ members end meeting without disclosing 2027 production targets - ABC News - Breaking News, Latest News and Videos",
+      "description": "Major OPEC+ members end meeting without disclosing 2027 production targets ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQk90YkQweXRqZTJsaTV0NGdLMkVraUlmajM1anZwZGYyaU5kUTZiLWRZaExxUk4xNDZlNEV6LTBuWTMxVWw2SVZTemJoeEdfajNnSV9zYlhOMUo4bUZvTUswSFNPcUx3clFOVDltd0U1V1BUMHJyY0w5UjQ0R2pXbEtJTi1GakdXYUtWRy1wRXEwVThJRWQzQ3Y3MjI4aGtWWWRSaGRpWU11Z9IBrwFBVV95cUxOU1l1TGZuU0tzb1pYeDVPclNjcXlWZ2tGYnpiVUFXRUVYV3BBOGNYb0loN2pUcFFpQUQ0ZXdtSlN3X3JVdTZlakEwQUhSRkJNNnlVM1NMaVVxZFNkTzRxY0xoMTlUNGI3a0dwdWZhVTZieERkS0duaXVzZk5WUE5fT2tLcVJnbjdJcEdDMGY3dm5LaEgxQmRCUnlNM1c3b1F4WVh4OERVN1VSZ1Z1NDl3?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-29T21:32:48+00:00",
+      "impact": false
+    },
+    {
+      "title": "Partido Popular utropar sig till segrare i Spanien",
+      "description": "Konservativa Partido Popular utropar sig till segrare i nyvalet i Spanien. När 85% av rösterna är räknade står det klart att det blir en stor vinst för högern och ett regeringsskifte. Partido Popular, PP, blir det största partiet med god marginal och kommer kunna bilda regering med ytterhögerpartiet Vox, berättar vår korrespondent på plats i Madrid, Cecilia Blomberg.",
+      "link": "https://www.sverigesradio.se/artikel/9352497",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-29T21:30:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Niels Paarup-Petersen (C): Därför röstade jag ja",
+      "description": "Om Centerns förtroenderåd röstat nej till en borgerlig regering i dag hade det riskerat ett extraval – och Sverigedemokraterna i regering, menar Niels Paarup-Petersen (C). – Det är det som varit bärande för oss som stöttat det här förslaget, säger han i Agenda.",
+      "link": "https://www.svt.se/nyheter/inrikes/niels-paarup-petersen-c-darfor-rostade-jag-ja",
+      "source": "SVT Sverige",
+      "category": "Sweden",
+      "published": "2026-11-29T21:10:12+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views",
+      "description": "AWS Glue 6.1 is now generally available. It runs your Spark pipelines faster and at lower cost, and adds built-in data lineage, usage tracking with system tables, and improves coverage of incremental refresh for Apache Iceberg materialized views. By default, jobs now run on Graviton-based workers with optimized auto-scaling. Compared with Glue 6.0 on its default x86 workers of the same size, existing pipelines finish up to 35% faster at up to 40% lower cost on Glue 6.1, with no changes to job lo",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T21:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs",
+      "description": "AWS Glue now offers worker types powered by AWS Graviton processors. Compared to x86-based workers, Graviton workers deliver up to 30% faster performance for Apache Spark data integration jobs with a 10% lower price, so you save on every run. These savings come on top of the lower pricing introduced with AWS Glue 6.0. Graviton is available for both general-purpose and memory-optimized workers in every size. You can use them for your full range of workloads, from production ETL pipelines and hour",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T21:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",
+      "description": "Amazon OpenSearch Service now lets you store and search trillion-scale vectors in a single domain, with p90 latency for hot data under 25 ms and recall above 90% for OpenSearch 3.9 and above. With cost-optimized vector storage, Amazon OpenSearch Service lets you run trillion-scale vector workloads at more than 40x lower cost per vector than default settings. Agents run more queries and generate more data with every task they complete. Each conversation, tool result, and piece of retrieved conten",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T20:18:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+      "description": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. Many agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems wit",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T20:05:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Splittrat Centerparti säger ja till Kristersson",
+      "description": "Centerpartiet röstar ja till Ulf Kristersson som statsminister och vill ingå i en borgerlig minoritetsregering där förtroenderådet röstade 36 för och 23 emot. Beskedet välkomnas av de borgerliga partierna som tror att de nu kan bilda en regering, medan de rödgröna kallar det ett svek. Ekots kommentator Fredrik Furtenbach ser en ovanligt djup splittring och pekar på konsekvenser för centerledaren Elisabeth Thand Ringqvist.",
+      "link": "https://www.sverigesradio.se/artikel/9352485",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-29T20:04:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Maktskifte i Spanien – högerledare vinner valet",
+      "description": "Det blir regeringsskifte i Spanien. Konservativa PP blir största parti och premiärminister Pedro Sánchez har erkänt sig besegrad. – Vi har lyckats riva ner muren, säger högerledaren Núñez Feijóo i sitt segertal under valnatten.",
+      "link": "https://www.svt.se/nyheter/utrikes/spanien-gar-mot-regeringsskifte",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-11-29T19:44:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Cecilia Blomberg: ”Ser ut att bli ett regeringsskifte”",
+      "description": "Det ser ut att gå framåt för konservativa Partido Popular och högernationalistiska Vox i det spanska nyvalet. Det enligt sifforna från spanska public service kanalen Rtve , det säger vår sydeuropa-korrespondent på plats, Cecilia Blomberg. ”Det ser ut som att det blir ett regeringsskifte\", säger Cecilia Blomberg.",
+      "link": "https://www.sverigesradio.se/artikel/9352482",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-11-29T19:36:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Wicked-stjärnans favoritkrog i Göteborg: ”Det var tio av tio direkt” - Göteborgs-Posten",
+      "description": "Wicked-stjärnans favoritkrog i Göteborg: ”Det var tio av tio direkt” Göteborgs-Posten",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONVc1N0NsQkEwTUx5X0RHOFRqQlhLanVoaU9icE9wa0NJazA2RkhMdmQ5MmxMQ3ZzN1Y2MjE0RVZyZlJGVHhGdno1UU5EMTF5TXplRGtYbzhMY0dvVjUwT3JFQkhJQnhrVDBCTDYzZ3IzRF93TFBYZG1FOThfb2hoNURQUFlRaExCUE9ocEFBT3dSM0haRnB6VWtjMWlSZmRBRXVLRUVPLVpRWHIzT01CWlROOFgyX3Y0OVhmODluMG11V08wRmwtYmt3?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T19:32:20+00:00",
+      "impact": false
+    },
+    {
+      "title": "Neutrala Schweiz: Ja till vapenexport till krig",
+      "description": "Väljarna i det neutrala Schweiz har röstat ja till lättnader i landets vapenexport, enligt preliminära siffror. Tidigare har landet inte exporterat vapen till länder med inblandning i väpnade konflikter.",
+      "link": "https://www.svt.se/nyheter/utrikes/neutrala-schweiz-ja-till-vapenexport-till-krig",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-11-29T19:29:39+00:00",
+      "impact": false
+    },
+    {
+      "title": "Nyheter från dagen: 29 november",
+      "description": "Här är ett urval av händelserna i Västsverige under söndagen den 29 november.",
+      "link": "https://www.svt.se/nyheter/lokalt/vast/nyheter-fran-dagen-29-november-fp0mop",
+      "source": "SVT Väst",
+      "category": "Local",
+      "published": "2026-11-29T19:26:18+00:00",
+      "impact": false
+    },
+    {
+      "title": "Hans första mål i allsvenskan startade guldfesten: ”Lyckligaste dagen i mitt liv” - Dagens Nyheter",
+      "description": "Hans första mål i allsvenskan startade guldfesten: ”Lyckligaste dagen i mitt liv” Dagens Nyheter",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTYyazRIeXZpV3BqanJydUQyRHNYWHJiWklmRkJpQ2h2anFxcjlhdUVtc0VVLW5McnhoT3hjYkV4NTdzS2ZRMGpfcllQZFhBVDJvZDB5QzZjWTkzdFRzRFpwcURNYnFVOFlQa2EwbnBhWmVaUm8tNXIwZGxEamhEYjRhd1FnSVFsS2dKN3pVZl9nQ0xPaG83QmdvbHl5dHBpZ3E4aVB3?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T19:03:00+00:00",
+      "impact": false
+    },
     {
       "title": "Centerpartiets ordförande i Trollhättan lämnar efter regeringsbeskedet",
       "description": "Efter beskedet om att Centerpartiet säger ja till att ingå i en borgerlig regering med Ulf Kristersson (M) som statsminister väljer Alexandra Järvelä Stenlund att lämna partiet. – Sorgligt, tråkigt, chockartat, säger hon till P4 Väst.",
@@ -29,12 +254,12 @@
       "impact": true
     },
     {
-      "title": "Rysare när Sirius tog sitt första SM-guld: ”Obegripligt” - Dagens Nyheter",
-      "description": "Rysare när Sirius tog sitt första SM-guld: ”Obegripligt” Dagens Nyheter",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WHFJN2x1b2pZZ0Iyd0tEbzVVMTFscnJ5MmNKVHBFOGYzX0FGcmJ4TnZzemh0SGVVVU1iYzBQQzdtNV9qQlRmNTRxV0NBRkUxZW5KaTRRZ2hBYVJNUGlsak5ERk5fT1VLblRxamc2OUFST25mUzJr?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-29T18:54:48+00:00",
+      "title": "AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query",
+      "description": "AWS Glue Data Catalog (GDC) now integrates with Snowflake Horizon Catalog and Databricks Unity Catalog, making the datasets in these catalogs queryable using AWS analytics engines and bringing in any metadata that describes them. You can then annotate these datasets in GDC with additional business context that you define and search them by their meaning, giving your teams and AI agents one understanding of your data, whichever catalog you use. With a few clicks in the AWS Management Console, you",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T18:51:00+00:00",
       "impact": false
     },
     {
@@ -44,6 +269,15 @@
       "source": "World English",
       "category": "World",
       "published": "2026-11-29T18:42:34+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+      "description": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to efficiently find the right data to answer questions, and to produce high-quality analysis. GDC ingests metadata for unstructured and tabular data in Amazon S3, operational databases, streaming data, models and feature groups, vector indexes, and",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T18:29:00+00:00",
       "impact": false
     },
     {
@@ -74,12 +308,12 @@
       "impact": false
     },
     {
-      "title": "Göteborg Energi förklarar varför du får två elräkningar - Sveriges Radio",
-      "description": "Göteborg Energi förklarar varför du får två elräkningar Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2EyWXNodEFvaFpESjZKbXJsM0toWThoQTFwdmJZSXZHc1haeVdXTEstMWMxS2pWYjJCb21yZGV1NVJBUzF3aWVvYlZvQ1J0anBicVg2Sl8zTmNXeDJqc1ZORFZ4M0d4dmRPa085SkpLdnZOcHIxOXl6N0RyWDJmRGdVdkVzLWpDMUJWUDhoN2RwMXd0QzNR?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-29T18:02:29+00:00",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "description": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation , in addition to AWS IAM Identity Center. AWS is also simplifying how you set up trusted identity propagation with IAM Identity Center . If your workforce signs in through an identity provider such as Okta, Microsoft Entra ID, or Ping Identity using IAM federat",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T18:00:00+00:00",
       "impact": false
     },
     {
@@ -110,8 +344,8 @@
       "impact": false
     },
     {
-      "title": "Swedish Kingmaker Backs Kristersson Ahead of Prime Minister Vote - Bloomberg",
-      "description": "Swedish Kingmaker Backs Kristersson Ahead of Prime Minister Vote Bloomberg",
+      "title": "Swedish Kingmaker Backs Kristersson Ahead of Prime Minister Vote - Bloomberg.com",
+      "description": "Swedish Kingmaker Backs Kristersson Ahead of Prime Minister Vote Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc2pybU1qY3Zuc1JyejBnb2pvSEhaWFYxQ0xWVktHOWdheF9vQ21fRFJ1ZHhXNWJLOEpuMTFFR1lmbHdfcXVuZFFRWU13RTM0LUNQUWNGdGlMdUNEWmFlTXZ3M20xcnpLaXhtYnJTUlpQVmtoNmVCeE9sSm94VnZMMmh6UGt5SUtJTEhSdTFaSDA0UWQwT1BndFFnOTd3RldnZmhqZnpqdkhmaVBuWll2WDBEOHh6Zw?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -128,12 +362,75 @@
       "impact": false
     },
     {
+      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
+      "description": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles NBC News",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-29T17:13:27+00:00",
+      "impact": false
+    },
+    {
       "title": "Furtenbach: ”Allvarligt med en så stor spricka i partiet”",
       "description": "Sprickan inom Centerpartiet är fortsatt stor, det trots beskedet att en majoritet i partiets förtroenderåd röstat ja till att stödja Ulf Kristersson (M), det säger Ekots inrikespolitiska kommentator Fredrik Furtenbach. ”Sprickan är väldigt stor, Centern är väldigt kluvet och det är en allvarlig situation för partiet”, säger Furtenbach.",
       "link": "https://www.sverigesradio.se/artikel/9352402",
       "source": "Ekot",
       "category": "Sweden",
       "published": "2026-11-29T17:12:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Moldova’s Tax Service Wraps Up Third Project with Sweden - logos-pres.md",
+      "description": "Moldova’s Tax Service Wraps Up Third Project with Sweden logos-pres.md",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQURjVHNBel9qdllKWWNNNzJfbzZiWFpqZEU5N3BVdHRLcHFTZmRORDFvQzd0WXhFVF9NTWZNaGZhVmlIdUQ1dGRYNWNMSlVQTFJweDZRUDRpSlA2bVpaUUNTaW5uSE9NR2lMU0dPWTR0Tmxua1ZfOHBYRHBKaFhvQnNqamtJa1pnVVJrR1F3dTk4QmxXSHJmajlSR2s3TC1PNTA4Q09WRS1HUEFFVjRPQ1QwNHdZSS13UzBfbFNGUW5NMFlV?oc=5",
+      "source": "Sweden English",
+      "category": "Sweden",
+      "published": "2026-11-29T17:05:47+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+      "description": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs b",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T17:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+      "description": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. A live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL to answer questions about what a bucket holds. For ex",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T17:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+      "description": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization. Previously, to get the visibility into your table workloads, you had to build your own infrastructure and manage pipelines to scan table metadata and aggregate metrics across buckets and accounts. Now, with free metrics ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T17:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "description": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate processing pipelines such as media ingest, transcoding, analytics, and AI transcription. With the new GetPart API, you can read a full part or a byte range within a part, both during the object upload and after it completes. A new s3:Multip",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T17:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+      "description": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workloads that require near real-time data freshness, PutRows can lower costs by up to 80% compared to building and managing your own streaming ingestion. Previously, streaming data into Iceberg required p",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T17:00:00+00:00",
       "impact": false
     },
     {
@@ -200,12 +497,39 @@
       "impact": false
     },
     {
-      "title": "Betygen från guldmatchen - UNT",
-      "description": "Betygen från guldmatchen UNT",
+      "title": "Sirius svenska mästare efter segern mot Göteborg - UNT",
+      "description": "Sirius svenska mästare efter segern mot Göteborg UNT",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdnZJQjdnM2NOYmZlWTN2ZU1qTlZFa0t4OGViLWhnRTJiTDh3ZU14SXczeEh1enF4dWNxNllJZGNBYnVEcjF4bXIyaDJ1aUxaMWhVTjc3Uk0yVGpVcGR1cnZrYW84SU52dHA4ZE5Ba1JmdHRhamQta0dJQ3hRWURFbXEybmpEaXNOa1NKbHNFT2xUbTc2UVV6ZUJGRjBOYnM?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-11-29T16:02:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+      "description": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless is available within minutes and stored as service-managed, read-only Iceberg tables on Amazon S3 Tables . AWS manages the tables for you, including schema definition, partitioning, co",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T16:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS announces gated preview of Amazon EC2 at the edge",
+      "description": "Today, AWS announces gated preview of Amazon Elastic Compute Cloud (Amazon EC2) at the edge, which lets you run your own virtual edge network and M8iden-edge instances at locations at the edge of the AWS network, delivering routing control and packet performance for network-intensive workloads. Previously, customers running edge applications for content delivery, real-time communication, network security, and telco/5G virtual functions relied on self-managed colocation facilities, which require ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T16:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+      "description": "Today, AWS announces Amazon VPC SSE connect, a new capability that simplifies secure access to applications on your AWS network, starting with networks built on AWS Transit Gateway and AWS Cloud WAN. In a few clicks, SSE connect provides built-in network access and security with services from your preferred Security Service Edge (SSE) provider. Transit Gateway and Cloud WAN already help you create a network fabric that connects your sites, offices, AWS environments, on-premises data centers, and",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T16:00:00+00:00",
       "impact": false
     },
     {
@@ -218,12 +542,30 @@
       "impact": false
     },
     {
+      "title": "Rysare när Sirius tog sitt första SM-guld: ”Obegripligt” - Dagens Nyheter",
+      "description": "Rysare när Sirius tog sitt första SM-guld: ”Obegripligt” Dagens Nyheter",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03WHFJN2x1b2pZZ0Iyd0tEbzVVMTFscnJ5MmNKVHBFOGYzX0FGcmJ4TnZzemh0SGVVVU1iYzBQQzdtNV9qQlRmNTRxV0NBRkUxZW5KaTRRZ2hBYVJNUGlsak5ERk5fT1VLblRxamc2OUFST25mUzJr?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T15:55:15+00:00",
+      "impact": false
+    },
+    {
       "title": "Sirius svenska mästare – efter Hammarbys tapp - Aftonbladet",
       "description": "Sirius svenska mästare – efter Hammarbys tapp Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYjNQdTNucHR2NjlIam45emR1MGhLMTNVOEh6UF9DaG1CN2Jwalg0SkdYMm1DenhZX1lUY2dGTFJwd0JhZTJVTEd4eTJBRDJIUGpCczhRSzhQaVBCbXoyZXIzdVRZb1AyNmtaaGw1QlcwNEhGNGlJNE8ybmtzUWl6eHgyUnlVUFR5QlMzWFh0S1VTY0ZrUU0yU3JYZHBHWllOMHpVUnNGdDlHMDdJeU9uTkl6Tm0?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-11-29T15:52:28+00:00",
+      "impact": false
+    },
+    {
+      "title": "Här tar Sirius ledningen borta mot Göteborg – säkrar SM-guld i sista omgången efter drama - SVT Nyheter",
+      "description": "Här tar Sirius ledningen borta mot Göteborg – säkrar SM-guld i sista omgången efter drama SVT Nyheter",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQREtpWWdaTnVFT0ZGT05pYXU1NWNsWUYyMXNZS1J5Y3lYLThybmNOWktDb1B1azl2cWpGYmZXMFJsZDRBdXpwREFVcnB3Q19xakh1NUtQQWZRUE1HOHNnLWtuWVkyWm5IVzFwY1BPY2lXbDJqTzRGTGlacjVVbllZb2stNUVCOFFRWXppRUM3T3RJMldRc0twem92X3lsbkU4S0psaTRHM0pNMl9ZZVV2cFpQczNvWFhxLUZPQ2JLNjdiRXdpWUNYaHpFaExOZUF2Nzh0a0ZpUTNXdw?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T15:48:30+00:00",
       "impact": false
     },
     {
@@ -317,6 +659,15 @@
       "impact": false
     },
     {
+      "title": "Här anländer Siriusfansen till Göteborg inför ödesmatchen - SVT Nyheter",
+      "description": "Här anländer Siriusfansen till Göteborg inför ödesmatchen SVT Nyheter",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1I2dHFiTUtlR19hODBuZmNyd1hiYlpYZjZ4bVl4T0RQTGxrN1l5LXpLMzljVko4b292bC1SaFFZTHdhQUF2ektTVHZQdUF2VERySnA3VVJ6Z29CQlU4QUJzT2QxS2xzdXdqckozeXN1ZUFjejhKU3F2UmtEVGVFd0QyZmdaUTVoWm5vYThwMl9KSVJzdHVPbmw5QTUxcVlK?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T13:16:41+00:00",
+      "impact": false
+    },
+    {
       "title": "Räddningstjänsten: Det är största brandrisken under advent",
       "description": "Det finns flera brandrisker i hemmet under adventshelgerna. Anders Lundblad, regional insatsledare på räddningstjänsten Storgöteborg ger råd på vad du kan göra för minimera brandrisker i hemmet. Han förklarar även hur du ser till att din brandvarnare fungerar korrekt.",
       "link": "https://www.sverigesradio.se/artikel/9352322",
@@ -371,6 +722,15 @@
       "impact": false
     },
     {
+      "title": "Algarve municipality investing in water supply - The Portugal News",
+      "description": "Algarve municipality investing in water supply The Portugal News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVRHdlIyZ1JpcFRfbmJfamRmaDFQOFhTZmtaQUI5VjVrMTVOLUF5bXYyZ0hRSE1nTWFKVy1DdHNXQUloOE80RkpEV0FEUVRfcGNxMTF4cm5CbFpSeVpLREx0WjNCTmVmeGxianRFbVJYMkltWWdxNExDZUs2ZklvdXU1TU9SZ3MteTFTN3NSWVlmakplV0U1VUJ0Q0huWF9XMG15TA?oc=5",
+      "source": "Sweden Regional English",
+      "category": "Sweden",
+      "published": "2026-11-29T12:11:31+00:00",
+      "impact": false
+    },
+    {
       "title": "Nervösa väljare i Spanien – allt talar för maktskifte",
       "description": "Spanien går till parlamentsval där mycket talar för ett maktskifte, och frågan om nationalistiska krafter kan komma in i regeringen väcker starka känslor. I Malaga lyfter väljare bostäder och invandring: vänsterväljaren Paola betonar också jämställdhet, medan en högerväljare vill byta ut Pedro Sánchez regering. Korrespondenten Daniel Alling berättar att en spansk högersväng kan få följder för EU:s budgetförhandlingar.",
       "link": "https://www.sverigesradio.se/artikel/9352347",
@@ -407,15 +767,6 @@
       "impact": false
     },
     {
-      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-      "description": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles NBC News",
-      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-29T11:35:45+00:00",
-      "impact": false
-    },
-    {
       "title": "Kristersson kan släppas fram – även om Centerpartiet säger nej",
       "description": "Centerpartiets förtroenderåd röstar i dag om att ingå i en regering med Ulf Kristersson som statsminister, men flera centerpartister hotar att rösta emot ett ja. Enligt statsvetaren Jan Teorell kan Kristersson släppas fram i morgondagens statsministeromröstning även om partilinjen blir nej, om några avviker och SD ger sitt stöd. Partiledningen i C vill säga ja till en moderatledd regering, men flera centerpartister motsätter sig linjen.",
       "link": "https://www.sverigesradio.se/artikel/9352338",
@@ -423,6 +774,15 @@
       "category": "Sweden",
       "published": "2026-11-29T11:27:00+00:00",
       "impact": false
+    },
+    {
+      "title": "800 Siriussupportrar på väg till Göteborg för guldmatch - Omni – Alla nyheter. Alla perspektiv.",
+      "description": "800 Siriussupportrar på väg till Göteborg för guldmatch Omni – Alla nyheter. Alla perspektiv.",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQXZ4czFtcWZ5UjhhbkcxRkFvZkJCTFNGRkpKUWkyaVVmcUlLdWtLdHZneldYWkdnYU1TeFRlWTY4MFpHdFpUNkRReXF6NUdFdXRpQ3pQYkM4S0RCOHduTDE3R0FoNFdRejdrOGZITFk1N0tjRnlOdmp3Nm41WGRzVlVnX09OQUU?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T10:55:15+00:00",
+      "impact": true
     },
     {
       "title": "Karta: Göteborgs-områdena där det sker flest inbrott - Göteborgs-Posten",
@@ -440,6 +800,15 @@
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-11-29T10:01:50+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+      "description": "Today, AWS announces the preview of agentic capabilities in Amazon WorkSpaces, where people and AI agents can work together in the same secure and governed cloud work environment. Each user's WorkSpace now includes an AI agent that works alongside them, configured for their role and governed by organizational policies. There are no separate AI tools to install, configure, or secure, so users start working with their agent from their first login. Whether a developer needs code written and reviewe",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T10:00:00+00:00",
       "impact": false
     },
     {
@@ -475,7 +844,7 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1FZS0l5cHVpbS1ENURraWxJelFlb2VodlMxY1RwU0t0YnJGWEVTWEI1RTJOZGw1bFVfbzdETEtSQXBLWDNCM0M0SHV6aUtaR0F3TjJoODdJV1BRSVpVMVVXOHdWTTZpRGlxRll4ZDdMbUZLMXdNaG0tdlFJbkhLWWhVLUp0MFB4V2hTSmZ4RDMxTDZjM21sbWVvWUttVTBybGFpRU8wdkhoNlNiZ1E?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
-      "published": "2026-11-29T09:40:22+00:00",
+      "published": "2026-11-29T09:41:31+00:00",
       "impact": false
     },
     {
@@ -524,12 +893,111 @@
       "impact": false
     },
     {
+      "title": "AWS announces the public preview of AWS IAM Credential Broker",
+      "description": "Today, AWS announces the public preview of AWS IAM Credential Broker. Your applications and agents can now reach systems such as Snowflake, Databricks, Salesforce, and services in Azure and GCP without your teams rebuilding OAuth and credential handling in every app. Credential Broker gets credentials through the identity provider you already use, such as Okta, Microsoft Entra ID, or Auth0. It works alongside IAM, so your workloads use one identity to access resources both in AWS and in external",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Backup now protects on-premises and self-managed workloads",
+      "description": "AWS Backup now extends centralized data protection to on-premises resources and self-managed workloads on AWS, using Cohesity data protection technology. You can unify protection of your AWS and on-premises workloads under one backup strategy, with the same backup policies, vaults, and security controls you already use in AWS. AWS Backup now protects physical servers, NAS file shares, and VMware virtual machines on premises, along with Oracle and Microsoft SQL Server databases running on premise",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-on-premises-self-managed-workloads/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon CloudWatch now supports profiles (preview)",
+      "description": "Today, AWS announces the public preview of profiles in Amazon CloudWatch, OpenTelemetry-native profiling that shows which functions consume the most processor time and memory. Identifying performance bottlenecks and troubleshooting slowdowns in a running application is challenging. Developers and AI agents can now use CloudWatch profiles to find the root cause of an issue down to a specific function and to proactively optimize code before it ships. With CloudWatch profiles, you can quickly detec",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS announces the Multicloud Placement Advisor",
+      "description": "AWS today announced the Multicloud Placement Advisor (MPA), an open-source tool that gives enterprises a repeatable, explainable, and quantifiable approach to deciding where each workload belongs across their cloud service providers. Without an objective way to decide where a workload belongs, placement decisions default to inertia, vendor relationships, and organizational politics, resulting in unnecessary cost, operational gaps, resource duplication, and compliance exposure. MPA addresses five",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Systems Manager Cloud Extensions is now generally available",
+      "description": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip. The AWS ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
+      "description": "AWS Transform for mainframe now includes, in preview, a modernization build agent that builds the modernized application from approved requirements. Previously, teams built service by service with their coding agents and coordinated each hand-off by hand, where a business rule could be dropped. With this launch, teams modernizing mainframe applications can build anything from a single business function to an entire application in one automated build, from a recommended architecture that their ar",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Observations in Amazon CloudWatch for proactive incident detection (Preview)",
+      "description": "Amazon CloudWatch announces observations, a proactive intelligence capability that continuously analyzes your telemetry to detect issues in your services and AI agents. Alarms catch only the conditions you anticipate, so they can miss creeping latency, errors in unmonitored areas, and environment changes. CloudWatch learns what normal looks like for each service and agent, picks the signals to watch, and adapts as traffic changes, with no thresholds or detection rules to manage. Observations gro",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-observations-preview/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Announcing Amazon EC2 High Memory U8inh instances",
+      "description": "​​Amazon EC2 High Memory U8inh instances are now available, delivering up to 2,064 vCPUs and 48TB of memory — the most memory of any Amazon EC2 instance. Built on the HPE Compute Scale-Up Server 3250 platform and powered by Intel Xeon 6 processors (Granite Rapids) with the 6th generation AWS Nitro System, these instances are purpose-built for running the largest SAP HANA in-memory databases.​ ​​​​Compared to U7inh-32TB instances, U8inh instances deliver 50% more networking and EBS bandwidth and ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS announces Payments Manager",
+      "description": "​AWS Payments Manager is a Microsoft Teams app that helps finance leaders pay AWS more efficiently, with less manual work, stronger financial governance, and a lower risk of account restrictions that can slow engineering work and customer commitments. Previously, enterprise customers had to manually reconcile their procurement portal records (such as SAP Ariba or Coupa) against AWS's accounts receivable records using spreadsheets and email threads, a process that often led to late charges and re",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "description": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glue Data Catalog. SageMaker AI automatically catalogs AI assets with lineage from source data through model training and deployment, so you and your AI agents can trace any model to its source data in minutes. You have full visibility into how every model is built, accelerating model customization and deployment workloads for machine learning (ML) an",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T08:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Truppen mot Sirius - IFK Göteborg",
       "description": "Truppen mot Sirius IFK Göteborg",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xal9wVDlfWlZQQ2g0Y0ZUUnZ2azZNNHE3alZMWjJEMGt6cGx2UC1xa2swaXlPaUFnZTdnWS1MOS1OQjFDZWdYODJRRnJLbzZBY3RjM0pSV3FnVHZGdHZqTDVHRklHQkNndG5RS2UxcDZpUQ?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-11-29T07:59:41+00:00",
+      "impact": false
+    },
+    {
+      "title": "Iran’s rial hits historic low as dollar breaches 3 million - Iran International",
+      "description": "Iran’s rial hits historic low as dollar breaches 3 million Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhSkVRQW4tMENHNlUwbGRIWUZBRU81ci1QOWVpUUpuNnZRNjFxZmVXYWhRUVpDVFVwR2llTGFqRy1CeE53X2NWQ3h4SW9fXzh5NHc?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-29T07:51:24+00:00",
       "impact": false
     },
     {
@@ -547,7 +1015,25 @@
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMWF0b2hRbUw3SG84VWFCUnZiNmpzbG9xMnpQVWczcWlfNjlHaTJ2ZUszVXhKaFdwczVzV0h6Uld3dExvd21oaUl6T3o5bVpJWmJ1cVBiSVZ4aUM2R0o2R2k3M0V6ZXh3aVpEUkk0ZVgyQTF1a000Y01NRVZMUTdpOFQtSmMzTEtyS2lCWC1KN1JLNHJhSmRsc1pKMnluQlNCRDdRWFJfSktOdUVyTTVCZWJLaUNOaWlWenBKSmN3?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
-      "published": "2026-11-29T07:25:31+00:00",
+      "published": "2026-11-29T07:23:56+00:00",
+      "impact": false
+    },
+    {
+      "title": "Overnight drone, artillery strikes reported around Badme amid Ethiopian, Eritrean military buildup - Genocide Watch",
+      "description": "Overnight drone, artillery strikes reported around Badme amid Ethiopian, Eritrean military buildup Genocide Watch",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU3R1T05ZWnd2ODB2N1ZONlQtaWkxZEoyS0w5aERoRnhrMGlIZEtlaEtYQV9GYlJ4T3Q4b3I1Z3E4YVQwQ05GeXpzbkNDZ0lNN2lZUUgzSHcyZWp6VFUwTktHQy1fOHd6SEk3azZBZ09GU2xXYTBveEFaZzJqZ3RNbjZkOGVCRnlLNDVHdm5FV212Z0tRV21sc0hXcU0wSksxNkRzYnRlYmtwbFJ4QVFrb3hmNkZNWTBleXFodXR0REJGSnl3M1dMdTB6RHA1NHdMcmVZSg?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-11-29T07:13:08+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS introduces Forward Deployed Engineering Competency for Services Partners",
+      "description": "AWS announces the new AWS Forward Deployed Engineering (FDE) Competency, which recognizes Services Partners that deliver production agentic AI systems through AWS-credentialed Forward Deployed Engineers. The competency builds on the Partner-led FDE motion introduced earlier this year, alongside a $1B investment in Forward Deployed Engineering . It holds Partners to the same production standard that AWS FDE teams use. Organizations are moving quickly from AI experimentation to production. They wa",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-11-29T07:00:00+00:00",
       "impact": false
     },
     {
@@ -569,21 +1055,12 @@
       "impact": true
     },
     {
-      "title": "Overnight drone, artillery strikes reported around Badme amid Ethiopian, Eritrean military buildup - Genocide Watch",
-      "description": "Overnight drone, artillery strikes reported around Badme amid Ethiopian, Eritrean military buildup Genocide Watch",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU3R1T05ZWnd2ODB2N1ZONlQtaWkxZEoyS0w5aERoRnhrMGlIZEtlaEtYQV9GYlJ4T3Q4b3I1Z3E4YVQwQ05GeXpzbkNDZ0lNN2lZUUgzSHcyZWp6VFUwTktHQy1fOHd6SEk3azZBZ09GU2xXYTBveEFaZzJqZ3RNbjZkOGVCRnlLNDVHdm5FV212Z0tRV21sc0hXcU0wSksxNkRzYnRlYmtwbFJ4QVFrb3hmNkZNWTBleXFodXR0REJGSnl3M1dMdTB6RHA1NHdMcmVZSg?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-29T06:38:02+00:00",
-      "impact": false
-    },
-    {
       "title": "Meta-Analysis Estimates 39 Percent Bottle-Feeding Rate Among Ethiopian Children Under Five - Bioengineer.org",
       "description": "Meta-Analysis Estimates 39 Percent Bottle-Feeding Rate Among Ethiopian Children Under Five Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNREVKWUVDSG5uVk5nOWxiMm4xdHZSdVUySzRpYzFhekVqcEpxMHR4MURwdno1VmZEdnlYc1hOQnFGajYyUFRQSzR6QzhoeVA5ZmRYV2NCYnV0RmljYll1eWlHSWFTeTR6S0VQS0J2WGg4cVhRb3VHTkt2U3RvTTVLWXAwb1JHdXZmaUZLQWgtRklDRmRhejFyRjRUUlFNUTViMXdsRkN5djRGajFjZ0JsSV9QU3lNdw?oc=5",
       "source": "Ethiopia English",
       "category": "Ethiopia",
-      "published": "2026-11-29T06:16:33+00:00",
+      "published": "2026-11-29T06:18:48+00:00",
       "impact": false
     },
     {
@@ -630,6 +1107,15 @@
       "category": "World",
       "published": "2026-11-29T05:30:46+00:00",
       "impact": false
+    },
+    {
+      "title": "800 supportrar tar tåget mot Göteborg - UNT",
+      "description": "800 supportrar tar tåget mot Göteborg UNT",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2ZDQ3B2c1A2enlkQjJFdlNSSXpRczR0V2hlWnlreERzcjJOVXQxTXh1OXR2Y2pBaENGS01OdjdSWkNfQnJjTXpHbmR3NmRGOVhHOEN3THJmSTM0MDRtQjl4djh2b3FwcVVqdzBvbFNyaFJhaThNLTBOal9JdEtiX1RnNzhRUkdMazdRMXNocFA?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T05:30:00+00:00",
+      "impact": true
     },
     {
       "title": "Här är okända färjan – mellan Göteborg och England - Göteborgs-Posten",
@@ -701,6 +1187,15 @@
       "source": "Sweden English",
       "category": "Sweden",
       "published": "2026-11-29T04:02:33+00:00",
+      "impact": false
+    },
+    {
+      "title": "Iran locks in gas sales to Turkey it may struggle to supply - Iran International",
+      "description": "Iran locks in gas sales to Turkey it may struggle to supply Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3ZXUtQjR0NmhCQV9RUkpwc200MzlfR0J2bUdweDdUV0VSNlVPZVhSRjdYRUtuSmJ4ZmN1WVVVd3F4LU1hWklTdUkwSlpBNWY3Mmc?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-29T03:50:00+00:00",
       "impact": false
     },
     {
@@ -776,6 +1271,24 @@
       "impact": false
     },
     {
+      "title": "Iran’s rial nears 3 million to the US dollar as families struggle to get by - Iran International",
+      "description": "Iran’s rial nears 3 million to the US dollar as families struggle to get by Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tMWJ2LWJibDd2MzdGU2o0QnQ3YVZyUXp2Z1M1WXg4b2FyYWpnd1ZfMXN3VG91ZmxvY2pQZW0zRUpTSkZSYy1TaDA4X21ncVd3anc?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-29T00:32:40+00:00",
+      "impact": false
+    },
+    {
+      "title": "Göteborg Energi förklarar varför du får två elräkningar - Sveriges Radio",
+      "description": "Göteborg Energi förklarar varför du får två elräkningar Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2EyWXNodEFvaFpESjZKbXJsM0toWThoQTFwdmJZSXZHc1haeVdXTEstMWMxS2pWYjJCb21yZGV1NVJBUzF3aWVvYlZvQ1J0anBicVg2Sl8zTmNXeDJqc1ZORFZ4M0d4dmRPa085SkpLdnZOcHIxOXl6N0RyWDJmRGdVdkVzLWpDMUJWUDhoN2RwMXd0QzNR?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-11-29T00:15:03+00:00",
+      "impact": false
+    },
+    {
       "title": "Emmyly Bönfors är SD-motståndare – och stödjer en högerregering - Göteborgs-Posten",
       "description": "Emmyly Bönfors är SD-motståndare – och stödjer en högerregering Göteborgs-Posten",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2ZSM0IwY29VakFEZGdhMWVtNjhPZDZuZDV2RnRfajFzc3VMam1kV08yZ2xTd20wQVU4VE1IRHJqN0xKQ3pBa3k2eEdPcUhCd3hvT1p5dTNxdlFJWElFNjRWRkR3YjNhS2JMYjhHemhSbjhNUXVSWm5QTEVKUHkwYXE4UjEyTzB1U2dzcUI4RWJMOFlHczkyZWxaV3N1NG5pMHpvcUc0MGdkeEJ0ZkhwbFROVFRkcGs1QnMzS1hha1o?oc=5",
@@ -821,6 +1334,15 @@
       "impact": false
     },
     {
+      "title": "As the tragedy in Sudan worsens... The military leadership rejects Ethiopia’s initiative to end the war - Atalayar",
+      "description": "As the tragedy in Sudan worsens... The military leadership rejects Ethiopia’s initiative to end the war Atalayar",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc29wVWRJRGstVzdTM2Q3Ni1Eb3k2akpHb3Z2Nkc5YUU3V0h5MEI3RnlBTFRlNV9kWnh5V1FQcVlKR0xBYS1tTXBhU2MtejBxRDVfR2lhMGpKc09xSVljTXV3Wmhna0VCdUVmaVNvRFVfZjZJdnFqdWhDdkFSS3RCQTVrMmtQRDI3SmNsdGlyNks3WXlVWkxaMWFQb0Iydk54cjFUVVI4OVpUTkFISG5DQXo4MWhsNEFxRmhZd0d4cm1IU0RZcEtySWVWa05PV2M1VUVGdVNMYm9VSWdJZzAxWXpoT3ZMaURvMHVndUg5Umhidw?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-11-28T19:58:15+00:00",
+      "impact": false
+    },
+    {
       "title": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days - ABC News - Breaking News, Latest News and Videos",
       "description": "UN expert Albanese leaves Costa Rica after being denied entry, stuck at airport for 2 days ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHFlSnJyZGc1QVRid0Y0WERrZUlIZ2k1M1lhLTdSR3J3UHVCVzhXM0JSZUtGcGxIazMzMWk0dkYzSUp5S1B3TXp4dko4T1BtbzZHNzcxSnZja3l0dlk3LXc5UFl0ZU9BLVdCZjN4NzBKc0ZyQmZyNTdweFNlcWd3WThCWUhsTHB4ZVRueV8xbjNQREV0a1BmLWJUb1BuaDVHZ1pVTmk0X0Vsd9IBrwFBVV95cUxQVmpuVkF3MUFwcWhUWUVGUl9XN2tWLUxSdWdYS01BSDIxYTNQRjc0QkVselh6bC1OeVp5Y0cxS1lxdnRzc1BPdWQybl9LZVRhQU54NjZTbFdvTUhwd3ZhWEtzS1ktdk14TE5VZ1VPWDUtUnI3VnZPTEgyajVlQm80aFFNdTQxbW9OZWVwT2N0SFhtRDBHQlRoeXJubTFTNVNsQVVDZ3R0SXpMUnBpc2ZV?oc=5",
@@ -855,6 +1377,15 @@
       "category": "Sweden",
       "published": "2026-11-28T19:26:00+00:00",
       "impact": true
+    },
+    {
+      "title": "Iran's security chief builds parallel power structure outside cabinet - Iran International",
+      "description": "Iran's security chief builds parallel power structure outside cabinet Iran International",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2dHhNZWJQS2pGVS1BVmNGRHhTQklNazhya3JlZVRreGs5cklFckljajFxOFR5VWN3NTgybjhRbW54NGc3RF9lb1BLMXd1Sktyamc?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-28T19:16:28+00:00",
+      "impact": false
     },
     {
       "title": "Mordvåg i Johannesburg väcker liv i våldsdebatt",
@@ -1019,6 +1550,15 @@
       "impact": false
     },
     {
+      "title": "Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
+      "description": "Will US and International Sanctions on Iran be Lifted? - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRlJzOTF2ZThSem9JTmk3QmtuZWh2UjZGNEttS2FMZjRPSE53bXIyWDVhdWlXV3pXR3hxQ3FSWC02QktDTTBlblgyaTFzblJnMlJaZ0JoRHhDVk1CRm1jRzEwZjU1SlA2aXZQVzVfald5SUJnMnJ5REllOU1XZ3BrU2c5Zkplb2R2MEdpcA?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-28T15:05:38+00:00",
+      "impact": false
+    },
+    {
       "title": "Iran warns Iraq against siding with Trump as US tightens economic chokehold - New York Post",
       "description": "Iran warns Iraq against siding with Trump as US tightens economic chokehold New York Post",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2RqMDdETlU4NGtoTGZWYzg3MFc2a21DNWVucG9lZVBIY1NHVGFLWVBTMGRvQmlISGlyQW5LWmV4T2pwVGNaLWFjRWJVMDladGE5V1VSUWNEZWNUQWYtS01HbkR1ZEktc2FYWlE5Q0lmWHVQZG83bGpDUWVkTlAtZ3ROSFJrZEZFTlBndXZqSldyZnFuYmdPRFY1UHItNDZvTWdEME1aU0J5Q0dkODJTVVluV2JrN2ZQRV9BcEdEcnJiYlpuSlE?oc=5",
@@ -1064,15 +1604,6 @@
       "impact": false
     },
     {
-      "title": "Iran locks in gas sales to Turkey it may struggle to supply - Iran International",
-      "description": "Iran locks in gas sales to Turkey it may struggle to supply Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3ZXUtQjR0NmhCQV9RUkpwc200MzlfR0J2bUdweDdUV0VSNlVPZVhSRjdYRUtuSmJ4ZmN1WVVVd3F4LU1hWklTdUkwSlpBNWY3Mmc?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-28T13:44:59+00:00",
-      "impact": false
-    },
-    {
       "title": "Parkera och vinn med Mobill! - IFK Göteborg",
       "description": "Parkera och vinn med Mobill! IFK Göteborg",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85TUNtendzNGF5NzQzdy04c0xWMmh6WW5GTGpJVFVBbWJpSHk5MVpqVlpYMDBSWE5EVDJwbW1OTkF4bFJ3Z1pjeGxNTWIwM3kwcXdSZ0trU3oxX1FwR2ZvYTd2UHNRNWUxalBRYVpHclZHUzBWellwUXpxTDlsemc?oc=5",
@@ -1097,6 +1628,15 @@
       "source": "SVT Utrikes",
       "category": "World",
       "published": "2026-11-28T13:13:49+00:00",
+      "impact": false
+    },
+    {
+      "title": "Hundreds Rally In Sweden Against Israeli Attacks On Gaza - MENAFN.com",
+      "description": "Hundreds Rally In Sweden Against Israeli Attacks On Gaza MENAFN.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUZBRjUtblJ3c01XTWpwTUxZaVVrRXlXVGdLMWM0cW5GQWw1Z2xob0I2Zm8tcE1NdDd3MUxBQWNxSnVMSUxCME1JcHZrc01mYmxwRUZtVUpjOHBoVmpVby1BNTU4c1VLLVBlWFkwNWc3MDdxR1VFalBTTWJ3N2xkNGdnMkFPVGJVOExWMmxhSQ?oc=5",
+      "source": "Sweden English",
+      "category": "Sweden",
+      "published": "2026-11-28T13:04:00+00:00",
       "impact": false
     },
     {
@@ -1280,15 +1820,6 @@
       "impact": true
     },
     {
-      "title": "Ethiopia - Healthcare, Nutrition, Poverty - Britannica",
-      "description": "Ethiopia - Healthcare, Nutrition, Poverty Britannica",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uSWtIREJuUTRUd250cmllTHhFOGsyY1E2X053bkpOWW5PSjZNR2YtSzFTaHNXNTlJLTU4NTV0RlV4TENhM0tMQUowYXVaSThFUUFXd3lVbndqQ0lXWTZob01jYTdZeWVNYkRKcA?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-28T08:32:04+00:00",
-      "impact": false
-    },
-    {
       "title": "Nytt misstänkt mutbrott i Kungälv – i annat kommunalt bolag",
       "description": "Ytterligare ett misstänkt mutbrott i ett kommunalt bolag i Kungälv utreds nu av polis och åklagare. Sedan tidigare pågår en annan mutbrottsutredning – om ett annat kommunalt bolag i Kungälv.",
       "link": "https://www.svt.se/nyheter/lokalt/vast/nytt-misstankt-mutbrott-i-kungalv-i-annat-kommunal-bolag",
@@ -1316,11 +1847,11 @@
       "impact": false
     },
     {
-      "title": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact - Britannica",
-      "description": "Economics of the World Cup | Ticket Prices, Revenue, Costs, & Social Impact Britannica",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HNmJ3clJKQTExMFBrYTBIeWM5SkZFd1BiZlJicjhuOEZSa2wwMjlUbU0zX3RfT3hzSDl1QUJSUnBabGRaTHlVaFBBREZnWHkySDJNdVZaS1hRS20zcU9OdDVQVlA0c3A1c0ZNS2g0TkFqdw?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
+      "title": "Ethiopia - Healthcare, Nutrition, Poverty - Britannica",
+      "description": "Ethiopia - Healthcare, Nutrition, Poverty Britannica",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uSWtIREJuUTRUd250cmllTHhFOGsyY1E2X053bkpOWW5PSjZNR2YtSzFTaHNXNTlJLTU4NTV0RlV4TENhM0tMQUowYXVaSThFUUFXd3lVbndqQ0lXWTZob01jYTdZeWVNYkRKcA?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
       "published": "2026-11-28T08:00:00+00:00",
       "impact": false
     },
@@ -1394,6 +1925,15 @@
       "source": "P4 Göteborg",
       "category": "Local",
       "published": "2026-11-28T06:27:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure - CNBC",
+      "description": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kTDVKTld6YXNveU40V0o0bWRaUDB0b0VNRmJ5RVlERWo5OUdVVXBsNGpTQmlSUzRDTDQzc193VG1QR0p6RDZPWklxZ2ZiM1VMWHdxZkJZUUtSSHlCVHRnSDlHQ3M4bWVPLVVPNjBVVFlaNUZpUEdLVWZR0gF_QVVfeXFMTVh2czYwZTAxaGF2LThUZGJUdnhEUC1pUk9PUnZOLWxJOGd3MUtKdjB0OVAzOWVCRS12Q1BLMEhPTzNqMFM2UUJta2ZHbGdZdC11Yk8tX0dWMVpwTjBJZEJNOEdXRU5QQ0lkMmF4MjQ3b29ZVjI4WGpxTEFZa1FPOA?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-28T06:00:01+00:00",
       "impact": false
     },
     {
@@ -2378,8 +2918,8 @@
       "impact": false
     },
     {
-      "title": "Swedish Investor Harald Mix Sees His Green Dreams Stumble - Bloomberg",
-      "description": "Swedish Investor Harald Mix Sees His Green Dreams Stumble Bloomberg",
+      "title": "Swedish Investor Harald Mix Sees His Green Dreams Stumble - Bloomberg.com",
+      "description": "Swedish Investor Harald Mix Sees His Green Dreams Stumble Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFJwcUlPaloxZzNkaW5VUGczZndhQWR4cnNZQkEtdzl6WmNnT0MtbU1Sd3BRdDVvZXhvOVhTM0ZjQmxzMU5Cd3VTVTNncDlnZjZ2a1NIRk1HZDlYdXJ1SW1NMWZHbFZTSi1BRTFRYm9wQk1yVkNrOGRJdGFYYkpJSjNxX0Z6NDZGWC1faURCNmY2UXBFNXNSWG1fVU1ueWNNRy00eFdiX1o4d0toMFdBWjRRdEIzc203ekE?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -2522,6 +3062,15 @@
       "impact": false
     },
     {
+      "title": "Donald Trump’s approval rating: the latest polls tracked - The Times",
+      "description": "Donald Trump’s approval rating: the latest polls tracked The Times",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWVoQ3EyRWxHRV9HUGVDWi1SQzZ2ekp1RElTV3dtZ0c2UEFiVG1QUHR3V2J3ekNOMW12VjQ4bVp2eC1iUHdBZHJPTzZJRHpPQ3lSdC1vRDRGN2lyS21ONktWZEx5RWFhTjRFWnFMZ1BkTGtwX0J0bnl5TkVnZ2JEU01TeUprMmE2V1oxUVktVmJ6SEdkc1hDYjY0VEtlSlRJYjBLdENIWE9mQWdJa3hjQldHM3N3dw?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-27T09:40:32+00:00",
+      "impact": false
+    },
+    {
       "title": "#Video_News:- Eritrea accuses Ethiopia of using maritime diplomacy to camouflage its irredentist ambitions watch - Facebook",
       "description": "#Video_News:- Eritrea accuses Ethiopia of using maritime diplomacy to camouflage its irredentist ambitions watch Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTzNpTTdqRWtBc09GUUh4dnJ6SnBQOTlibWxlalVWTHZ2enRNUW5FSmxvUlRIcU56TkhuVEQ2ZXFBck02Y3BlLXRNU2dfdm5HcjJXb2haWVd1UTU5dEtVVnh5WEZicUFPUy11V3ZSUzNBVkQwU2lyejc4WFJqSlNaVGJHTnk3SXZMOVZNUnJfSDlDTzBwaGJ1TUttWlFLS19fZ2h6N2ptekZHS1FYNlRMZG5aM2Z5NG82SlpWVEU3MFJEaHFROGxEcXlUZENOQ1FhZEctWUZjRm8tSDJQTjIzTw?oc=5",
@@ -2576,8 +3125,8 @@
       "impact": false
     },
     {
-      "title": "Sweden’s Robust Economic Growth Keeps Riksbank Hike in Play - Bloomberg.com",
-      "description": "Sweden’s Robust Economic Growth Keeps Riksbank Hike in Play Bloomberg.com",
+      "title": "Sweden’s Robust Economic Growth Keeps Riksbank Hike in Play - Bloomberg",
+      "description": "Sweden’s Robust Economic Growth Keeps Riksbank Hike in Play Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekZmWTJXV0xycGdRaEJnamgxbl93M3YwM1BnNXpZVTZ0SldsVFBPR2dzUm8zQ2NYcUpoamJ2d3BWeF9HUXFrTVBnTnJWNlN0ZVE2a2l0MWx3akh5VGRCN0paOVNFTkIxNy1kV2ttTi1Ya1VraVZUemFZUlE5U21EdlIxSldyVkt6cklIUHRWNHROb21OS29EM1dEbkd3My1lVlhJODFyUVJVU1JFdjd0U1Ribw?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -2648,20 +3197,29 @@
       "impact": false
     },
     {
-      "title": "Koka dricksvattnet i Antnäs, Alvik, Ale och Ersnäs - Krisinformation.se",
-      "description": "Koka dricksvattnet i Antnäs, Alvik, Ale och Ersnäs Krisinformation.se",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3k0SWROdFBoS29nTEdQTXFoOUNZQ1BqQ1pTdWNXbi1OblRIMmtDRUE2N2FlUHNTN3Q2STlJQWhIQ1RPdFI1OGZZVWgxVFp3MVA5TGdJb25DZVU0M3FuS1Z3eHVSWWlYOENzcFlTVHZaaGk1Q0xPMUo1LVBLNEhMR2tVZU80c1JZdUliNXFOc21fNFJqTkNRbHBR?oc=5",
-      "source": "Google News Ale",
-      "category": "Local",
-      "published": "2026-11-27T08:00:00+00:00",
-      "impact": false
-    },
-    {
       "title": "Weekly market wrap - Edward Jones",
       "description": "Weekly market wrap Edward Jones",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVcxcmtaeVJRVm9kQ2VyWmVQNG9GNDZzWkJpT01xTUFJbVhYdGF6dG1qZndCb2hFaHhCM0I5NFk2RGxhY1drcWRHVnhyNzc0RWJvTU50S0dnWENrRk1UYVQ4S25xVHBtYzJsU1dabkhWeVBCckxzTHRpS3M2dklsOF84LTJRV1RJLVFRVUdGbHh2SE5CbFVPQVpROGtRa2M?oc=5",
       "source": "World English",
       "category": "World",
+      "published": "2026-11-27T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "TV7 Israel News - TV7 Israel News",
+      "description": "TV7 Israel News TV7 Israel News",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCYkZPV01OZWZwMnhFVG94N294cEF5LXFEZld1eHdPSUNPMlNUY1E3ZXJIZkh4dDBnWlFGZVBwOEJyZ0dkY0c1VlNYV0pWZzNYaTlHeEJ3enQ?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-27T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Koka dricksvattnet i Antnäs, Alvik, Ale och Ersnäs - Krisinformation.se",
+      "description": "Koka dricksvattnet i Antnäs, Alvik, Ale och Ersnäs Krisinformation.se",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3k0SWROdFBoS29nTEdQTXFoOUNZQ1BqQ1pTdWNXbi1OblRIMmtDRUE2N2FlUHNTN3Q2STlJQWhIQ1RPdFI1OGZZVWgxVFp3MVA5TGdJb25DZVU0M3FuS1Z3eHVSWWlYOENzcFlTVHZaaGk1Q0xPMUo1LVBLNEhMR2tVZU80c1JZdUliNXFOc21fNFJqTkNRbHBR?oc=5",
+      "source": "Google News Ale",
+      "category": "Local",
       "published": "2026-11-27T08:00:00+00:00",
       "impact": false
     },
@@ -3044,15 +3602,6 @@
       "impact": false
     },
     {
-      "title": "El Salvador Economy Improves With Security Gains - Briefs Finance",
-      "description": "El Salvador Economy Improves With Security Gains Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHY5ODNGWWJBVnkzUEc5dlVuMlo4MjVVQVk2UmZtZ3V6YWs5akpZOUdfMGNuTE5ON3VqdzhoZjZMUzFDZnFHVTRNQ3g0N1dNTnNJclNKR2U3RXJJWmhIbXdxNVUzUThxTTk2RDRYZzg3b1BFcVg4OF9xVkFSUmFIQkJTZXMydlRwbndHa3lpSnZlQQ?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T22:10:55+00:00",
-      "impact": false
-    },
-    {
       "title": "PKK terror group supporters in Swedish capital continue provocation against Türkiye - Yeni Safak English",
       "description": "PKK terror group supporters in Swedish capital continue provocation against Türkiye Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU0kwNzFLTmt0X3ZIU3pHa0dtdHBFZW1jY1hreVNUdmdCZ0hvY2MzUUN0M29NeXpFX1RsUEF2cVBQOTJSX1V6bTU2dUJmMkc0WWZFblBEQUt2a0dTMUo0c21FeTJfRHV3YTUtZ2JpUGE3NHdkRWU3cjg0cWg0ZkhaM3JUMzBtSlpqWkl3OUNMZHlJNEwtS01aWm5oQ2JoUWtNc3dmTUhZbWhTekRiS1VTbG5zSHFnODktazRZbUt0cw?oc=5",
@@ -3095,6 +3644,15 @@
       "source": "Ethiopia English",
       "category": "Ethiopia",
       "published": "2026-11-26T20:54:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Lokala Nyheter Västmanland - SVT Play",
+      "description": "Lokala Nyheter Västmanland SVT Play",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmUGtEcnRGckJqb1RuVnRtZDFSQlRBNWRkNlNwTGJQNHZGd0NUODFFcWpfT2ZfeUN2bWxDUXVGREV6Z1hyWTc3QkRVc3gtZElLYnBtdnlYVkxGNzdFbnc?oc=5",
+      "source": "Sweden Regional",
+      "category": "Sweden",
+      "published": "2026-11-26T20:50:00+00:00",
       "impact": false
     },
     {
@@ -3332,6 +3890,15 @@
       "impact": false
     },
     {
+      "title": "$135 Million African Healthcare Initiative Targets 500 Facilities, Including 120 in Ethiopia - EtBusinessView",
+      "description": "$135 Million African Healthcare Initiative Targets 500 Facilities, Including 120 in Ethiopia EtBusinessView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUjBOTzNuS0R5dzRtZWEyQTBHcUxXT05wNUswQ3A3TklURm52ek9XUkotQ2RZNVZCWEZ1VVZMU3dvalRXdF9HdmJPUHB0cnFGRlVTc0pjbGpuWk03bkpJb2dhWk9yaG5OZkVxdVZEek8xNWNoZTQ4aE5fS1JoZ2JmRDMxOU94Um9icXloeG5Xbm84VGNIdmwtZjJQRzhOc2V4clMweGFKSXRUVUNuLWtxTDJZc0RJbC05aVBMeFdnV0d2aVNWVGktbg?oc=5",
+      "source": "Ethiopia Amharic",
+      "category": "Ethiopia",
+      "published": "2026-11-26T17:43:03+00:00",
+      "impact": false
+    },
+    {
       "title": "Sverige idag – Om Brattåsrättegången och om ifrågasatta emblem - SVT Play",
       "description": "Sverige idag – Om Brattåsrättegången och om ifrågasatta emblem SVT Play",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOHkyWmRxUk1yWUZkd2tuWHhlaDZubXFnM0YxR0doQ1U5M0ZTYzJ0eUNJRXUxRzZyZWxtOGNObTRmTkJGX3FpSk11SmwzUUxESDF2UU1OQzZ4Z25EZUM1WTRfdUFaWDBwdkNnSVVQdktWSERXT21aUzk5UDkyNzVPWDdON0FmaWo2OGlNNDVNMThNcHh0XzV6SmU4UllYZw?oc=5",
@@ -3366,6 +3933,15 @@
       "category": "Sweden",
       "published": "2026-11-26T17:19:00+00:00",
       "impact": true
+    },
+    {
+      "title": "El Salvador Economy Improves With Security Gains - Briefs Finance",
+      "description": "El Salvador Economy Improves With Security Gains Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOHY5ODNGWWJBVnkzUEc5dlVuMlo4MjVVQVk2UmZtZ3V6YWs5akpZOUdfMGNuTE5ON3VqdzhoZjZMUzFDZnFHVTRNQ3g0N1dNTnNJclNKR2U3RXJJWmhIbXdxNVUzUThxTTk2RDRYZzg3b1BFcVg4OF9xVkFSUmFIQkJTZXMydlRwbndHa3lpSnZlQQ?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-11-26T17:03:23+00:00",
+      "impact": false
     },
     {
       "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
@@ -3539,8 +4115,8 @@
       "impact": false
     },
     {
-      "title": "Nordic countries: A gateway to space? | Podcast - Euronews.com",
-      "description": "Nordic countries: A gateway to space? | Podcast Euronews.com",
+      "title": "Nordic countries: A gateway to space? | Podcast - Euronews",
+      "description": "Nordic countries: A gateway to space? | Podcast Euronews",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNclBHUFNEYmlwTGFOWGRscE1qeHd0S3B6eFNwUXFQcTcwMFh6amIwMFBHMmczV3dLTGFwYzBjRjliWm1ULWNEU1pIVFYzWC04Z0E0N1VZcXY4T3dYMWNreGZuVWY1OEZUM2lwd1Q4MlM2UnJqVm1HeFRfdlM3YlVhdnpoUHFLeWVDckRHdm1xTUNodHlGVldLbUVVNVdhYW5Vd3c?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -3584,8 +4160,8 @@
       "impact": true
     },
     {
-      "title": "Denmark Looks to France to Unlock Pension Billions for Startups - Bloomberg",
-      "description": "Denmark Looks to France to Unlock Pension Billions for Startups Bloomberg",
+      "title": "Denmark Looks to France to Unlock Pension Billions for Startups - Bloomberg.com",
+      "description": "Denmark Looks to France to Unlock Pension Billions for Startups Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3puQ0VtSHktTjE1aHhpSXdmd0hLZzV0dGJfY0l3NU9vekVzamhGNDVyNkV3aGRtZDZwX1RoUlBKalZZcHFHajg1d3ozWDhRQUVWVGxnZFJYS0J2ZnFYdWZzOWJ5NU4xZE1WZjZtRzBqQm10enZqYW1JdnZtR2d2VXhhV0Vvd1A0bEFNUjU1NXBLQTI5THNxNGJFN1o2bTZTaGM4b0dGXzVQdFk3NTRPRmk1MEo?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -3899,8 +4475,8 @@
       "impact": true
     },
     {
-      "title": "Facing deportation, Ethiopian asylum seekers plead with a clerk accused of abuse - Haaretz",
-      "description": "Facing deportation, Ethiopian asylum seekers plead with a clerk accused of abuse Haaretz",
+      "title": "Facing Deportation From Israel, Ethiopian Asylum Seekers Must Plead With a Clerk Accused of Abuse - Haaretz",
+      "description": "Facing Deportation From Israel, Ethiopian Asylum Seekers Must Plead With a Clerk Accused of Abuse Haaretz",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNR1ZTVUl2bW5oYUZaZF9VUzVqbW9hNnNnc3NjMWNZbTFpaXlKMjRmelc2UU00YkZjbFRvV0FOR3hUX0ZTV1JmeFBnZXVLOU1wa0VSb1l2d0N5MFFnQl9icWota3BRUFZRNzBJMzRRbmxFSU85cW1DSUY3UFVaSE00MGFtR3VqQU1GNjhiUTA1T3lZR2JtM1BNNWROamFyY1hPSE40cjFKTFBBMmo1a0VaS21SNmV1bGI5OHhodTBGTnFwRy1lUzdpUmJReDRMZ044cTg2RkNxc0dwMi1lckR6Nk5RQVhWSW8xa0Z2RDhTck81SW5jeWR2ZmV6elZjSmtPdG5HaDdFMnktdGdFb1hfYw?oc=5",
       "source": "Ethiopia English",
       "category": "Ethiopia",
@@ -3924,582 +4500,6 @@
       "category": "Local",
       "published": "2026-11-26T10:24:51+00:00",
       "impact": true
-    },
-    {
-      "title": "Kalmar konstmuseums chef slutar – flyttar till Göteborg - SVT Nyheter",
-      "description": "Kalmar konstmuseums chef slutar – flyttar till Göteborg SVT Nyheter",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeTFuRVNYRmNlaWtWaG9tMjJrN2lwTW1kNUlNbmJHVWVFU1JKeURlRWhROUxjdHZoRHg5NnhISWxUU2VBcDZCR3cyc29zd1JLdnVvNTUySjJkWVlzUUhyT21DblhhZXVkdjU3NTczZEtJb3JhSkhBTDdSMFNUX0xJUHRkOVl3YzZYS0xVZEY2XzAzZEJaS3FkODhxWQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T10:22:31+00:00",
-      "impact": false
-    },
-    {
-      "title": "What Could Ethiopia Do Next About Eritrea? - horn review",
-      "description": "What Could Ethiopia Do Next About Eritrea? horn review",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOVdnZnNOWXF0RnBuOU1Jd25MMVVRTWVveHhMX1Y4ZUdhNmJkRGlxTmdaTTltRkYzdGtuY2NqSTU2em94d1ZvajNZLXpGZFZUbFNlbm9mZy1pbmpPVG5ueG1QdDFjUjhCR1ZBT3dxSVhWYXBEZnFhWnJ1TklVNkYzcGVR?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-26T10:07:20+00:00",
-      "impact": false
-    },
-    {
-      "title": "Polisens interna utskick: Lämna bilen med full tank",
-      "description": "En intern påminnelse om att lämna bilen med full tank har gått ut till poliser nu när den tillfälliga skattesänkningen på bensin och diesel upphör den 1 december, vilket Aftonbladet först rapporterat om . Drivmedelspriserna höjs med ungefär tre kronor och Drivkraft Sverige menar att bränslet tillfälligt kan ta slut på enskilda stationer. Men enligt Daniel Hjerpe vid polisregion Väst innebär inte detta att en massa polisbilar samlas vid bensinstationerna i dagarna.",
-      "link": "https://www.sverigesradio.se/artikel/9350553",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T10:01:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Mer fossilfri el ska säkra nordisk konkurrenskraft - Cision News",
-      "description": "Mer fossilfri el ska säkra nordisk konkurrenskraft Cision News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMzdVNTVBeXQ4MjFMdmxhQkhlM2x0clZibEtlVHVVMnd2cEFjQ1N5MDNWYzZ0a1B4eGhwQlFIYklkYS1XX0JoU0txVExTVWZKc0hTdThWdGEycWs1SUtNb3RVZEJjdXNPZ3FjOW1nVWlvbU5nNVJnTVg4eGtlbF9jVWRON2o0VUpuZ0xYMEZ6emEyYWY1QURHYU1XQ0FDWTVtOFdoQl9ISnp0eFNkYjktbkJ0Yw?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:50:47+00:00",
-      "impact": false
-    },
-    {
-      "title": "Jonas Holmberg blir chef för Göteborgs konstmuseum - Göteborgs-Posten",
-      "description": "Jonas Holmberg blir chef för Göteborgs konstmuseum Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMHFQb1c3MDRGc0puWUpMcEZPQ2l5cEZtWkE3V3BVS1E0RHNZZWR3a0UxV0dUUVpzVVMyZzZMdlJZaDM4Ym9UWmZvWEd3Sm51Wmpxek15ZU1iX1Q5UDhPQmJ4NVp4OEF5UGJMU25VQkYxS0NjelVvU0F0TU1naTlEMjVEVEpORHRrRjdzX3VsSE93VGFkUEZTSGxOVm5mYVBZYTdQS3l6LW5HMXZkM1JlQjV3?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:44:28+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kraftig brand i Västtrafiks gasbuss vid Säve flygplats",
-      "description": "En gasbuss från Västtrafik började plötsligt att brinna vid infarten till Säve flygplats på Hisingen i Göteborg under torsdagen. Föraren upptäckte själv branden och slog larm. – Det fanns inga resenärer ombord på bussen, säger Patrik Chi, presskommunikatör på Västtrafik.",
-      "link": "https://www.svt.se/nyheter/lokalt/vast/gasbuss-brinner-vid-save-flygplats",
-      "source": "SVT Väst",
-      "category": "Local",
-      "published": "2026-11-26T09:32:27+00:00",
-      "impact": true
-    },
-    {
-      "title": "Buss brinner i Göteborg - TV4 Nyheterna",
-      "description": "Buss brinner i Göteborg TV4 Nyheterna",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tVF92YTVfYjExdWNuNnZuQmFkQTE0M213bHpaT0pXUHBzaG9IQ3BYRDRjTGp4VzF1OUtKZXlhSW1oY0pJYnJzODNqZWlERTFERk9Ocks3bTFxcW5zX2xTWUNwVnVFVzdsRy0tX3M2cllQWDh1aWlRS0pGMHp2UQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:23:43+00:00",
-      "impact": true
-    },
-    {
-      "title": "Gasbuss i brand – rök över Göteborg - Expressen",
-      "description": "Gasbuss i brand – rök över Göteborg Expressen",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORkVaSnBVTEFpSUs1MVBuN01BQVNjY2hWejNRNzV4MEZFUzhPMFB6WFJPNmRjODQ4NEJsUGhPbkJfTDJvMFVjakdqc0Via0hCREhucnF5b1AwQnYzcEtoU1Rlc1NlQ1B5QjJxdWMtS1U5MmQ5R3NzSlJsXzlVMEVndTZPU3NRR3N3TmtlM2ZLSVo3YlFmSzdV?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:22:09+00:00",
-      "impact": true
-    },
-    {
-      "title": "Gasbuss fattade eld nära flygplats",
-      "description": "En buss fattade eld vid infarten vid Säve flygplats under torsdagsförmiddagen. Enligt Västtrafiks störningsjour var det en gasbuss, som inte var i linjetrafik. Branden är nu släckt och bussen ska bärgas. Rättelse: Västtrafik uppgav initialt att det rörde sig om en elbuss. Rätt ska alltså vara att det är en gasbuss.",
-      "link": "https://www.sverigesradio.se/artikel/9350542",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:21:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "C-partistyrelse kallar till nytt möte",
-      "description": "Centerpartiets partistyrelse har kallats till ett extrainsatt möte idag. Enligt SVT:s uppgifter ska mötet ske vid lunch och handla om huruvida det finns stöd för att partiet ska välja en ny slags Alliansregering, ledd av Kristersson.",
-      "link": "https://www.sverigesradio.se/artikel/9350522",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T09:11:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Europakorrespondenten: ”Alla kan sätta stopp”",
-      "description": "Alla 27 EU-länder måste enas innan årsskiftet om den nya långtidsbudgeten. Men även om stödet till Ukraina. – Alla kan sätta stopp om de inte är nöjda med resultatet, säger SVT:s Europakorrespondent Niklas Svensson.",
-      "link": "https://www.svt.se/nyheter/utrikes/europakorrespondenten-alla-kan-satta-stopp",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-11-26T09:02:50+00:00",
-      "impact": false
-    },
-    {
-      "title": "Pontarius får fortsatt förtroende av Göteborg hamn - nyteknik",
-      "description": "Pontarius får fortsatt förtroende av Göteborg hamn nyteknik",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3YxQUozNTdaclN4OUhpb2FoNzRlRVNVeURDM0NmWE9kQTdJSmdjaF9ZeUF1cGtSV2tZQ1BzcXJPNDJMTkVtNTJPSkFIbDVDbFpnQkJqLWZZTjB2U2pvMWxudG14Tk1ha2h4aHpscTlKREhOZnZ1RnJoVUlpUTR0aEFiNmw1MGluZTlBdTRJa1pjVjN4WkhMdDhIeW0zSUNrZjB3?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "KONSERT & TV. Anastasía “Göteborg sjunger Alf” – nu som konsertfilm på SVT | Clap Your Hands AB - Via TT",
-      "description": "KONSERT & TV. Anastasía “Göteborg sjunger Alf” – nu som konsertfilm på SVT | Clap Your Hands AB Via TT",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZlYzVThYWWo2VW91U3BuZjJjc2hRa05pX0RKdm1UQVNNUGs4bVZONVhLSjExSm56U1c4cE9VMTZXWVBwbFhOa3dWRTZ4OTB3YlpkN1F2SG5pam9pYm0xLTduUUFBV3ZfNXkweUFxNVJxMlN5dHc5eFRtSGVwQm5iZUdTVG9wSUhhNjVEdGxHaDd3VEZKNEJpQVREYURfemh4bUl2RXBDVVdIc2s3ZnlFM1E3S0I5dFNLX0x1QnBlWk5MSk9hTnRDbW50YWlJbEIxR3FCM1dfeTQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Stoppas från traditionen: \"Har fått acceptera\" - UNT",
-      "description": "Stoppas från traditionen: \"Har fått acceptera\" UNT",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbHd3T3lMdTBySk03bld1Wm9iai0ySThZZ0NkMGZHSzJqU01NaGk5UVdsRXB4X05UM2s3Y1VqZFN1VTExeVYzVUxOUWtSSS04RWVWUF9WaVRFU0dNLWEtLTBISUIyZFFDa29SSFJUbnI5RHNVbVpoZ2xaVDl2R1ZYUzJyMUZRdVpJVHhBN1VtanFDb21Eb3AyTXBoTTdJbUNhVzBlN3dB?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Pontarius får fortsatt förtroende av Göteborg hamn - Cision News",
-      "description": "Pontarius får fortsatt förtroende av Göteborg hamn Cision News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb2E3NFEyalBqaFpRZ202QmxHbWFkYzdaWVNvQlN2WTEwRWJrc0tYVVBraVNfY1NRbWlHaWV2R0pqS01lTXh3TFpMR0tGbDVZWHdFVWZLRHBYb2VKMGFRNm55cWlZZHNWRXR0Q1gzZU44bUE5bzhhUkJqd2hleVZOU3hHWUdIX21FQkNiNlFvcGpvX3lzWVFoREpNQVIyejQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T09:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Räddningsmissionen tar över Katolska skolan av Notre Dame i Göteborg",
-      "description": "Katolska skolan av Notre Dame i Göteborg förlorade sitt tillstånd efter allvarliga brister – nu meddelar Räddningsmissionen att man tar över skolan.",
-      "link": "https://www.svt.se/nyheter/lokalt/vast/raddningsmissionen-tar-over-katolska-skolan-av-notre-dame",
-      "source": "SVT Väst",
-      "category": "Local",
-      "published": "2026-11-26T08:53:47+00:00",
-      "impact": true
-    },
-    {
-      "title": "Räddningsmissionen tar över Katolska skolan av Notre Dame i Göteborg - SVT Nyheter",
-      "description": "Räddningsmissionen tar över Katolska skolan av Notre Dame i Göteborg SVT Nyheter",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckl5ZlpCYjc5QVNJUElYWnFidXpGN1NCak1YYnZBNjVRY3c0NU1IOWhlbXVBN3lCVnVQcTc3bXh3SFpfS0FYbTd4NnVhMUkwUjRlLXBkOEVkVTlaRU9kT0xrMWRjN29SaTV6OUZLNHBUMk9rZlpVY2FaZUttQ3BxaDEyOXZsTk5Ob0pWNFIxQUV6NElLMF9rUUdtcUE?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T08:53:47+00:00",
-      "impact": true
-    },
-    {
-      "title": "Kraftig explosion i Bangkok – minst sju skadade",
-      "description": "Minst sju personer har skadats i den stora explosionen i en oljedepå Thailands huvudstad Bangkok. För fyra av dem är tillståndet kritiskt, rapporterar AFP. Enligt nyhetsbyråns reportrar syntes en pelare av lågor resa sig över platsen när explosionen inträffade, följt av tjock svart rök. Människor i närområdet har uppmanats att lämna området. Enligt oljebolaget ska branden nu vara under kontroll.",
-      "link": "https://www.sverigesradio.se/artikel/9350493",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T08:50:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kristersson inför toppmötet i Bryssel: ”Har inte ändrat uppfattning”",
-      "description": "Nu har EU:s stats- och regeringschefer samlats i Bryssel, bland annat för att slutförhandla om nästa långtidsbudget. Tanken är att förhandlingarna ska gå i mål före årsskiftet, men det ser statsminister Ulf Kristersson (M) som osannolikt. ”Vi är forftarande väldigt långt ifrån varandra. Jag har väldigt svårt att se hur vi skulle kunna landa i en kompromiss idag”, säger han.",
-      "link": "https://www.sverigesradio.se/artikel/9350494",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T08:46:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "War in Amhara, Ethiopia, is Threatening Water Security in the Nile Basin - The Water Diplomat",
-      "description": "War in Amhara, Ethiopia, is Threatening Water Security in the Nile Basin The Water Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlxSTZsakR1V1FSSHdadWkwdS1CWGJSMTQyeHlMV0tZUm9pNlN1NlNHbFZuTHRBYXpKNU54YlczQ05CNHVfWmJxNnhNOFhKemJkajhJQmV3SFpSV3hvYVRzaHhUQWZzdTVvX2VxbEEyT3R6cUVDbXpjaFMzUlRESnhYXzFuckZseXFody1xSUhWNTBnSVhoWjgtNFJsa29qcVE?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-26T08:39:28+00:00",
-      "impact": false
-    },
-    {
-      "title": "War in Amhara, Ethiopia, is Threatening Water Security in the Nile Basin - The Water Diplomat",
-      "description": "War in Amhara, Ethiopia, is Threatening Water Security in the Nile Basin The Water Diplomat",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2s4eC1KVmQzcGU5N2NxRTZSc2ltdUhXUGNUN1F6SXo3M0VYNmEyNlpzYXA5aUxfajBFMk5rZl9HN0ZWWXNnRmJHbGpMM0tCVUJFZ1ZBczk0ZTRScE0xQ0NSamdSQlotYWs0OUlvUnNsS3U2dDdqblIwVFhsRUJsQklNWWViSHVuc2NjV2RxdTE1TjRWUTE1VWtMNFZ3NHYyUTVZ?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-26T08:39:28+00:00",
-      "impact": false
-    },
-    {
-      "title": "News: MP urges permanent ‘treason law’ targeting #Ethiopians accused of collaborating with #Egypt He accused Egypt of pursuing an undeclared war against Ethiopia, alleging that Cairo was seeking to prevent the country from securing its water rights, partic - Facebook",
-      "description": "News: MP urges permanent ‘treason law’ targeting #Ethiopians accused of collaborating with #Egypt He accused Egypt of pursuing an undeclared war against Ethiopia, alleging that Cairo was seeking to prevent the country from securing its water rights, partic Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTDZsdERLZ0t1aUNFemkzYjZFVEVUY2YwdXR3M282c1dscW0xT1BWQ0g2SmZGMHZualFYbzJfZ3dNOXNqeDNCM203dGFSSnVaaVlsUk4yc3VDdnEzTHBMbHJPMTc4UXFjd3RyWHZiQWhxRDZZeTIxQ0tCdE5CcGxBVnJMc1BhZGh3NWgwQVoxQi1CclVtTUx6ZFQxc3BWX2hUcG9oSFBYX2pSWEZtNFNlREkwQ3poY0R6UmFPTW5HcE1hZnNpMUVEeGlZOE5Fcjk1V29OMFRueFIzVVJVY0Vn?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-26T08:38:45+00:00",
-      "impact": false
-    },
-    {
-      "title": "Stor explosion på oljeanläggning i Bangkok – flera skadade",
-      "description": "En stor explosion har inträffat på en oljeanläggning i Bangkok, Thailand, rapporterar AP. Flera personer ska vara kritiskt skadade.",
-      "link": "https://www.svt.se/nyheter/utrikes/stor-explosion-pa-oljeanlaggning-i-bangkok",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-11-26T08:37:39+00:00",
-      "impact": false
-    },
-    {
-      "title": "C-toppar möts i dag – i blixtinkallat möte",
-      "description": "Centerpartiet har kallat till ett extrainsatt möte med partistyrelsen och riksdagsgruppen under dagen. Syftet är, enligt SVT:s uppgifter, att undersöka om det finns ett stöd för att rösta grönt till Ulf Kristersson på måndag.",
-      "link": "https://www.svt.se/nyheter/inrikes/c-toppar-mots-i-dag-i-blixtinkallat-mote",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-11-26T08:32:28+00:00",
-      "impact": false
-    },
-    {
-      "title": "Museichefen slutar – återvänder till Göteborg - Barometern-OT",
-      "description": "Museichefen slutar – återvänder till Göteborg Barometern-OT",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM25XV2E5c3FWU2NMQjZzcFZKYWFhdnUtZ2VQbGxkbUo0SXgwX2FZM3dVZG1MRVo4aE9VeG03WXdiSjY5MktjVTQwX2RzYnhNcXdDRW1hTjVHSkFqeExpQzNUTlZlQXdzR1EybFlDOXAyNllyUUt1c0tYTnEwZ2NSelRqVXE?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T08:31:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Obehörig domare dömde brott – runt 20 mål i Borås kan tas om",
-      "description": "En man dömdes för penningtvättsbrott och bidragsbrott – men domaren var inte behörig. Nu agerar Riksåklagaren – och ytterligare 19 mål i Borås tingsrätt kan behövas tas om.",
-      "link": "https://www.svt.se/nyheter/lokalt/vast/obehorig-domare-domde-brott-20-mal-i-boras-kan-tas-om",
-      "source": "SVT Väst",
-      "category": "Local",
-      "published": "2026-11-26T08:30:33+00:00",
-      "impact": false
-    },
-    {
-      "title": "Henrik Vinge: Hoppas kunna få ett inflytande",
-      "description": "SD deltar inte i några förhandlingar med de övriga partierna och har sedan valet gått i opposition. – Men vi hoppas på att kunna få ett inflytande genom förhandlingar, säger Henrik Vinge (SD).",
-      "link": "https://www.svt.se/nyheter/inrikes/henrik-vinge-hoppas-kunna-fa-ett-inflytande",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-11-26T08:13:04+00:00",
-      "impact": false
-    },
-    {
-      "title": "Marmorstein: ”Jag har aldrig varit med om en sån här infekterad interndebatt”",
-      "description": "Centerpartiet splittras inför omröstningen om Moderaternas partiledare Ulf Kristersson som statsminister. Ett förtroenderåd kan samlas i helgen.",
-      "link": "https://www.svt.se/nyheter/inrikes/marmorstein-jag-har-aldrig-varit-med-om-en-san-har-infekterad-interndebatt",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-11-26T08:10:30+00:00",
-      "impact": false
-    },
-    {
-      "title": "What will make or break the EU in 2027? Analysts weigh in - The Parliament Magazine",
-      "description": "What will make or break the EU in 2027? Analysts weigh in The Parliament Magazine",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjM0aUFlOWVrWkhnR05PdktPY3FVTHltcGpjTmxrSmtaRTgyZkV1aVlRcnhfaGpBY0Q1RFBxellIck15S3oyR2lRcTFjdVJhbjJuczJJS3puX2RBQlBLTE44SlJCcGMwQWFJQVhUcHhuYlFrUHJLYnR4WVphX1AtY3hhanRTVjlzNTUwVW9Sb2ZWUQ?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:08:27+00:00",
-      "impact": false
-    },
-    {
-      "title": "What Worries the World – November 2026 - Ipsos",
-      "description": "What Worries the World – November 2026 Ipsos",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMSC1vVzVZM041bWtWa2FPSTkzZDBDYnM1SV96eENhS19VdkVpQmgtdDE2WG1VNkU1NHlLVDJYYlA4WGxYV0pYV3QzQUJORU9TeEZ5NXVR?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
-      "description": "US-China Relations in the Trump 2.0 Era: A Timeline China Briefing",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Asia's economic powerhouse - Singapore Economic Development Board (EDB)",
-      "description": "Asia's economic powerhouse Singapore Economic Development Board (EDB)",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNlVVYlV3bDhEcGdMT0xBZXlGZWJJZXpKakNJbkRYUjlHTDhlYTNnSmxWaEt4TnRqZWhncnRZR19CVGlrZ1g0ZDVPa0NpcVdEemNsZGRkaVg?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "What Is a Cashless Society and How Does It Work? - Britannica",
-      "description": "What Is a Cashless Society and How Does It Work? Britannica",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTFwcGdyQ2JjNDlWSmQyRk9ZbXZ2enZkQjYzdUl2OVNZLVNpLUFnY0ZjSUV4R3N6dlVkNHJwWHFUc1JaMnBRNG9BZDROcnM1S2duQTZubl9IVGZSWm4xWnlNbzNySVA2YmJ0MGtxaDRmSUNua0NSbWVVWkd3U2MxWVNuaVhDUzA?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Safeguarding the UK against economic coercion - Chatham House",
-      "description": "Safeguarding the UK against economic coercion Chatham House",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUxfNURxREVtTlZRWThQUWF3eVpMNjYtcVJ4bEE4OUxpWGxLb0h1cF81SlhWOUg0TkVCaDNnTUJHdTRlYkRJMzNPUXUtTUN4OE91SzVaY1FYTks0ekcxMTNxbXRIM1A1NjdySG9WU0dqRHNpWTVXT0diejlpdkhzekZKRng3TGppY0JoLWJOUVdINnpFalFuR2xCS2Nud2ZCVGRkaTBIN1JVSmJYV2J1UWg2Rm8?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Safeguarding the UK against economic coercion - Chatham House",
-      "description": "Safeguarding the UK against economic coercion Chatham House",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUkZVb0NISWdnUmVTRGJjYktsQ2Y5ZmxGUW5TTENJd0VtZF9vaHBST0N2aXYyS0Q3R3MxSnFFTFM0aVhZT0tySEFqX1IwZTNnUzZUZWt6eEFHb0ctU1JfSkV4b0p2UEJsZXNYUDBHTS1IRGg0aTNjUTJRODhFcnZrcEJKbGNmZXR2b3EwV2lReWtHbUZTQlA4OVluTExueXBoMjFqb3Nod2JQRjZ4aWpfMl9WNUs?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Safeguarding the UK against economic coercion - Chatham House",
-      "description": "Safeguarding the UK against economic coercion Chatham House",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVJ3ekY3TjdCNDMyWl9SdTZ0UmFDa1JndlIyNjVBeXR5Z0Z1VUs0Ykc3U3RXRXRBMkdWM3ZVaHVFcWxOSXhzZUxGR245YzlNRWRvZDZpdE03bTYwd3kwX3ZSTUxZSEhxZDY4WlU1X2g3Wms1NDZ4RlJYLVlqVFBWTDhOOVVNSlFhZTd5NXFqb0tlY2daQXRVVHFVSHpNMGw1a011dkIxOW5fN3h6UFg1T3RaTQ?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Safeguarding the UK against economic coercion - Chatham House",
-      "description": "Safeguarding the UK against economic coercion Chatham House",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0QxTE00dHVpUjJWNzVqdm1ERTdFZ3loTW9fWTJMNzRQUHFIZWVkVkQwT3pVWWZ2Y1VQY05zSXV5Unk0dnBzRDdPYXk2aDR2cWg4S2JxZzhsdkg0a0JNdHc3TWNFWUpEd3dqQ2VGbHVSQzNKbjh1SkQwUVJuLTdXdlI3cXZyM3YtWXZOLUxNQ1daV3phSXB6a3Y3amlObEZKcmg0TFNWRkppeFYxRWlENjRLR1g?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-11-26T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Vem är Jensen Huang?",
-      "description": "Techentreprenören och Nvidia-grundaren avgick som vd efter en misstänkt kinesisk honungsfälla. Men elva dagar senare var han tillbaka på posten. Det här vet vi om Jensen Huang.",
-      "link": "https://www.svt.se/nyheter/inrikes/vem-ar-jensen-huang",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-11-26T07:56:38+00:00",
-      "impact": false
-    },
-    {
-      "title": "Rekordmånga tar gymnasieexamen",
-      "description": "Andelen elever som tagit gymnasieexamen på tre år är rekordhög, visar ny statistik från Skolverket. I våras tog 83,1 procent av eleverna på högskoleförberedande program sin examen på tre år. Motsvarande siffra för elever på yrkesprogram är 76,7 procent. Det är de högsta andelarna sedan 2011, enligt Skolverket.",
-      "link": "https://www.sverigesradio.se/artikel/9350433",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T07:55:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kristersson (M) om EU-mötet: Kommer bli en batalj",
-      "description": "Inför ett extra insatt EU-toppmöte ska man diskutera EU:s långtidsbudget och stöd till Ukraina. Sveriges statsminister Ulf Kristersson (M) menar att vissa länder står i vägen för stödet till Ukraina. – Det kommer bli en batalj i dag, säger han.",
-      "link": "https://www.svt.se/nyheter/utrikes/kristersson-m-om-eu-motet-kommer-bli-en-batalj",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-11-26T07:51:06+00:00",
-      "impact": true
-    },
-    {
-      "title": "Upplagt för storbråk på EU-toppmöte",
-      "description": "Statsminister Ulf Kristersson (M) räknar med tuffa tongångar på det extrainsatta EU-toppmötet där långtidsbudgeten står i centrum. Men där nya pengar till Ukraina också är en stridsfråga. – Konflikten är på högkant, säger han i EU-nämnden.",
-      "link": "https://www.svt.se/nyheter/utrikes/upplagt-for-storbrak-pa-eu-toppmote",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-11-26T07:38:39+00:00",
-      "impact": false
-    },
-    {
-      "title": "Källor: Nvidia har stoppat chipleveranser",
-      "description": "Nvidia stoppar nu leveranser av chip till fyra sydostasiatiska länder: Malaysia, Singapore, Thailand och Indonesien, rapporterar Financial Times. Åtgärden ses som ett led i att USA skärpt sina exportrestriktioner för att hindra Kina att få tillgång till AI-datorkraft.",
-      "link": "https://www.svt.se/nyheter/utrikes/kallor-nvidia-har-stoppat-chipleveranser",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-11-26T07:27:49+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ebba Busch (KD): Inte gamla Alliansen",
-      "description": "På måndag kan Ulf Kristersson (M) få grönt ljus att leda Sveriges regering i fyra år till – förutsatt att han får med sig Centerpartiet. Centern har under veckan fört samtal med M, L och KD. – Det går bra, säger KD-ledaren Ebba Busch om kontakterna.",
-      "link": "https://www.svt.se/nyheter/inrikes/ebba-busch-kd-inte-gamla-alliansen",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-11-26T07:24:47+00:00",
-      "impact": false
-    },
-    {
-      "title": "Tioårigt konstprojekt om Lindholmsförbindelsen inleds i december - Göteborgs Stad",
-      "description": "Tioårigt konstprojekt om Lindholmsförbindelsen inleds i december Göteborgs Stad",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYkpxbXR4alQ4Vnl2UkhEdHE3ZHVBbkktOHJWQjEwaWxOeUE0RnZMamVrbU15NU5jZkxYZ0d3enNmWEtRWnpaYzBpd1ptenhSWW5hd2x5YVFWRnNENWhqV0hQTi1kWG44bWtIZjk0OUthSk15R00xdV9yN0JlLXBKRDZNQW1vUFVGN2NtYnNnOWVmLXdsQWtoMHk0VWJGVGJmM2hTMXBkY19RR29lUXdFOGFGOFEwb3lUMkM3aWVNRzBaV0V3QkMxaHAxQlVtU0R1eFh3M3dfZlFkMWtrMFdRRTB3NlNlSlF0cVE1OWpyR0htYnMxV0NmTDB0dnlCV3JjakZWZDdB?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T07:02:59+00:00",
-      "impact": false
-    },
-    {
-      "title": "Varningen: Kan påverka vården i Malmö om sommarlovet stoppas",
-      "description": "Om sommarlovet stoppas på vuxenskolans vårdutbildningar i Malmö kan vård- och omsorgsförvaltningen problem med att hitta tillräckligt med personal. Den menar utbildningschef Jonas Svensson i Malmö, efter att Skolinspektionen har förbjudit vuxenutbildningen i Göteborg att ha uppehåll i sina utbildningar under sommaren. Alla elever inom vård- och omsorgsutbildningen i Malmö erbjuds i dag sommarjobb. Men det argumentet har inget stöd i lagen, säger Claes Börjesson på Skolinspektionen.",
-      "link": "https://www.sverigesradio.se/artikel/9335331",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T07:00:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Trump och Ruttes uppmaning: Utvidga inte kriget",
-      "description": "”Utvidga inte kriget” – det var uppmaningen till Ryssland i USA:s president Donald Trumps och Natochefen Mark Ruttes gemensamma uttalande. De två ledarna träffades på residenset Mar-a-Lago i USA natten till torsdagen.",
-      "link": "https://www.svt.se/nyheter/utrikes/trump-och-ruttes-uppmaning-utvidga-inte-kriget",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-11-26T06:58:32+00:00",
-      "impact": false
-    },
-    {
-      "title": "Över 12000 bekräftat smittade av Ebola",
-      "description": "Över 12000 människor är nu bekräftat smittade av sjukdomen ebola i Kongo Kinshasa, visar officiella siffror enligt Reuters. Över 5900 har dött. Det är det näst största och näst dödligaste ebolautbrottet som någonsin registrerats. Bara utbrottet i Västafrika mellan 2014 och 2016 var större.",
-      "link": "https://www.sverigesradio.se/artikel/9350380",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T06:44:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Han blir ny museichef på Göteborgs konstmuseum - Västerbottens-Kuriren",
-      "description": "Han blir ny museichef på Göteborgs konstmuseum Västerbottens-Kuriren",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTBkMzVER0dRNkdwSUk4dFFNTm5ERTJPR1VqOXdJcXZNLUhaWkhFTFdvWVgwYUhmRzBlZjlIZ0dBUkdVd01rQXBfYUh3eEtmdjZqa21QN3Nob3MxUVZ5bk0zeVlOdHoxLVYzMW42bkduRlJ3QWdrejRfWkQ2ZmVFdnJqdW1XSUNj?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T06:37:44+00:00",
-      "impact": false
-    },
-    {
-      "title": "Efter flodvågen i Nepal – nära 5 000 saknas fortfarande",
-      "description": "Närmare 5 000 människor är fortfarande försvunna efter en av Nepals värsta översvämningskatastrofer. Regeringen har lovat ekonomisk kompensation men den har inte nått alla. Det är också oklart var de drabbade ska bo i framtiden. Idag, tre månader efter katastrofen, står de söndertrasade husen fortfarande kvar vid flodbädden i staden Bidur. ”Huset är borta, affären är borta och jag överlevde med två sekunders marginal”, säger Subash Shrestha.",
-      "link": "https://www.sverigesradio.se/artikel/9350238",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T06:32:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Minst två döda i Charkiv efter ryska attacker",
-      "description": "Ryssland har riktat nya attacker mot Ukraina under natten. I storstaden Charkiv har ett flerfamiljshus träffats av en drönare och två personer har dödats, uppger regionens guvernör. Även Ukraina har attackerat mål i Ryssland i natt, bland annat ett industriområde där en stor konstgödselfabrik är belägen. Fabriken producerar komponenter till ryska vapen, skriver Kyiv independent.",
-      "link": "https://www.sverigesradio.se/artikel/9350373",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T06:22:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Branschorganisation vill se elstöd till småföretagare",
-      "description": "Höga elpriser kan tvinga småföretag att pausa eller lägga ner verksamheten, den varningen kommer från branschorganisationen Företagarna. Regeringens elprisstöd gäller hushåll, medan storindustrin har skattelättnader. Företagarna kritiserar att att småföretagarna inte omfattas av elstödet. ”Det är fruktansvärt. Vi blir nedringda av medlemmar som inte riktigt vet va man ska göra”, säger André Nilsson, näringspolitisk expert på Företagarna.",
-      "link": "https://www.sverigesradio.se/artikel/9350176",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T05:50:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Ethiopia to Complete $1 Billion Bond Revamp by Mid-December - Bloomberg.com",
-      "description": "Ethiopia to Complete $1 Billion Bond Revamp by Mid-December Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNakt3TWNVaWdxc2FlVjI4TGRHckFOcm9lemhjbnZSZHg3MTlyNUNYdHhHSlVDS1RZLXdKcVF3eVZMa1otdGx5U2JFbmZhSl9NVWtBdVNFT1I2N0lObGlET2RqWklEdG8wOUZsTkhia2FjbDBmejJ4Wk14WFdjNWNxaUk4VG8xQ05kRFNzVTVZcjBrcm9MQWpuaGg4c1ptb25TRVhLaXJhSjM4ZzFiWkFKUUp1UQ?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-26T05:39:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia to Complete $1 Billion Bond Revamp by Mid-December - Bloomberg.com",
-      "description": "Ethiopia to Complete $1 Billion Bond Revamp by Mid-December Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEd1RU1JNHBoYU9oYXM1a2pfZ3piZjF6ZTRZeDJnZ1BBZEVTT0U5MEtZSW1Gc0pvYmxWY29zRFBiaThwVXRuY2dzM04wMTFGVXBBWnc1NDM5QVJ2Z25PMWt3SEN1cnpib0hYbUYyQzd5d0JFa2Q4Y2tIWHlTR29GejhCZDJCTDBob0dKV2dpZnByZDY0blgxVjZQUW1zSTgyNS1vMWZCMHE0dXdfSGZIV3hta3QwalZPc3dZT0hDLUpNOXR4TTRwRjg5STQ?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-11-26T05:39:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Minst 13 döda efter gruvolycka i Indonesien",
-      "description": "I Indonesien har minst tretton gruvarbetare bekräftats döda i en översvämmad guldgruva. Flera saknas fortfarande, enligt nyhetsbyrån AFP. Gruvan som är illegal fylldes med vatten till följd av kraftiga regn i början av veckan. Räddningsinsatsen beskrivs som komplicerad då gruvan består av flera schakt med ett djup på 100 meter.",
-      "link": "https://www.sverigesradio.se/artikel/9350357",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T05:37:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Sverige vill fortsätta hålla stenhårt i EU-pengarna",
-      "description": "EU:s stats- och regeringschefer samlas i Bryssel för att försöka närma sig en överenskommelse om långtidsbudgeten för 2028–2034. Målet är att nå en uppgörelse före årsskiftet. Sverige och sex andra medlemsländer anser att det senaste kompromissförslaget är för dyrt. Under toppmötet ska ledarna också försöka enas om finansieringen av nästa års stöd till Ukraina. ”Om vi ytterst inte kan enas om en ny långtidsbudget så äventyras hela EU:s långsiktiga stöd till Ukraina”, säger statsminister Ulf Kris",
-      "link": "https://www.sverigesradio.se/artikel/9350291",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T05:23:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kommer Rambo från Göteborg? - Sveriges Radio",
-      "description": "Kommer Rambo från Göteborg? Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPUUJpLUFvQ09iQkh0NjYtVVNCY2xMTV9PTkZZMGtqMDhwMXRZbHpwdi1hZHE3YTR0ZGVaOFhRZkNKa0sxV1RMNmw2ZE5Tdm5RWmVsSGE1MGZCSkI0UFR3RFhrOHZqZFRRb2VHUw?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T05:08:44+00:00",
-      "impact": false
-    },
-    {
-      "title": "Göteborgs okända prins: Jag kallar kungafamiljen mina kusiner - ETC.se",
-      "description": "Göteborgs okända prins: Jag kallar kungafamiljen mina kusiner ETC.se",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONW5UREJsc2YzY3JpR1Uwc0V1ajcxd2UzMm4zSVE0d1NVa3k2MVFQeHNMdG1GQjdGSEhxUmpVcnQyNzF1Uk50ZWJpUXl6RnMyekNZekV6RjJKTDVsdGR6ZFBZWUV4WldRN1hDamppeTRuN0pfZTBqcDRiOTRQcEEyVjdWSF9ULThONTZtWGp3dFY2dFNKYzhsTVc0VEdneUxqMXJZS2U4ZWs?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T05:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Japanese Firms Explore Opportunities in Ethiopia’s Green Telecom Infrastructure - EtBusinessView",
-      "description": "Japanese Firms Explore Opportunities in Ethiopia’s Green Telecom Infrastructure EtBusinessView",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFhzaFZRRnYzN3VScVF0TDhYZmQ1VlYyMmhXb1I0Yk5mN0hndG5Hai01M3E3WVBud3BpVi1wM0JhU1lWNEdWNUttZnpvQVFnWUllRVJydG5meThmT3FZTE1lRW8zTUlUdFRuME0tSXVNellad1JfejlmOU8wOVpmdUhncXBObXlpZUYyYjJNVllwUkc5MkV5ZkNyM1U2UXdnZ0tlNDFqOGJjTlJOZzY1ejJOUUZiX2Z1?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-11-26T04:59:35+00:00",
-      "impact": false
-    },
-    {
-      "title": "Efter tolv års planering står det nu klart att det inte blir några bostäder på det tidigare industriområdet i norra Nol. - Göteborgs-Posten",
-      "description": "Efter tolv års planering står det nu klart att det inte blir några bostäder på det tidigare industriområdet i norra Nol. Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUHdnOTdJSGhDRnNMdFl5bHd2ZEx1bGVFS1NueHNMcE1MRTJvN0l5X1hsRGsyR1lXX2loZ0drTkttbE1wS3Y3N1hXOVBXSTJWdC1HYXM0ZWJfUkF2V2YwMmRGUnhRSC1VVjVoMmVrckFCVVQ2MDNZY1Zhal9YaGFYb2NKV282LXNxWjZ3UjRkX1dlbmI0WHBNeW5PZ2h0UWdkeEtva0Z3YWtDdU0tUVdRal9wZkotWDlDVV9qbklPeENSS3ZDM0E?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T04:56:28+00:00",
-      "impact": false
-    },
-    {
-      "title": "Vuxenutbildningar i Göteborg ställs in efter förbud av sommarlov - Sveriges Radio",
-      "description": "Vuxenutbildningar i Göteborg ställs in efter förbud av sommarlov Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObFhlTjZsRzdSSldwT0ZZclF0a3hiTnFwTUk4QTVLNVU0VTJKejE1T0twUHdnZEs0OW9Ub1d6WVdKX2FEcmZKaTlkXzdCTGtjNXNOVDdnTUtyT1QwQVplYXZoMlEzWm8xZ3pQWmFIOWZ3djhENHBGYTF1WGR0Wi0ycU50d2hyd2wydHZMUkRMZkczYTJDZU9BMThfdUhRR29EMjRN?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T04:55:41+00:00",
-      "impact": false
-    },
-    {
-      "title": "Beskedet: Ställer in kursstarter efter sommarlovsförbud",
-      "description": "Kursstarterna på fyra vuxenutbildningar i Göteborg ställs in efter att Skolinspektionen förbjudit dem att ha sommarlov. Det handlar om utbildningar inom försäljning och turism bland annat som skulle ha startat i januari. Ett 80-tal personer har sökt utbildningarna men får nu vänta i mer än ett halvår på att få starta. Vuxenutbildningen i Göteborg och Skolinspektionen är inte överens om hur skollagen ska tolkas och det är inför hotet att behöva betala miljonböter som Göteborg nu agerar, säger sko",
-      "link": "https://www.sverigesradio.se/artikel/9330182",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T04:55:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Konst för 25 miljoner ska förstöras - Göteborgs-Posten",
-      "description": "Konst för 25 miljoner ska förstöras Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaldvbkh3and4cmozUDZpZTFYZ3luQjZIX1NQMDJadnFjVnNpbGJjV2Q5VFZLWGIzYWl3YzBNUHFpOFUyQ1Y3RXVjMnJMcnAtLW0xdnVfME9Obk9RdGwxREpnVUNyRzNYU3dWeGZidUpMNFF5X1lrUTE1VE1ZdUhUYl91QXh6S3JfLUhQcEttX2xSSENJWG1NWnRCWUpDOFl0M25lYnRJVlhGUm9pejNUSVZvQWFqX1Zvc3Zv?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T04:52:03+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kartläggning: Rättspsykiatrin inte redo att ta emot barn",
-      "description": "Många av Sveriges Rättspsykiatriska kliniker är inte förberedda på att ta emot och vårda barn, det visar Ekots kartläggning. Samtidigt kan fler barn komma att dömas till rättspsykiatrisk vård, inte minst efter att straffbarhetsåldern sänktes från 15 till 14 år i september. På den rättspsykiatriska kliniken i Säter berättar cheföverläkaren Fredrik Åberg att de i nuläget inte har lärare, barnpsykologer eller barnpsykiatriker anställda.",
-      "link": "https://www.sverigesradio.se/artikel/9346363",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-11-26T04:49:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Volvos skräcksiffra skakar Göteborg – flera varsel hotar - Carup.se",
-      "description": "Volvos skräcksiffra skakar Göteborg – flera varsel hotar Carup.se",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02ZDBhd09LZFhZTXRUWE1wbHQyR0lncEFJS0JBMlpQZm1XS2xmUnRTQVI5RThnWHh0VEE1OWFpNlU5Q0tkV1lfbS1NRkhjaGhXenJHdHZfeTVIbGFzUlRMRXUyQWRHMkFuRWxQT0RaNmpLS25qYkJoTVVqVmo?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-11-26T04:46:03+00:00",
-      "impact": false
     }
   ],
   "feedErrors": []
