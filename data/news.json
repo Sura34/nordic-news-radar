@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-17T22:50:44.732625+00:00",
+  "updatedAt": "2026-12-18T02:25:09.008562+00:00",
   "articles": [
+    {
+      "title": "Arabvärlden tvivlar på förändring efter Israels maktskifte",
+      "description": "Ledare i både väst- och arabvärlden hoppas att Israels maktskifte ska innebära en nystart i relationerna med landet. Bland människor från olika delar av arabvärlden som Ekot träffar i Doha är förväntningarna betydligt lägre. ”Ingen ny regering kan sudda ut bilderna av barn som bränts ihjäl i Gaza”, säger trebarnsmamman Ola från Egypten, som tvivlar på att Israels politik gentemot palestinierna kommer att förändras.",
+      "link": "https://www.sverigesradio.se/artikel/9367546",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-18T02:05:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Unga lämnar Sicilien – kan få betalt för att stanna på ön",
+      "description": "Unga på Sicilien i Italien kan snart få ett stöd varje månad för att stanna kvar på ön. Det handlar om ungefär 5 600 kronor i månaden som 18- till 25-åringar kan ansöka om och som kan gå till till exempel hyra och utbildning, rapporterar BBC. Sicilien är en av Italiens fattigaste regioner och lokalpolitiker har länge kämpat med att många flyttar därifrån. Åtgärden beskrivs som ett experiment - och som mest kommer 2 000 unga få stödet.",
+      "link": "https://www.sverigesradio.se/artikel/9367561",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-18T01:06:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "description": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "category": "Tech Radar",
+      "published": "2026-12-17T23:34:10+00:00",
+      "impact": false
+    },
+    {
+      "title": "Trump administration’s top economic diplomat Jacob Helberg stepping down: First to ABC - ABC News - Breaking News, Latest News and Videos",
+      "description": "Trump administration’s top economic diplomat Jacob Helberg stepping down: First to ABC ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVcyUTFuMU1hOTJKanhrR2ZDMjFXcWtkOEVHU21MQUQ1YVR6Zy1xOEt6ZjFwaE1wcy1qMF9QalQ0Um5JVGMwQWhNTW1KTEJPVF9RaXhuSG1jQXRkb3hkNmR4UWZCbms5cTlSUVNuRElsV3FBeVdaaEtXdGp5bnJSZ0Y2MnI5OXlqc1JIc19pSy1BbUxScG5LalZtV05EcWZnZmM5emM1WmtwUU5paFBqcEFBVlDSAboBQVVfeXFMTzYzZFVfR3VUWGJpZFlsYjlRV0lSWFl6WmRuOWd3U0JlM2U3aGdneEgtWUUwSDdHTy0zcDJTbEs5cGctUTkxZ05BeC1BcmhsZFBpVnZnVXFjLUZwTk5oS0J4WW9qNWk1TGEtTEVDMmQ1SF9rREJQaEp4VzA1OUpRVXpSUGkweUFJTWlqQkJDQ1RCWi1tdThJcHZvT2FYWGdfSmdraWtwdVV3Mms0dG5UWG56RS1TOHZaQVZn?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-17T23:26:15+00:00",
+      "impact": false
+    },
+    {
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "description": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query and stores the result as an Apache Iceberg table in the AWS Glue Data Catalog, so repeated, complex queries run faster. In AWS testing, a Glue Iceberg materialized view ran a representative analytics suite more than 9x faster than querying the underlying tables directly. Data teams that once stitched pipeline stages together with orchestration cod",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T22:56:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "S&P raises Ethiopia rating on substantial progress in debt restructuring - Reuters",
+      "description": "S&P raises Ethiopia rating on substantial progress in debt restructuring Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1gzVXB1WFdTMmVCbXc3MzdMR2NNN2FzNV9qWnQwSE1MZlBQZEJLV3VCcFBjQURzQTdNTjZyV2tMazh4ck41ZzdHSmhfN2dzb29hTVY0dVZGTXhhWXRHYUItTjc0OVFlV3NyaTJQcnJoQzJBaVB0dFlod0dua0JGc0pydHJ2Qmo2eU4wYWxJdnFubkd3SGFKdlRqNzB3OGl2V0ZBZUdRSmo3T0pGOUZzeWN2S3I?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-17T22:53:24+00:00",
+      "impact": false
+    },
     {
       "title": "PHP Foundation Security Releases – December 17, 2026",
       "description": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches. We recommend upgrading to the latest patched version for your PHP branch. Refer to the article for the most up-to-date and complete information.",
@@ -74,12 +128,30 @@
       "impact": false
     },
     {
+      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
+      "description": "AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves. A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormat",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T22:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "USA-kännaren om Trumps veto: Politiskt är det hål i huvudet",
       "description": "Kongressen har med stor majoritet hävt president Donald Trumps veto mot lagförslaget som kan offentliggöra fler Epsteinfiler. – Politiskt är det hål i huvudet, säger USA-kännaren Jakob Stenberg.",
       "link": "https://www.svt.se/nyheter/utrikes/usa-kannaren-om-trumps-veto-politiskt-ar-det-hal-i-huvudet",
       "source": "SVT Utrikes",
       "category": "World",
       "published": "2026-12-17T21:47:49+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "description": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only for Outbound Campaigns and Customer First Callbacks, AMD is now supported for agent-initiated outbound calling workflows in Amazon Connect. This expansion addresses two key challenges faced by contact centers: agents having to recognize and handle voicemail manually, and agents missing or only partially hearing customer voicemail greetings when legal",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T21:10:00+00:00",
       "impact": false
     },
     {
@@ -97,7 +169,7 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5na01nUVJKMnJMYm1KWjNlbktSYWVUVVFXdUxrWXpjYk9QZVRqMGxjdHZkRlI2cWJhZDBlbUpMWTRYX2xpVDJ1UXZHV19EOE5aWkVOYnVKLXhBTTQ5ZFFzUTNVQmRnT2JOQmEtc0tXR1F3clppcFRGM1FCc0xPT1E?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
-      "published": "2026-12-17T21:01:23+00:00",
+      "published": "2026-12-17T21:00:30+00:00",
       "impact": false
     },
     {
@@ -107,6 +179,15 @@
       "source": "Ekot",
       "category": "Sweden",
       "published": "2026-12-17T20:06:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Överbeläggning på Sahlgrenska efter covid och influensa - Sveriges Radio",
+      "description": "Överbeläggning på Sahlgrenska efter covid och influensa Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYU5jZGlEc214YjVia0Zfd25Lc3NLNERObDZxZFhac0oydVNGVzlaQWRtRVNtdUFmQzhSTTVPOF9JV3YxVk10Vm1xaWlySHpWWTJ0U0FleXZTc3RndDhvNXRIb2lrdnB3ODZ1VVRIcDJDR2c2ZE9hUGg0WTlYZ2VVNzh1SmZSU0dYSDFLRGJ2Tk9TaTRS?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-17T19:56:31+00:00",
       "impact": false
     },
     {
@@ -227,6 +308,15 @@
       "impact": false
     },
     {
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "description": "AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang",
+      "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "Kubernetes Blog",
+      "category": "Tech Radar",
+      "published": "2026-12-17T18:30:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Förskolorna i Göteborg om sjukläget: ”Mycket” - Göteborgs-Posten",
       "description": "Förskolorna i Göteborg om sjukläget: ”Mycket” Göteborgs-Posten",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQanhuRGtrMDctQmZpdVFOWkNoU1hlMnN6SGljS3VjMlRiRTNYWGR4ZVVBeDVMQ2VyNmRBX2FHOUZ3VzJOc0IxM1A4M1BWMENJVFUxSVc3NndqSlZnc3ZzekxHblVOWjY0dXBmZk4zZFlBdDNBemg4ckNiOVNkNTRwNDJLR3VhRzk4NER3cjdZQV9JT1R4c3Y4RnBIRE9QWl9ZRkhrZVFZS0JqcHNnTm4w?oc=5",
@@ -254,6 +344,15 @@
       "impact": false
     },
     {
+      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "description": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T18:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
       "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
@@ -263,9 +362,9 @@
       "impact": false
     },
     {
-      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-      "description": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe ",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "title": "Amazon CloudWatch now supports AWS Config configuration items",
+      "description": "Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T18:00:00+00:00",
@@ -326,9 +425,18 @@
       "impact": false
     },
     {
-      "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
-      "description": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account. This makes it easier for users to identify the account they are working in and find the resources available to them. You can configure the account color, Visible services, and Visible Regions settin",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+      "title": "Can low-cost group therapy improve mental health amid conflict? Evidence from Ethiopia - IFPRI",
+      "description": "Can low-cost group therapy improve mental health amid conflict? Evidence from Ethiopia IFPRI",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0ZxWUg1enIzRmpMclV5dlpsWWR1SVpIME9jLWZud1dobkYzX0hwWlMtdWFWT1AxY0lPVmk4VFFQN01QdTYtbVM2UzhRYTZIa0tYTVJsRlNCTmNHX1JUOFNZWGwxbmEwLVF0V0hHNFVtc2Q1SGxVYld1ZFVpNktWMVZPTHRiTUZSM2NzZlJQdmJrSjZDcEdDdnQxcllsR19oRGlrSUszbm1MYWRLYW82QXpCTQ?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-17T17:09:27+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon S3 server access logs now support field selection through Amazon CloudWatch",
+      "description": "Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis. Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the Amazo",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T17:00:00+00:00",
@@ -347,6 +455,15 @@
       "title": "Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)",
       "description": "Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T17:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+      "description": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administrators can set a custom account color and control which services and Regions appear in the AWS Management Console for authorized users in their account. This makes it easier for users to identify the account they are working in and find the resources available to them. You can configure the account color, Visible services, and Visible Regions settin",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T17:00:00+00:00",
@@ -416,6 +533,15 @@
       "impact": false
     },
     {
+      "title": "Vacancy Polaris Programme: Senior International Expert on Functioning of Communal Enterprises according to EU rules - decentralization.gov.ua",
+      "description": "Vacancy Polaris Programme: Senior International Expert on Functioning of Communal Enterprises according to EU rules decentralization.gov.ua",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZUNIb3RzMGhGcDc5Snd0RTl2eFFFUk5sOXRRYjlodHBRZm1RVHY2S0lWREhLVmJwMGxTQUVsMzN6d1lhdG5Sbnh2S0stalpiLVNHeHR6TEI?oc=5",
+      "source": "Sweden Regional English",
+      "category": "Sweden",
+      "published": "2026-12-17T16:41:24+00:00",
+      "impact": false
+    },
+    {
       "title": "Detta är två riktigt bra konstinvesteringar för Göteborg - Göteborgs-Posten",
       "description": "Detta är två riktigt bra konstinvesteringar för Göteborg Göteborgs-Posten",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa1ltZkQ3OEFMQ2RIVktXTFduejhIdDZ3NGd3bl9PWG84N3hUa3NnanhUS3JfREdlRUVMSFFjMW82MDkyRnhMYWxiU25odWJTcEJWTjQ2cnI1cklKYW41V0ZoanQ5Xy13dWN1ckg4NWNYWGJCdWF3d09uZzlzR3dtYUlRUWJMY2xtR1JHOFEzNjdJdVo1ejdTdWJDWmZJal9IUllfdTJ3dDlsay01WFFYUFpNOFB5T28zMDY4QURvTTBKVU82MGpWb2N3YzZaWmJORzJZZFBaZmNrY1gtRGl6ZXdXbFdtc09Hcm4zNw?oc=5",
@@ -479,6 +605,15 @@
       "impact": false
     },
     {
+      "title": "Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",
+      "description": "Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g and C9gd instances and M9g and M9gd instances deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T16:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Amazon WorkSpaces Applications adds storage connector re-authentication",
       "description": "Amazon WorkSpaces Applications now supports re-authentication for external storage connectors, allowing customers to require users to re-authenticate their Google Drive and Microsoft OneDrive credentials at the start of each streaming session. Previously, users who connected via the same streaming URL retained their storage authentication across multiple sessions, which could pose security risks in shared workstation scenarios or environments with strict compliance requirements. With the new Sto",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/",
@@ -512,15 +647,6 @@
       "source": "Sweden English",
       "category": "Sweden",
       "published": "2026-12-17T15:55:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Stort oljeutsläpp i Göteborg – sju kommuner varnas - Aftonbladet",
-      "description": "Stort oljeutsläpp i Göteborg – sju kommuner varnas Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2FmWEVlVi1aT3h5V01KOWREMlB6Ni1UYUJmQloxSG5IZWtXVEx2X1JoeEp4TlRPQlk4anlkSmNNRkxnNEdMdUVLc0dFc3VaT0ctejdSWUc2RzFrRjF0QWctWnZ6aXFPMDdWamU5aGRidTlLMTdCN05LeFRVRTA3ejlCZUdRSV9tVEE?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T15:54:41+00:00",
       "impact": false
     },
     {
@@ -596,15 +722,6 @@
       "impact": false
     },
     {
-      "title": "Stabsläge och besöksrestriktioner på Kungälvs sjukhus - Sveriges Radio",
-      "description": "Stabsläge och besöksrestriktioner på Kungälvs sjukhus Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2VrUmJoa0M4bFNxMC03MTllN3dsa3Z2dVd3aU81Qm42N3U2N2dIWV8zaGRaZVV4RTdha00xRGpJRG9SN0dOWm4xOWdhRlJQU0gxc1Jfcm1WU292eXNLR01CXzBPRy1GSFpUSVF6aUJvRjFjWUktQjJnMFd1bmRiRWhjSVRjdThDVzg3b2p4NFpNMm9L?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T14:29:06+00:00",
-      "impact": true
-    },
-    {
       "title": "Covid, influensa och vinterkräksjuka – så agerar sjukhusen i Västra Götaland",
       "description": "Ökat antal fall av covid. Tidig start på influensasäsongen. Vinterkräksjukan är här. Med bara dagar kvar till julhelgen är nu läget ansträngt på flera håll i vården. Här får du koll på hur ditt närmaste sjukhus i Västsverige svarar.",
       "link": "https://www.svt.se/nyheter/lokalt/vast/guide-covid-influensa-och-vinterkraksjuka-sa-svarar-sjukhusen-i-vastra-gotaland",
@@ -632,15 +749,6 @@
       "impact": false
     },
     {
-      "title": "Landsbygdsdebattören om de tomma lägenheterna: \"Lika bra att de rivs\" - Hem & Hyra",
-      "description": "Landsbygdsdebattören om de tomma lägenheterna: \"Lika bra att de rivs\" Hem & Hyra",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlpJYlE1SWZOZG9EcnBmcVhsdGNnbWhhZW1INzdrdEc0VDhZUTBzb0p3RFdiLXowbGhSTW1wejFrdUFPSXh4UHNTcGdWYnpjLXZkdW5mMHMyeDNpUmRhcWY0eVhibkVFd1VBNWFKcm5vZWhmcVdTNXdIRS1Ib0Y4dGVEZW5zeGduZEdzMnVfM3o2NldYWlJsWUs2RGlIMjA?oc=5",
-      "source": "Sweden Regional",
-      "category": "Sweden",
-      "published": "2026-12-17T14:19:14+00:00",
-      "impact": false
-    },
-    {
       "title": "Kulturlivet tar plats i planeringen av Södra Älvstranden - Göteborgs Stad",
       "description": "Kulturlivet tar plats i planeringen av Södra Älvstranden Göteborgs Stad",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeEYyT2ZJeDB0NDFmdC1MNmxkNHE1d1Y3aWF2cEx0YnViLV9mWmVmU05ra0RSOWlPQU5yYmgwWTE3WjNqeFFRZ2UteHp2X21pR0swSVYxYl9yRTJMTUg3VUdHcTQyREVJQ2JPdExyTnU2WTN6d0FUWnphdzBRODF1b2ZvUDN2NXp3a0lwc1d0UXdpUnJqYnlvMEpOazBqSFo0bnJweHl0VzBpRURsS1ZWMkpTMkJzcFdDOXZBUjBOZl9ac1llZzZvY2prMVdSS2tRdEtuYmczem1EOW5yVzdnQXgyblhGbk55N1cwdi04eXBUUDhhZVFYU2UtdF95dVpLSXgzeS1R?oc=5",
@@ -665,15 +773,6 @@
       "source": "Google AI Blog",
       "category": "Tech Radar",
       "published": "2026-12-17T14:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Det stora postrånet i Göteborg - Sveriges Radio",
-      "description": "Det stora postrånet i Göteborg Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBibWV1ZnVGUmlvVW5vQU05dXh5OF9Idi1yZm9FbVQxSjZ2LW1UREhUUnhNMkF2Q0YyeUFhaUlJSEo2YkJmOXU0MldyLTgyemZ6cVp5MlBJVTRLT1dmbFowcWE4N3pHclNWMy1nV3hSdDRnbE1yUmhubTdB?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T13:57:00+00:00",
       "impact": false
     },
     {
@@ -773,6 +872,15 @@
       "source": "Ekot",
       "category": "Sweden",
       "published": "2026-12-17T12:18:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "EEPA reports on reports of RSF mobilising along Ethiopia-Sudan border - IDN-InDepthNews",
+      "description": "EEPA reports on reports of RSF mobilising along Ethiopia-Sudan border IDN-InDepthNews",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU0VPS1ZsMEUxOXAzbzNrUGdEbnEwQTByUVNheWJ0VG9TRk1NSHF6V05QVURFdWFxMTlJdkM0RG44WUhISUhHOUM4a1NXbUpFaU5IMFlieWgyNnNfQUIxYS1iVWs5a3FVU2t2cGttSk5UVWlNS2F2dUV3b0ZZWjdUaUR1d1RWS00zMktqeXRCWHpOT2MyZHd6aHdR?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-17T12:16:00+00:00",
       "impact": false
     },
     {
@@ -1172,18 +1280,18 @@
       "impact": false
     },
     {
-      "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-      "description": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in B",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-17T08:00:00+00:00",
+      "title": "Filmen Weird Elliot inviger Göteborg Film Festival - Sveriges Radio",
+      "description": "Filmen Weird Elliot inviger Göteborg Film Festival Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXllX0RpUi0zNkZaclpuMFIzT0JmczFkZWl5UWkyLWRQTEJUYUE1dGxzaG8wZEFjNGVRYWpQLWp3TnZvZndmN0dNb0JwTWFJOHltMzVjM1NlaWs1OVAtSG9zY3BZeGFuRDI1dVN2VTVpcHdvU055TVpxUGlhSFluTHp2N0JVSGlqaVRTczlfT3M?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-17T08:00:36+00:00",
       "impact": false
     },
     {
-      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-      "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
+      "description": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in B",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T08:00:00+00:00",
@@ -1199,6 +1307,15 @@
       "impact": false
     },
     {
+      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+      "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T08:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "AWS Deadline Cloud now supports ComfyUI",
       "description": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming, created in industry-standard tools such as ComfyUI. With the ComfyUI submitter, artists can submit generative AI image and video workflows directly from ComfyUI and run them at scale on Deadline Cloud. The ",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
@@ -1208,9 +1325,18 @@
       "impact": false
     },
     {
-      "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
-      "description": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On ea",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+      "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+      "description": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with other AWS accounts in your organization. Teams in those accounts can run workloads on the plan's reserved GPU capacity without buying capacity of their own. Many organizations run machine learning across multiple AWS accounts, with separate accounts for each team, project, or environment. With cross-account sharing, a central team can buy training pl",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+      "description": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, SageMaker HyperPod clusters, SageMaker Inference endpoints and SageMaker Studio apps, on the same plan's reserved capacity. This means that one reservation can cover the full model development lifecycle. For example, you can train a model with training jobs, then evaluate and serve it on inference endpoints using the same capacity. You keep reserve",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T08:00:00+00:00",
@@ -1220,6 +1346,15 @@
       "title": "Amazon SES introduces a health page in Virtual Deliverability Manager",
       "description": "Amazon Simple Email Service (SES) now offers a health page in Virtual Deliverability Manager (VDM) that gives each account a health score from 0 to 100 and shows the recommendations that lower it. The health page updates the Advisor page and helps you move from identifying a deliverability issue to taking action on it. The health score is broken into categories, and each recommendation shows the evidence behind it and, where one is available, a proposed fix. Customers can choose to have SES appl",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-vdm-healthpage/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-17T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Marketplace sellers can now set a custom disbursement frequency",
+      "description": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On ea",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T08:00:00+00:00",
@@ -1260,6 +1395,24 @@
       "category": "Local",
       "published": "2026-12-17T07:57:04+00:00",
       "impact": true
+    },
+    {
+      "title": "Här är årets nya offentliga konstverk i Göteborg - Vårt Göteborg",
+      "description": "Här är årets nya offentliga konstverk i Göteborg Vårt Göteborg",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPemFEUUNCT0NPd3hyRGhvS1E3QTExOFdvcmp3T1cyWmFlanNMNVZCN1hZdUR3ZHJralFjMk9EMTVvNXpnN1prVV92ME5WbV96OXMyY3FnNFRmaG1DSExSTkdOdDZoNnZqR1A3Sm9UNzJrN3ctVDQ2X0pobFh6NkdFRw?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-17T07:47:08+00:00",
+      "impact": false
+    },
+    {
+      "title": "Lastbil tappade lera på E45 i Göteborg - Sveriges Radio",
+      "description": "Lastbil tappade lera på E45 i Göteborg Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHBhRXNIUjJaaEoyc09RbXFqczdRQXNVcjV2azd1cjZ5NHRTRXZ2NW5ueEJ1bEhxUTV1c3prbFprZGdvYUdLWENDbldCQUhFYVJhRlg1V2k1aGJPemNJeEx2b25TMUF1NzM4X05jb1hGQWZqVFY3Y3FaUnFFLVZCTm5vM1BVQ1NRLUdlbUU1NFBkYVk?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-17T07:46:41+00:00",
+      "impact": false
     },
     {
       "title": "Shettima Says Nigerian Startups Can Compete Globally As 50 Benefit From Ericsson Partnership - Arise News",
@@ -1415,6 +1568,15 @@
       "impact": false
     },
     {
+      "title": "Det stora postrånet i Göteborg - Sveriges Radio",
+      "description": "Det stora postrånet i Göteborg Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBibWV1ZnVGUmlvVW5vQU05dXh5OF9Idi1yZm9FbVQxSjZ2LW1UREhUUnhNMkF2Q0YyeUFhaUlJSEo2YkJmOXU0MldyLTgyemZ6cVp5MlBJVTRLT1dmbFowcWE4N3pHclNWMy1nV3hSdDRnbE1yUmhubTdB?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-17T05:10:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Politikerna om Carl Schütz boendesituation: ”Haveri från kommunen” - Göteborgs-Posten",
       "description": "Politikerna om Carl Schütz boendesituation: ”Haveri från kommunen” Göteborgs-Posten",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUtkWHctYUxmalRSdkFXbE5EZmx5SkxqVkRYZVdGTE51blJXSGFWUWc0ZXdETlMxS1JMNXBJcnZIaFBsV2hpVENzXy1WV0ctUzRySV9Ub3ZFNnZhQlR3d3Z5MUI5TFhIN21QcEotLXN0ZmgzLXM3NzBkWFk0REV1eWN5dlZubmpBLU5oN0FEaXdndlRSbExqMlVQcnlnMDY2dDJUTG1Gak1aUjVUNXY2ZlZzcm5nMmRaWW1oOA?oc=5",
@@ -1487,15 +1649,6 @@
       "impact": false
     },
     {
-      "title": "#Video_News :-Ethiopia ranks among Africa’s leading jailers of journalists as five face terrorism charges: CPJ watch - Facebook",
-      "description": "#Video_News :-Ethiopia ranks among Africa’s leading jailers of journalists as five face terrorism charges: CPJ watch Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTTVzTnJ1OWRWRHE4YnhiUjkydk5aWFZXNVpHVGhVVTJmYUhjdFpZWWpEUEphOVdCOXVHaHdFNmJIcFR0NUxjaW1NZXZTb1BOUEJCMFFBSnZ5N2xzTTRHZHlGb2ZZWTRPb1RaTlZ2QnY5dEpRN21oWHQwNXFwZVFMU2U3YVlDWVdtZUxpS1NoMnBqUzJ1WTdLSXplT0g1TzdabnAzNnhxQkxTcmkxTDgxM2hUYUh1UkFRdjhHdGpzWDQ0bDQzc3dpNjlzSUxwbkx4aTdIRWJpM2lDVTlpNE1R?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-17T04:40:07+00:00",
-      "impact": false
-    },
-    {
       "title": "Se hur Saab-fabriken i Trollhättan fått nytt liv – stål smält till Volvos lastbilar",
       "description": "Antingen körde du Saab eller Volvo. De två svenska bilmärkena har genom åren delat befolkningen och det som händer nu var en gång i tiden otänkbart – att stål från Saab-fabriken i Trollhättan hamnar i Volvos lastbilar. – Jag tycker det är häftigt att de två varumärkena kan hitta till varandra, säger David Karlgren, Stena Recycling.",
       "link": "https://www.svt.se/nyheter/lokalt/vast/sa-fick-saab-fabriken-i-trollhattan-nytt-liv-i-volvos-lastbilar",
@@ -1541,6 +1694,15 @@
       "impact": false
     },
     {
+      "title": "Landsbygdsdebattören om de tomma lägenheterna: \"Lika bra att de rivs\" - Hem & Hyra",
+      "description": "Landsbygdsdebattören om de tomma lägenheterna: \"Lika bra att de rivs\" Hem & Hyra",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlpJYlE1SWZOZG9EcnBmcVhsdGNnbWhhZW1INzdrdEc0VDhZUTBzb0p3RFdiLXowbGhSTW1wejFrdUFPSXh4UHNTcGdWYnpjLXZkdW5mMHMyeDNpUmRhcWY0eVhibkVFd1VBNWFKcm5vZWhmcVdTNXdIRS1Ib0Y4dGVEZW5zeGduZEdzMnVfM3o2NldYWlJsWUs2RGlIMjA?oc=5",
+      "source": "Sweden Regional",
+      "category": "Sweden",
+      "published": "2026-12-17T02:04:54+00:00",
+      "impact": false
+    },
+    {
       "title": "Vårdfack går ihop och kräver sänkt arbetstid",
       "description": "I avtalsrörelsen går nu facken för sjuksköterskor och undersköterskor, Vårdförbundet och Kommunal, fram med ett gemensamt krav om sänkt arbetstid för alla som jobbar oregelbundet på kvällar, nätter och helger i vård och omsorg. ”Det handlar om att människor ska kunna välja yrkena som vi företräder och stanna även inom hälso- och sjukvården, hela yrkeslivet”, säger Sophia Godau, ordförande för Vårdförbundet. Enligt Kommunals ordförande Malin Ragnegård är målet att korta veckoarbetstiden med mella",
       "link": "https://www.sverigesradio.se/artikel/9366425",
@@ -1565,15 +1727,6 @@
       "source": "Ethiopia English",
       "category": "Ethiopia",
       "published": "2026-12-17T00:07:12+00:00",
-      "impact": false
-    },
-    {
-      "title": "Slagsmål i centrala Göteborg - Aftonbladet",
-      "description": "Slagsmål i centrala Göteborg Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjMtZkVHbUZqa19JdkJpTFB2bGZ5MjVtVXVIenY2b2xoM21kaTcxSVdpQ1IxTm9JVjE3YWFFV1A0cWNyd3cyNzBQVWhzaVI2bmdMZmw0X0QtYmx2dE1IaHZ4RmJLSjBHMklLY2lib3FPemV1NHhUMVhBZjJCZFhkR2ppWXhPYXFJOXc?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T00:05:53+00:00",
       "impact": false
     },
     {
@@ -1982,6 +2135,15 @@
       "impact": false
     },
     {
+      "title": "Slagsmål i centrala Göteborg - Aftonbladet",
+      "description": "Slagsmål i centrala Göteborg Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjMtZkVHbUZqa19JdkJpTFB2bGZ5MjVtVXVIenY2b2xoM21kaTcxSVdpQ1IxTm9JVjE3YWFFV1A0cWNyd3cyNzBQVWhzaVI2bmdMZmw0X0QtYmx2dE1IaHZ4RmJLSjBHMklLY2lib3FPemV1NHhUMVhBZjJCZFhkR2ppWXhPYXFJOXc?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-16T17:20:43+00:00",
+      "impact": false
+    },
+    {
       "title": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
       "description": "AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark ",
@@ -2000,6 +2162,15 @@
       "impact": false
     },
     {
+      "title": "Stabsläge och besöksrestriktioner på Kungälvs sjukhus - Sveriges Radio",
+      "description": "Stabsläge och besöksrestriktioner på Kungälvs sjukhus Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT2VrUmJoa0M4bFNxMC03MTllN3dsa3Z2dVd3aU81Qm42N3U2N2dIWV8zaGRaZVV4RTdha00xRGpJRG9SN0dOWm4xOWdhRlJQU0gxc1Jfcm1WU292eXNLR01CXzBPRy1GSFpUSVF6aUJvRjFjWUktQjJnMFd1bmRiRWhjSVRjdThDVzg3b2p4NFpNMm9L?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-16T17:09:13+00:00",
+      "impact": true
+    },
+    {
       "title": "Stabsläge på Kungälvs sjukhus – besöksrestriktioner införs",
       "description": "Det är stabsläge och besöksrestriktioner på Kungälvs sjukhus. Anledningen är hög belastning på akutmottagningen och att fallen av influensa och covid fortsätter öka inför jul och nyår. Henrik Almgren, chef för särskild sjukhusledning på Kungälvs sjukhus, berättar att besöksrestriktioner med en person per patient införs. Men han säger också att det behöver tas från fall till fall. Vid förkylningssymptom uppmanas allmänheten att först kontakta 1177. Är en sjukhusvistelse nödvändig, håll avstånd oc",
       "link": "https://www.sverigesradio.se/artikel/9366439",
@@ -2007,6 +2178,15 @@
       "category": "Local",
       "published": "2026-12-16T17:08:00+00:00",
       "impact": true
+    },
+    {
+      "title": "#Video_News :-Ethiopia ranks among Africa’s leading jailers of journalists as five face terrorism charges: CPJ watch - Facebook",
+      "description": "#Video_News :-Ethiopia ranks among Africa’s leading jailers of journalists as five face terrorism charges: CPJ watch Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTTVzTnJ1OWRWRHE4YnhiUjkydk5aWFZXNVpHVGhVVTJmYUhjdFpZWWpEUEphOVdCOXVHaHdFNmJIcFR0NUxjaW1NZXZTb1BOUEJCMFFBSnZ5N2xzTTRHZHlGb2ZZWTRPb1RaTlZ2QnY5dEpRN21oWHQwNXFwZVFMU2U3YVlDWVdtZUxpS1NoMnBqUzJ1WTdLSXplT0g1TzdabnAzNnhxQkxTcmkxTDgxM2hUYUh1UkFRdjhHdGpzWDQ0bDQzc3dpNjlzSUxwbkx4aTdIRWJpM2lDVTlpNE1R?oc=5",
+      "source": "Ethiopia Amharic",
+      "category": "Ethiopia",
+      "published": "2026-12-16T17:02:22+00:00",
+      "impact": false
     },
     {
       "title": "#Video_News :-Ethiopia ranks among Africa’s leading jailers of journalists as five face terrorism charges: CPJ watch - Facebook",
@@ -2195,6 +2375,15 @@
       "source": "World English",
       "category": "World",
       "published": "2026-12-16T16:05:05+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region",
+      "description": "You can now use Amazon MSK Replicator in the AWS European Sovereign Cloud (Germany) region to replicate streaming data across Amazon MSK clusters, and from external Apache Kafka clusters, including on-premises, self-managed on AWS, or other cloud providers, to Amazon MSK Standard and Express brokers. MSK Replicator is a feature of Amazon MSK that automates data replication between Kafka clusters, eliminating the need to write custom code, manage replication infrastructure, or configure open-sour",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-16T16:00:00+00:00",
       "impact": false
     },
     {
@@ -2567,6 +2756,15 @@
       "impact": false
     },
     {
+      "title": "AWOL ALLO - Ethiopia Rewrites Its Constitution: What Has Changed, What Remains, and What It Means - The Elephant",
+      "description": "AWOL ALLO - Ethiopia Rewrites Its Constitution: What Has Changed, What Remains, and What It Means The Elephant",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV3pvaHJYcEhxallETkxCeHRqMVlQZFk0cFhwSmljVnR1Slpmam8tWjRRcHhIU1FmY0hUWkdDNWpNQmZma3IxLWdTVElfUkdEdWVpLWl0d3VZQ1ZMdm83MThaMjRlYWUtQlpEMm1YTjdqQmV3bmw1S3VUaEtUNmYxMnVQb1loeGQwUmRTYmRGZzhzd05UTnZURno4NGhZX1hoN1JoWFRqa2tIUHQwUVNxZTVGNElpYlhaQm4yelI2Zi00Z1d3V2FkZ1NvZ2M?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-16T12:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Pär Ivarsson: ”Det var lite överraskande”",
       "description": "Riksbanken lämnade styrräntan oförändrad på 2,0 procent. Riksbanken skruvar samtidigt ned sin prognos för räntan framåt, eftersom inflationen är lägre än väntat. ”Däremot att de senarelade eventuella räntehöjningar var lite överraskande. Det kan man se på att den svenska kronan tappade gentemot andra valutor. Det var det nog ingen som hade trott att det skulle bli på det sättet”, säger Ekonomiekots Pär Ivarsson.",
       "link": "https://www.sverigesradio.se/artikel/9366046",
@@ -2783,6 +2981,15 @@
       "impact": false
     },
     {
+      "title": "Volvo Car Confirms Talks With Geely on Belgium, China Factories - Bloomberg",
+      "description": "Volvo Car Confirms Talks With Geely on Belgium, China Factories Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWlYxWmFuQ2M5S29hM01lQlVaMjhicW13V3N4ZGJ1cFpSQUhXaEFZTEZyeGY3MXdzYWw1RFNxM1kyUWtRQW5Md1ZOcWpZdFBDaFZ5eUFGRXpHRURGQ2wxckVsMXB1N1ZRclRxSGpTU0hxVnEtdWtKSW5PY1BUWkFLOXdzd3diZXdsb2ZwWTA5bXpabVYwYnJtRUpqbHF0WUE3bHJLTGNBWlN6X1VEM0kyNFk2cw?oc=5",
+      "source": "Sweden English",
+      "category": "Sweden",
+      "published": "2026-12-16T08:16:36+00:00",
+      "impact": false
+    },
+    {
       "title": "Bayer Signs Drug Accord With China’s Ribo for Up to €1 Billion - Bloomberg",
       "description": "Bayer Signs Drug Accord With China’s Ribo for Up to €1 Billion Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzZEa2N5SXB5X1dvaHN4TUgwVUl0MDgtWWpYV3VHanRGR25SWlh5ckc3QWs0bTNtcUkzbHVaTG9DeG5nTWd2cW9sSXM3aHBKd1I3Q1dINTFfX3R1Tmk5OTB4czFnZndtZzlOdUM4c1F1THlnNWllRl82ekRFb1dPUzE5VXFHUTRsV05kQ19FMGNxTTdGNUktcHJHSVk2Z19GUE9yTHdfQ1BOWVBSMS1YbTlB?oc=5",
@@ -2843,6 +3050,15 @@
       "source": "Sweden Regional",
       "category": "Sweden",
       "published": "2026-12-16T08:07:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Stort oljeutsläpp i Göteborg – sju kommuner varnas - Aftonbladet",
+      "description": "Stort oljeutsläpp i Göteborg – sju kommuner varnas Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2FmWEVlVi1aT3h5V01KOWREMlB6Ni1UYUJmQloxSG5IZWtXVEx2X1JoeEp4TlRPQlk4anlkSmNNRkxnNEdMdUVLc0dFc3VaT0ctejdSWUc2RzFrRjF0QWctWnZ6aXFPMDdWamU5aGRidTlLMTdCN05LeFRVRTA3ejlCZUdRSV9tVEE?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-16T08:00:00+00:00",
       "impact": false
     },
     {
@@ -3710,37 +3926,10 @@
       "impact": false
     },
     {
-      "title": "Volvo Car Confirms Talks With Geely on Belgium, China Factories - Bloomberg.com",
-      "description": "Volvo Car Confirms Talks With Geely on Belgium, China Factories Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWlYxWmFuQ2M5S29hM01lQlVaMjhicW13V3N4ZGJ1cFpSQUhXaEFZTEZyeGY3MXdzYWw1RFNxM1kyUWtRQW5Md1ZOcWpZdFBDaFZ5eUFGRXpHRURGQ2wxckVsMXB1N1ZRclRxSGpTU0hxVnEtdWtKSW5PY1BUWkFLOXdzd3diZXdsb2ZwWTA5bXpabVYwYnJtRUpqbHF0WUE3bHJLTGNBWlN6X1VEM0kyNFk2cw?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-15T18:09:07+00:00",
-      "impact": false
-    },
-    {
-      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
-      "description": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-15T18:00:00+00:00",
-      "impact": false
-    },
-    {
       "title": "A more helpful creative agent in Google Flow",
       "description": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
       "source": "Google AI Blog",
-      "category": "Tech Radar",
-      "published": "2026-12-15T18:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "The judgement bubble",
-      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
       "category": "Tech Radar",
       "published": "2026-12-15T18:00:00+00:00",
       "impact": false
@@ -3755,10 +3944,28 @@
       "impact": false
     },
     {
+      "title": "The judgement bubble",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "category": "Tech Radar",
+      "published": "2026-12-15T18:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Factory’s mobile app has no human owner — a fleet of AI agents runs it instead",
       "description": "Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory’s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .",
       "link": "https://thenewstack.io/factory-workstreams-coding-agents/",
       "source": "The New Stack",
+      "category": "Tech Radar",
+      "published": "2026-12-15T18:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon Connect Customer now supports automated evaluations in two new AWS Regions",
+      "description": "Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/",
+      "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-15T18:00:00+00:00",
       "impact": false
@@ -4292,213 +4499,6 @@
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-12-15T12:23:29+00:00",
-      "impact": false
-    },
-    {
-      "title": "Så stor är chansen för en snöig jul i Göteborg - Göteborgs-Posten",
-      "description": "Så stor är chansen för en snöig jul i Göteborg Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObEREeGIwV3Ixd1J2NWJlblFXaWJkSmxPS0hfRWZweEFJdFlHMXNDektQSHdnZFJtQWFBa3ZOMDVOeFA5Nm15S3VvaklyUlNpQjZxNG16Q25DWE5Gc1daSnZub1dneDdHYVZsci1DTTdVd0x1VWc1TGM2b2U2a3JPbDBMeU1ZRmxBX202aTZYX0toS0ZNSXI0WWZSaDJta0RCeU1YVndfVWM1Z1JRQjVZVmxwV093RzQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T12:21:50+00:00",
-      "impact": false
-    },
-    {
-      "title": "News: #Ethiopian army launches ‘Red Sea Course’ military training for thousands of recruits Brigadier General Boja Aga, commander of the training center, officially opened the program, stating its role of “a strong military in protecting Ethiopia’s national interests, maintaining peace and supporting the country’s development objectives.” The #ENDF statement did not specify the duration of the #Red_Sea Course, the number of recruits enrolled, or whether the program was directly linked to Ethiopi",
-      "description": "News: #Ethiopian army launches ‘Red Sea Course’ military training for thousands of recruits Brigadier General Boja Aga, commander of the training center, officially opened the program, stating its role of “a strong military in protecting Ethiopia’s national interests, maintaining peace and supporting the country’s development objectives.” The #ENDF statement did not specify the duration of the #Red_Sea Course, the number of recruits enrolled, or whether the program was directly linked to Ethiopi",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaU9ualR6SWhXTEwyZ09JeEJ6QlMyQUNlM24yNVVIZTBVeXlFV1NJWDVXOHJDZE4xTEFXTGVxRm5QNExrU1ZfdDRqb0ZzUU1rTWtWaUJabHdHaEIxb3NZMmxIUDdYeEFvREw5Z0tBYTMxYVBoZVREa19tM2FqMEhOTk42VEV4MHA4cjdBMDJmX2o5SFVMWFdWS1I2VWRYaE8tYXFiUkp6d1JqcHMyUXRmZVVzblZyR0dkMFRtVzlyUHZDZXJzMDQ4RE0wY1MwLXEzQzItY1oyUlNXZmtmdi1B?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-15T12:13:27+00:00",
-      "impact": false
-    },
-    {
-      "title": "Why Wispr taught its AI the difference between “Carrie” and “carry”",
-      "description": "How much time do you really save dictating a message if you have to go back and edit it before The post Why Wispr taught its AI the difference between “Carrie” and “carry” appeared first on The New Stack .",
-      "link": "https://thenewstack.io/wispr-canto-speech-recognition/",
-      "source": "The New Stack",
-      "category": "Tech Radar",
-      "published": "2026-12-15T12:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Fagerstadådet utreds som misstänkt terroristbrott",
-      "description": "Skoldådet i Fagersta utreds nu som ett misstänkt terroristbrott, uppger Åklagarmyndigheten i ett pressmeddelande. Säkerhetspolisen tar nu över hela utredningen av skoldådet på Brinellskolan i slutet av augusti i år. ”När det är den typen av brottslighet så är det Säkerhetspolisen som har huvudansvaret för att utreda den typen av brott”, säger Fredrik Hallström, operativ chef vid Säkerhetspolisen. Två personer är sedan tidigare häktade misstänkta för dådet. En av dem misstänks nu för terroristbro",
-      "link": "https://www.sverigesradio.se/artikel/9365093",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:44:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Xis känga mot Trump: ”Protektionism kan inte skydda våra industrier”",
-      "description": "När Kinas högste ledare Xi Jinping höll sitt tal vid G20-mötet passade han på att ge en känga åt värdlandet USA och åt Donald Trumps tullpolitik. ”Protektionism kan inte skydda våra industrier och våra jobb”, sa Xi, vars styre i Peking också använde sig av handelsrestriktioner. Det är just tullarna och striden om dem mellan USA och Kina som står kanske högst upp på dagordningen för Peking vid G20-mötet.",
-      "link": "https://www.sverigesradio.se/artikel/9364971",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:29:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Burnham till Putin: ”Bara du kan avsluta kriget”",
-      "description": "Den brittiske premiärministern Andy Burnham uppmanade Vladimir Putin att avsluta kriget -– han är den ende som kan göra det, sa Burnham på G20-mötet. Men Burnhams uttalande ses av bedömare som mer försiktigt än tidigare, när han underströk att Storbritannien inte vill se en eskalering och inte ett strategiskt nederlag för Ryssland. Formuleringen om att inte tillfoga Ryssland ett strategiskt nederlag har fått kritik från den tidigare premiärministern Boris Johnson.",
-      "link": "https://www.sverigesradio.se/artikel/9364954",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:29:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Zelenskyj: ”Putin söker skäl att förlänga kriget”",
-      "description": "Ukrainas president Volodymyr Zelenskyj, som själv inte deltar på G20-mötet, säger att han uppskattar att flera länder har valt att konfrontera Putin. Samtidigt reagerar han starkt på att den ryske presidenten i sitt tal förnekade att Ryssland har invaderat Ukraina. Det är uppenbart för alla att Ryssland är den enda orsaken till det här kriget. Ändå fortsätter Putin att leta efter nya skäl att förlänga det. Ena dagen ifrågasätter han vår legitimitet, nästa dag kommer han med en annan förevändning",
-      "link": "https://www.sverigesradio.se/artikel/9364955",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:28:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Europas dubbla budskap efter Putins G20-tal",
-      "description": "EU-ledarna svarade på Vladimir Putins tal på G20 med att lägga hela ansvaret för fred på Ryssland – man är beredda på samtal, men bara om vapnen tystnar. Trots enigheten utåt är EU-länderna fortfarande oeniga om hur Ukrainas finansiering och en konkret förhandlingslösning kan se ut. Europa vill få Donald Trump att pressa Moskva i stället för Ukraina, samtidigt som ledare som Tysklands Friedrich Merz pratar om framtida relationer med Ryssland för att lugna väljare på hemmaplan.",
-      "link": "https://www.sverigesradio.se/artikel/9364868",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:28:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Merz till hårt angrepp mot Ryssland",
-      "description": "Den tyska förbundskanslern Friedrich Merz angrep skarpt den ryska utrikesministern Sergej Lavrov som personligen deltog på G20-mötet i Miami igår. Hur många ryska soldater vill ni offra för detta krig - detta meningslösa krig? frågade Merz. Merz påminde också om att Ryssland förlorat 700 000 soldater i sitt angreppskrig mot Ukraina: ”Tio gånger så många som USA gjorde på 20 år i Vietnamkriget”.",
-      "link": "https://www.sverigesradio.se/artikel/9364926",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:27:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ryska medier utelämnar kritiken på G20 mot Putins tal",
-      "description": "\"Det som händer i Ukraina är ingen invasion från Rysslands sida\" sa Vladimir Putin via videolänk till G20-mötet i Florida i USA. Istället talade han om ”legitima krav från människor som har rätt till självbestämmande enligt internationell lag” utan att förklara hur det hänger ihop med den ryska krigföringen i Ukraina. I ryska statslojala medier beskrivs Putins sju minuter långa tal som G20-mötets huvudnummer men de kritiska reaktionerna från flera av deltagarna i mötet nämns inte.",
-      "link": "https://www.sverigesradio.se/artikel/9364980",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T11:12:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Mastercard forecasts Romania's economic growth at 2.8% in 2027 - Romania Insider",
-      "description": "Mastercard forecasts Romania's economic growth at 2.8% in 2027 Romania Insider",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3ZrQkU0MGxqcjVsXzhUSHFBR05LaHU0bGtrelJEVDhJdG0yaFc4WENRSXlKdFJGWnhhbjN4X1EyUXFDZzVJZkRLU2tqQ19nNGZxckZBUlhmajZySHNDVDREVGZfYnIxa0x0VmhJdE9NaG5uV2hycDNTeE5rZ3I3aUpTbjQzek5xS1M3WUhEQ2l2RUpZN1RsMlBn?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-15T11:10:18+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kommunen döms betala tillbaka – för tomter som inte finns",
-      "description": "Makarna Harald och Sabine Daniels tvingades av Partille kommun att betala hundratusentals kronor i gatuavgift för fem tomter – men de äger bara en. Nu döms kommunen att betala tillbaka över en halv miljon kronor. Striden har pågått i 13 år sedan Partille kommun förtätade området i Öjersjö och tog ut gatuavgifter. Kommunen ansåg att Daniels tomt var stor nog för att styckas av till fem fastigheter och tvingade dem att betala för alla fem. Beskedet nådde paret i deras hem i Öjersjö.",
-      "link": "https://www.sverigesradio.se/artikel/9364886",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T11:10:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Riksbank Set to Keep February Rate Hike in Play: Decision Guide - Bloomberg",
-      "description": "Riksbank Set to Keep February Rate Hike in Play: Decision Guide Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1ctd2dqRDBwcW96ZjdCZVA1Y1FwM215Y0kyMlEydnhjelo0OU1NUDNzY2RJbHJNajBoWllUSEJpNlgySU1WWDA5SzN1X1Fmb2RLVkh4Y192RV84SzlaSFZmcW8wb0E2S2x3bG5PWUNLNnNNTGRTUF81YWpoUmw4X1lTLS11ZHhzTXA1dldLZ0ZZcTNsTmlhNnhYd1daZWdVYV8zVFkyMTJCMkxPTzV0aDN3cw?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-15T11:04:46+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia emerges as first known overseas operator of China’s Wing Loong-3 drone - South China Morning Post",
-      "description": "Ethiopia emerges as first known overseas operator of China’s Wing Loong-3 drone South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbk9VczJxOGJxUTdBa1gzRzVnd0tNa1JZNVpNanBCcmpjWUYwVkhkazUwX3lYRzJrZGY0dkxNQUxYeVJBWmY0Z1ZVbGhScG5MU0M3Y0JPTVdkSk5Zd2RIMEJ3R2dGU1k3cUVQUUZOX2Z3RXVLUUtwSE9iWElPSlJ1aGQ4U0xFb194ZnJPNmlxMzlmTDl4UXh0QlRRTnpWQm1VaUVFNFphTTliVmRJTnlwUXVjaFdXNzF0YzE0R0UzNmpsR3I4ekxMRdIByAFBVV95cUxPSEZNOXlsbG5GeWhUYkZPZU1QWHNxLWFXRUpqT1lERHpjbXlPampUOGl0RUVOODF5cmgtRTVDaElWYkd5TXpLT3pIc05ZV21za2JyT1YxSjVKVmp6bjdUdWZwRjRxRkJSamNGTTZ0VzJRZWRCTDBBZXdqMmFBZDA3Sy1NdWxDOGhTQWx2Sm5zLVlpYVAxcEhmQ2FscndnN2Z6OC16R3pBQUdHWmtacHJGNzQ4Z1p4blNOLTduSnNFSkwtZ0thU0twWg?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-15T11:00:07+00:00",
-      "impact": false
-    },
-    {
-      "title": "(+) Världens största eldrivna bogserbåt har kommit hem till Göteborg - Sjöfartstidningen",
-      "description": "(+) Världens största eldrivna bogserbåt har kommit hem till Göteborg Sjöfartstidningen",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkJ2d1ZOMnVnQnFGWGxNdGtVM2pXMzBtNHllbzdQeXdoWFhMTGstRTFkb3ZoZFdsNmFmUXVwUEo5VGFubnhiczRxTVVibU82ajQ5cXVoLU5XOGVQa3BDdWl5ME1EaXBPVWZjbThhR2NJNXBQNjRNQTc3Sl9RaGVRX2J3V2tCNl9ObjEzNl9EY1BkcDNWSVBKdE03cndwaHdiM3Z6cTVuM1lLOFhfcjlpWGJhY1A1UQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T10:35:13+00:00",
-      "impact": false
-    },
-    {
-      "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva idéer”",
-      "description": "V har ställt tre krav på regeringen för att sänka elpriserna. Nu ska regeringen titta närmare på ett, enligt energiminister Carl-Oskar Bohlin (M). – Jag tycker att det är värt att köra alla konstruktiva idéer i botten, säger han efter ett möte med V-ledaren Nooshi Dadgostar på tisdagen.",
-      "link": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-12-15T10:34:22+00:00",
-      "impact": true
-    },
-    {
-      "title": "Uppgifter: Ryssland rustar upp i Finska viken",
-      "description": "Ryssland rustar upp och bygger ny militär infrastruktur på ön Lavansaari, eller Lövskär på svenska, i Finska viken. Det visar nya satellitbilder som bekräftats av estniska och finska medier. Enligt granskningen som först publicerades av den estniska tidningen Postimees, handlar det bland annat om två landningsplatser för helikoptrar, flera nya byggnader och en renovering av öns hamn. Man har också avverkat skog och jämnat ut mark som leder från mitten av ön, mot stranden. Syftet med byggprojekte",
-      "link": "https://www.sverigesradio.se/artikel/9364974",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T10:33:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Göteborg ville köpa ut 150 anställda i skolan – 100 sa nej - Göteborgs-Posten",
-      "description": "Göteborg ville köpa ut 150 anställda i skolan – 100 sa nej Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYkxaSUcxc20wQWZ3aWdSajFQeDE4ZTBjMUVvXzJIOV9uQmltdW1rWExubXl5NWNEU3A1RVZrVDJua0xWUm4xdWM3RS1IVmYzbEFYZFF3OVhucmhBZ0dLTVhxT3dXamtqWUdXMXR1MHBqUW1rYk1ybHhEQXZPa3ljUWtZTnFWcjZpOEVOTTdzc1FUUTZpS2QtcDlxM2ZRaVhOeXlJWDVvUE5LbjR6REthel9TVDdOOVhtYXZJZFZ2cnhyQzhpWXUydFJ4UnMzSWNRamc?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T10:09:59+00:00",
-      "impact": true
-    },
-    {
-      "title": "Skånegranskning: Desperata patienter agerar själva när vården inte går att nå - Läkartidningen",
-      "description": "Skånegranskning: Desperata patienter agerar själva när vården inte går att nå Läkartidningen",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd192ZFA4cDBhUks0aUI1ckF2SVhGaVZ1bExhemRZeVRjczRtNy1Nb2pmelZ2SVkxRkJ6U3c1QVF4UllZTHNkb1dZWVk1SjlmcjBXdEktNXNKTExfOVc2M19GZUk5TTg1cEVnc1NEbEU0dTUzVUNKZktmcDhLVWJXdG5UM0k0OGlpQU9kOFUzZGRSeFJqejNhWm5XUkJHX2kxdWZ4T2h2SkxQS0hTZTVsc0czWUxkUl92cV8w?oc=5",
-      "source": "Sweden Regional",
-      "category": "Sweden",
-      "published": "2026-12-15T10:08:43+00:00",
-      "impact": false
-    },
-    {
-      "title": "Rekordmånga köptes ut från skolan i Göteborg – många nära pensionen - Göteborgs-Posten",
-      "description": "Rekordmånga köptes ut från skolan i Göteborg – många nära pensionen Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQndrdDZ0c3BQRDVyemZSaGhaTWpHM255dEFjWW9QN014NHJhMG5yemdDME5RMnc1NVFfZUo4Tjktd19sVUNWRkthTGVLVDQwdTJaRnBOV28tdHRJbERtNXpNMHk2ZkFaZTQ3aG5kdXVfelcwRDJ4X3hOd09yd0NIc1hYcEh5YTNEcG9hcWY2UXp1X0NGbENwaWJ2VWdWS1d1bXE4V2c0RWFIbGZlY1NDeHJ3QTVNQllKanhEdmZBQQ?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T10:06:52+00:00",
-      "impact": true
-    },
-    {
-      "title": "Fick rätt om oskäliga hyror – nu måste de flytta",
-      "description": "Drygt 200 hyresgäster på Bättringsvägen i Vällingby har fått besked om att de måste flytta, bara några månader efter att deras hyror sänktes. Hyrorna sänktes efter att Hyresnämnden bedömt att Stockholms stads bostadsstiftelse SHIS tagit ut oskäligt höga hyror. Många av de boende är flyktingar från krigets Ukraina. Alban Dautaj, vd för Orimlig Hyra, som företrätt flera av hyresgästerna i tvisten med SHIS, anser att uppsägningarna är en signal till andra hyresgäster.",
-      "link": "https://www.sverigesradio.se/artikel/9362069",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-15T10:00:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Stopp i spårvagnstrafiken – flera linjer påverkas - Göteborgs-Posten",
-      "description": "Stopp i spårvagnstrafiken – flera linjer påverkas Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMy1CbmR1ZzF3MVlaLWI5S1A1MkpYS3hQZ0kzeVllX2NhbVY3SlY1anVDS2FRcnZQQWZJMkRnYWFBVXNQdzBaSTdOYzhoSE8tXzBUYktmUndGS3JlMFFqV1A4bzRCZUE4X0UzNlBveHYwZXJTZmRpekhzdWRna2x6MnB3a3RrQ1JQeU5TUGNaTElPRlZYWWlqVjZ0TnhrbUxWa0tsZWtQNHdCZXNZMWc?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T09:56:31+00:00",
-      "impact": true
-    },
-    {
-      "title": "Försvarsmaktens julgransflygning 2026: Tiderna - Sveriges Radio",
-      "description": "Försvarsmaktens julgransflygning 2026: Tiderna Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGlTaENmRUxBcWE1M2JJNXdGN0RxUmFaTUZKcWJLU2I0MmxSZzJILU5LY3lfUVBFSUpGa0hJdTRYZlVuR2xwZlJyYTlVM3o3ajJrYmFEMzU4TVpEUHZLZ1ljY1dTY1NBcFluNEZiYng2dkpNbXNxRmcwSXdNaVBlVFVSYTVidlZNNHc?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-15T09:47:03+00:00",
       "impact": false
     }
   ],
