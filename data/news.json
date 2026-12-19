@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-18T21:11:06.032673+00:00",
+  "updatedAt": "2026-12-19T00:35:01.132923+00:00",
   "articles": [
+    {
+      "title": "Inbrottsförsök i Johanneberg – helikopter söker i området",
+      "description": "Två personer försökte ta sig in i en bostad i Johanneberg, Göteborg, sent under fredagskvällen. Polisen söker efter de misstänkta i helikopter. – Målsägande har blivit hotade, säger Göran Karlbom från polisen.",
+      "link": "https://www.svt.se/nyheter/lokalt/vast/inbrottsforsok-i-johanneberg-helikopter-soker-i-omradet",
+      "source": "SVT Väst",
+      "category": "Local",
+      "published": "2026-12-18T23:41:07+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "description": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates account provisioning and customization in AWS Control Tower environments using Terraform. Version 1.25.0 adds two capabilities to the organizations vending method, where AFT creates accounts through AWS Organizations. First, AFT can create a VPC in each new account using the Regions, CIDR range, number of Availability Zones, and subnets you configure. ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T22:43:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "CVE-2026-144287 - Use after free in the TCP listen handler in FreeRTOS-Plus-TCP",
+      "description": "Bulletin ID: 2026-236-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-144287, an issue in the TCP listen handler in FreeRTOS-Plus-TCP. A remote unauthenticated actor who can exhaust the device's heap and then send a TCP connection request might crash the device or corrupt heap memory. Impacted versions: >= 4.2.0 AND Refer to the article for the most up-to-date and complete information.",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-236-aws/",
+      "source": "AWS Security",
+      "category": "Tech Radar",
+      "published": "2026-12-18T22:22:05+00:00",
+      "impact": false
+    },
+    {
+      "title": "Issue with FreeRTOS-Plus-TCP - TCP, NetBIOS and DHCP packet handling issues (CVE-2026-154233, CVE-2026-154234, CVE-2026-154235)",
+      "description": "Bulletin ID: 2026-235-AWS Publication Date: 12/18/2026 12:30 PM PST Description: We are aware of CVE-2026-154233, an issue in TCP reply option handling in FreeRTOS-Plus-TCP versions 4.0.0 through 4.4.2. On builds with IPv6 support enabled that use buffer allocation scheme 2 with a network driver that sizes receive buffers to the received frame, a remote unauthenticated actor might corrupt heap memory adjacent to a network buffer and stop the device's networking task by sending IPv6 TCP segments ",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
+      "source": "AWS Security",
+      "category": "Tech Radar",
+      "published": "2026-12-18T22:21:56+00:00",
+      "impact": false
+    },
+    {
+      "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
+      "description": "Bulletin ID: 2026-234-AWS Publication Date: 12/18/2026 12:00 PM PST Description: We are aware of CVE-2026-155687, an issue in the code artifact packaging in the AWS Lambda Deploy GitHub Action before 1.2.0. This issue might allow an actor who can add files to the artifact directory to obtain the deployment role's temporary AWS credentials via a symbolic link that points outside that directory. We are aware of CVE-2026-155688, an issue in the code artifact packaging in the AWS Lambda Deploy GitHu",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
+      "source": "AWS Security",
+      "category": "Tech Radar",
+      "published": "2026-12-18T22:21:48+00:00",
+      "impact": false
+    },
+    {
+      "title": "Issue with Deep Java Library (DJL) - Model loading and remote URL loading issues (CVE-2026-155221, CVE-2026-155222)",
+      "description": "Bulletin ID: 2026-233-AWS Publication Date: 12/18/2026 11:30 AM PST Description: We are aware of CVE-2026-155221, an issue in model loading in Deep Java Library (DJL) before 0.37.0. Loading a model package that bundles Java source files might allow an actor who controls the package to run arbitrary code in the process that loads the model. Version 0.37.0 disables compilation of bundled Java sources by default. We are aware of CVE-2026-155222, an issue in remote URL loading in Deep Java Library (",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-233-aws/",
+      "source": "AWS Security",
+      "category": "Tech Radar",
+      "published": "2026-12-18T22:21:35+00:00",
+      "impact": false
+    },
+    {
+      "title": "S&P and Moody’s Raise Ethiopia’s Credit Ratings as Eurobond Swap Nears Settlement - Zegabi",
+      "description": "S&P and Moody’s Raise Ethiopia’s Credit Ratings as Eurobond Swap Nears Settlement Zegabi",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1bUJURU1JUWJsMHFSNlVPV1NrRXRqeURBTnBxNmJjcDRwczB0YlRzUmlGQnpFLUg1RHhNd2dXeFhrWkVJdXVVZHBlSFFKSGM?oc=5",
+      "source": "Ethiopia Amharic",
+      "category": "Ethiopia",
+      "published": "2026-12-18T22:17:32+00:00",
+      "impact": false
+    },
+    {
+      "title": "Brandmän döms för att ha startat bränder – 138 döda",
+      "description": "I Chile har en domstol dömt sju brandmän till fängelse i upp till 38 år för att ha startat bränder som orsakade 138 människors död, det rapporterar AFP. Bränderna rasade i kuststaden Viña del Mar i februari 2024. Enligt domen startades bränderna för att brandmännen skulle tjäna övertidspengar eller för att de ville få en adrenalinkick.",
+      "link": "https://www.sverigesradio.se/artikel/9368515",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-18T22:15:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Luigi Mangione döms för mord på vd i New York",
+      "description": "Luigi Mangione döms till över 35 års fängelse efter mordet på United Healthcares vd Brian Thompson, rapporterar CNN. – Uppfattningen att jag skulle vara en hjälte och Brian Thompson en skurk är helt felaktig, sade Mangione i rätten.",
+      "link": "https://www.svt.se/nyheter/utrikes/luigi-mangione-doms-for-mordet-pa-vd-i-new-york",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-12-18T21:28:03+00:00",
+      "impact": false
+    },
+    {
+      "title": "Luigi Mangione döms till drygt 35 års fängelse",
+      "description": "Luigi Mangione döms till över 35 års fängelse av en federal domstol i New York. Det efter dödsskjutningen av Brian Thompson, vd för ett sjukförsäkringsbolag, i december 2024. Dagens rättegång gällde inte själva mordet i sig utan att Luigi Mangione stalkat Brian Thompson vilket ledde till hans död.",
+      "link": "https://www.sverigesradio.se/artikel/9368463",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-18T21:27:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Cramer's Viewpoint: Pittsburgh helped build the industrial age. It can help build what comes next. - The Business Journals",
+      "description": "Cramer's Viewpoint: Pittsburgh helped build the industrial age. It can help build what comes next. The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmNmelBLckhoeDV5aFpZZG9QdWp1d25lYVlGeGxoU2w4XzhwN1Z4LTEtTnhnVElSbkdhOEhEYVZ1SW10SUhtQTNVZi1jeVdfX1BfcVZEMGo5NmN3OGFKSkdTYTZ6YkxsNFpvRGFuYlNpbU1rMTBuYUhnb3daampoSTFFTVJjcGRGNWduQ3MtUG5FNEp4MEtOX1JBVHV3dw?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-18T21:00:00+00:00",
+      "impact": false
+    },
     {
       "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
       "description": "On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in The post Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac appeared first on The New Stack .",
@@ -65,6 +164,15 @@
       "impact": false
     },
     {
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "description": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of your data, and applications in all three Regions read and write to one strongly consistent database. Until now, a multi-Region cluster had two peer Regions and a witness Region, which stores encrypted transaction logs but has no endpoint and no data access. A three-active cluster provides three Regional endpoints, so every Region in the cluster serve",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T19:32:00+00:00",
+      "impact": false
+    },
+    {
       "title": "C om avhoppen till Centerkvinnorna: ”Går utmärkt”",
       "description": "Att Centerpartister som är kritiska till partiets vägval har gått med i Centerkvinnorna – men gått ur Centerpartiet, behöver inte vara ett problem, anser Ulrika Heie, 2:a vice partiledare för Centerpartiet. Inte heller hon är medlem i Centerpartiet, något som är möjligt enligt partireglerna. ”Man kan vara med i olika delar och ändå ha sin rösträtt och fulla rättigheter”, säger Ulrika Heie.",
       "link": "https://www.sverigesradio.se/artikel/9368479",
@@ -72,6 +180,15 @@
       "category": "Sweden",
       "published": "2026-12-18T19:23:00+00:00",
       "impact": true
+    },
+    {
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "description": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view. You can run a trigger before or after the operation, once for each modified row or once for each statement and use INSTEAD OF triggers on views. Triggers support WHEN conditions, UPDATE OF column lists, and transition tables, and constraint triggers can be deferred to the end of the transaction. You write trigger functions in PL/pgSQL, for exampl",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T19:23:00+00:00",
+      "impact": false
     },
     {
       "title": "Why JetBrains is betting on a future beyond the IDE",
@@ -110,6 +227,24 @@
       "impact": false
     },
     {
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "description": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround",
+      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "source": "Kubernetes Blog",
+      "category": "Tech Radar",
+      "published": "2026-12-18T18:30:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Electric cars will become hybrids: Companies have unveiled a unique powertrain designed for quick conversion - www.unian.info",
+      "description": "Electric cars will become hybrids: Companies have unveiled a unique powertrain designed for quick conversion www.unian.info",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYWM3QTVfLXVSTTN4MXNEWFdJRmJpbEFuT0Z5TEtpYkhxMzg0YVo0ZHZkUUJWN1BKdFZYbmJuVGZvUVZMYk5hMW9kaHNQZWpsYXJ5ajJsbW40OUNYNEduT3JtdG1UQk5hMzN5ck1MQzZIaGZBSkVnUmlOd1dPWEFDWjZJR25HS2hfSE9EZDA2Y01LOHdyYmV2TzY0ZUhTV1U?oc=5",
+      "source": "Sweden English",
+      "category": "Sweden",
+      "published": "2026-12-18T18:14:00+00:00",
+      "impact": false
+    },
+    {
       "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
       "description": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your The post OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway appeared first on The New Stack .",
       "link": "https://thenewstack.io/openai-gpt-live-video/",
@@ -128,18 +263,18 @@
       "impact": false
     },
     {
-      "title": "Amazon EC2 G7 instances now available in additional Regions",
-      "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also acc",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
+      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
+      "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recogniti",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-18T18:00:00+00:00",
       "impact": false
     },
     {
-      "title": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-      "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recogniti",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
+      "title": "Amazon EC2 G7 instances now available in additional Regions",
+      "description": "Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also acc",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-18T18:00:00+00:00",
@@ -152,6 +287,15 @@
       "source": "The New Stack",
       "category": "Tech Radar",
       "published": "2026-12-18T18:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "French doctors are calling for mandatory HPV vaccination for adolescents: why it's important - www.unian.info",
+      "description": "French doctors are calling for mandatory HPV vaccination for adolescents: why it's important www.unian.info",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTlIN1UybXAxZFpBYURVSzc5WUt1a1VJbWJSSFBmX3FyU21RLWNNUXJsbnhXdGNJMThPb3ZKN3Z2Wm1OWXk4UTVqNXhKVGVGaVFWNkZlOEJLWmh4RE1lX2RzSE1NMFRCb2tkRjRab1dXR0lidlg0YUJOSzJqdnlZTVBMMVpOLWVfaUZDa3BCYV9BN3h4SnZHWFQwVmVfbUU?oc=5",
+      "source": "Sweden English",
+      "category": "Sweden",
+      "published": "2026-12-18T17:41:00+00:00",
       "impact": false
     },
     {
@@ -236,8 +380,8 @@
       "impact": false
     },
     {
-      "title": "Göteborg: Nu monteras kulsprutor på Kustbevakningens fartyg - Aftonbladet",
-      "description": "Göteborg: Nu monteras kulsprutor på Kustbevakningens fartyg Aftonbladet",
+      "title": "Kulsprutor monteras på Kustbevakningens fartyg - Aftonbladet",
+      "description": "Kulsprutor monteras på Kustbevakningens fartyg Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWRqM2JYN1VYTnFmS25pYUktbzhIeXJFN2tDYVl6R2pNZnhyWDB6amV2UldYZzZSclR2MXVSLVk2SmdHblhDRWZxdmNBTk55al9ESE9OSUo5WFhCQjRCRVo4ZDBrMHg3dUQyYWotTWt2MmhoOTQ2ZnFvZldaNjRPeTg0LTM1N1p1OVFGYjZNSmMwd0hISlVPendyU0lyYzRfV0E2MA?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
@@ -287,6 +431,15 @@
       "source": "The New Stack",
       "category": "Tech Radar",
       "published": "2026-12-18T16:30:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout - The Moscow Times",
+      "description": "Wildberries Moves Into Tanzania Hiring After Ethiopia Rollout The Moscow Times",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUTdDbVJfWW45bU9zbE1ndmgxSjlNVnlwdy1sWjBFZ1l2TnhpNGFQT2VROGRXNmRTQ2FfZzE2TWhOZndQQ1JzUlNNWERsMk0tUjA0VExsaFJydnZsSjE3bHZWZjR4WmJxVDRTdGx3VFNCc2ZJaTI3dVV6b2x0WS1qMy1vVXhiazRmRjB0VTN2bmhKcHNScVlJNVg2RHRweG1SQmlnbzYwYmNpc2hBb0Z0VQ?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-18T16:22:04+00:00",
       "impact": false
     },
     {
@@ -380,6 +533,15 @@
       "impact": false
     },
     {
+      "title": "Ethiopia -ESAT TIGREGHNA NEWS | መስዋእቲ ንጹሃን/ዓገብ/ | 18 December 2026 - YouTube",
+      "description": "Ethiopia -ESAT TIGREGHNA NEWS | መስዋእቲ ንጹሃን/ዓገብ/ | 18 December 2026 YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55TnNfMlBCc1o1cG9BbC12SXVLMmhsZDNfd0NkQ1dEekhyd2dXTDgyOHhGQ2VjSEJERWRDbFU0Y0hTSlFzeXFXUTRDdUZlOUZ0aFRDVkgtNzhaUzly?oc=5",
+      "source": "Ethiopia Amharic",
+      "category": "Ethiopia",
+      "published": "2026-12-18T15:00:09+00:00",
+      "impact": false
+    },
+    {
       "title": "Förbud av det tyska ytterhögerpartiet AFD ska utredas",
       "description": "Det tyska Förbundsrådet röstade på fredagen för att utreda ett eventuellt förbud av ytterhögerpartiet AFD. Förbundsrådet ska nu tillsätta en arbetsgrupp som förutom att titta på möjligheterna att förbjuda partiet också ska undersöka andra rättsliga åtgärder mot partiet bland annat om det skulle gå att neka AFD-medlemmar anställning som till exempel polis eller lärare. Partiet är, av Författningsskyddet, klassat som högerextremt i fem tyska delstater.",
       "link": "https://www.sverigesradio.se/artikel/9368019",
@@ -407,6 +569,15 @@
       "impact": false
     },
     {
+      "title": "Financing Nature-Based Solutions for Climate Resilience in Dire Dawa, Ethiopia - International Institute for Sustainable Development",
+      "description": "Financing Nature-Based Solutions for Climate Resilience in Dire Dawa, Ethiopia International Institute for Sustainable Development",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEhRejdJNWZYT2h3aXZEMF9ORFV1azFJZWI1ejIyc0NsUGFkLWhKNXlxZ01WdkNiZV9tVXF4WDQ5LUx5UmxET2dLU25WeURUeE9uZnppTmo5WnIyM2dEeS03X3dGeDhLZEFrdkhYZHY4WjA1UzN4N19HUW5tLW9KLUNsU0tjcUhIdXZOak9MVXdOWjBmb2tpenA5WU0wY2daZDN0TQ?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-18T14:03:42+00:00",
+      "impact": false
+    },
+    {
       "title": "Varning: Utsläpp av olja vid Vinga - Aftonbladet",
       "description": "Varning: Utsläpp av olja vid Vinga Aftonbladet",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdXF4dlYwM0VlQWNVT2c4SlZzbUg2LUtWVXdDTXR0dTU5Y1JDbzZybzhCTkpoc2hfWUU5WVd2NU4tMElLSnBwaEJESU5zWnNhSzdUS095NERBSE51cjFOeW1WU2V2c0lQa1czV3ZOTnFjR25zQWFlOWpkT2JvNXpUM1RYc3BxUno3dE1OSkxaQUJWTlhkeVl2OWVMRXdCUQ?oc=5",
@@ -414,6 +585,15 @@
       "category": "Local",
       "published": "2026-12-18T14:00:00+00:00",
       "impact": true
+    },
+    {
+      "title": "Här är filmen som öppnar Göteborgs filmfestival - Göteborgs-Posten",
+      "description": "Här är filmen som öppnar Göteborgs filmfestival Göteborgs-Posten",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeF9Sb0tHZmN0LWRFMERQVVBMMlNTQXdzMHVJMWRqQ3lCckFOSHlDTTY1ZmVScFJGdV9TRkZXdmRoeEIxekdGRXFCQXIwdUdsdGpyWnJkV29vM1hBRUZZNkgyNXhnSnBIcWxXeEVqbjBidGgxT2dXZmo4c1E1aHAxS3I5SlQxVFppNlo0RDZPM3dTYUdLblZOZUhvX21qMm0yS3pTdEdLYUZZZk1OOS1rOWV3bkIzelIyT3hYR0NpbUY?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-18T13:58:15+00:00",
+      "impact": false
     },
     {
       "title": "Attenius om Volvokrisen: ”Rör Göteborgs själ” - Göteborgs-Posten",
@@ -425,21 +605,21 @@
       "impact": false
     },
     {
+      "title": "Läkarförbundets krav till SKR: Lönesätt BT som ST - Läkartidningen",
+      "description": "Läkarförbundets krav till SKR: Lönesätt BT som ST Läkartidningen",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHQ3bWFNQWl4dm1pWUl2VC1VaURFS2t1aWt4LUc5eU9OUEJvVHNabHpGZk55YVhLUUhwV1VicUhZRi1pWXBOUTJmNkhLa2FWMEd6VUxkck92MkFvNTBBNVBpMTJFZmV1Z0kyMmZZeVVSd1hLZVJ0eDZ6LW1McFFzTzVidE5zb3RVQ1dR?oc=5",
+      "source": "Sweden Regional",
+      "category": "Sweden",
+      "published": "2026-12-18T13:48:08+00:00",
+      "impact": false
+    },
+    {
       "title": "Daily_Brief: #Ethiopians among 49 migrants on boat that sank off #Lampedusa, leaving 14 dead, including six children Addis Abeba – Fourteen migrants, including six children, have died after a boat carrying 49 people, among them Ethiopian nationals, from #Libya struck rocks and sank off the #Italian island of Lampedusa, while three others remain missing, the Italian coast guard said on Friday. https://addisstandard.com/brief/n-62214/ - Facebook",
       "description": "Daily_Brief: #Ethiopians among 49 migrants on boat that sank off #Lampedusa, leaving 14 dead, including six children Addis Abeba – Fourteen migrants, including six children, have died after a boat carrying 49 people, among them Ethiopian nationals, from #Libya struck rocks and sank off the #Italian island of Lampedusa, while three others remain missing, the Italian coast guard said on Friday. https://addisstandard.com/brief/n-62214/ Facebook",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczR0Y0ItR2dsMXNQaElvbjIxUng3VUNlX2M0MFlOTk1FRUVWUl9GSkdMVDBnQllmNnl0SlZxTzRSVFBXYkJCTEktWG1KdURzejFoQ0xnOTNtc1RiNWxNR0pYS19DSFk2cXFYZ3cxR3l0ZUlCNW1JUGc2dXFEQUZHcVpaUEo0XzhSMzRYV1lJUVc3T2RVMmtNSVBvNkVCZjB6eHkwVG4yOXl2bkYxZFp2a2l1THoyUEtMeml4NXlZQVFRam9SZFo0SmpqSXFaUExNM1JGMGlVVTByUVUzaV83Zg?oc=5",
       "source": "Ethiopia Amharic",
       "category": "Ethiopia",
       "published": "2026-12-18T13:45:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Läkarförbundets krav till SKR: Lönesätt BT som ST - Läkartidningen",
-      "description": "Läkarförbundets krav till SKR: Lönesätt BT som ST Läkartidningen",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHQ3bWFNQWl4dm1pWUl2VC1VaURFS2t1aWt4LUc5eU9OUEJvVHNabHpGZk55YVhLUUhwV1VicUhZRi1pWXBOUTJmNkhLa2FWMEd6VUxkck92MkFvNTBBNVBpMTJFZmV1Z0kyMmZZeVVSd1hLZVJ0eDZ6LW1McFFzTzVidE5zb3RVQ1dR?oc=5",
-      "source": "Sweden Regional",
-      "category": "Sweden",
-      "published": "2026-12-18T13:42:56+00:00",
       "impact": false
     },
     {
@@ -470,8 +650,8 @@
       "impact": false
     },
     {
-      "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth - Bloomberg.com",
-      "description": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth Bloomberg.com",
+      "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth - Bloomberg",
+      "description": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZW8wb3g4VElEWjJzc1JrcGM0MXREU19nbnJxVHVrSEtXLUd1MkNCdXhUX1d4ajdDTVhnZGxiaE55djNHUDY5NW42cTRvaW01NUhDQzhfM3p6UW1uSTNWc1dMbTlTb3ZwdHVBVHpzbnFqeEdXR2RLR1dVcER5c01ZZW45WjhhZnpZbTdyZVVqT2VvbVhvSEIzVFdUOWNxZFJUelI4U2t3NWRtakFwSkp4Y1cyN1JQZw?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -530,15 +710,6 @@
       "source": "CNCF Blog",
       "category": "Tech Radar",
       "published": "2026-12-18T12:30:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Här är filmen som öppnar Göteborgs filmfestival - Göteborgs-Posten",
-      "description": "Här är filmen som öppnar Göteborgs filmfestival Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeF9Sb0tHZmN0LWRFMERQVVBMMlNTQXdzMHVJMWRqQ3lCckFOSHlDTTY1ZmVScFJGdV9TRkZXdmRoeEIxekdGRXFCQXIwdUdsdGpyWnJkV29vM1hBRUZZNkgyNXhnSnBIcWxXeEVqbjBidGgxT2dXZmo4c1E1aHAxS3I5SlQxVFppNlo0RDZPM3dTYUdLblZOZUhvX21qMm0yS3pTdEdLYUZZZk1OOS1rOWV3bkIzelIyT3hYR0NpbUY?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-18T12:24:58+00:00",
       "impact": false
     },
     {
@@ -605,21 +776,21 @@
       "impact": false
     },
     {
+      "title": "Inside Ethiopia's Constitutional Amendment: What Was Amended, What Was Retained, and What It Means - horn review",
+      "description": "Inside Ethiopia's Constitutional Amendment: What Was Amended, What Was Retained, and What It Means horn review",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM1R6OUdVUXBCVzUxNVNvQVVuLVpydG1jdG9HcWR3SnlPSk01LUIxejhKdGtTejltbEgyZGczbTNIZkJLRXJxZWJ3YVRWR2p4NFdNbXlSMW9nOF9OM1dQLVBuZEo1WGhmSTRWM2xmek9idmlaUG9ES2F6cmhfWXNYOU15NEw0WW0zMy1HUXJhd05MN3dyS01kSURmNTE2b2lEZ0IwckJvTnc3ZTN0U1FsNTJvSm1EczFtQ2luQVphd3BETXZQUUptaw?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-18T11:48:23+00:00",
+      "impact": false
+    },
+    {
       "title": "Hade chefsjobb i två kommuner samtidigt – sparkas - Omni – Alla nyheter. Alla perspektiv.",
       "description": "Hade chefsjobb i två kommuner samtidigt – sparkas Omni – Alla nyheter. Alla perspektiv.",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oeFJMeW9zeDIwVlJZcjNYanFpRHN6Q1J3b3YtMW5NY3owVWhFNnYtd0p1cVBlc0pzaHA3amNFNk5sSWF2Y0dyX2NlU2xTNHZVN2x5cDF0WTh4SlF2Ny1DN3lsMTZHdTc3RGxzQVM4MUhvSEhBMlZWVG5lYmU?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-12-18T11:40:47+00:00",
-      "impact": false
-    },
-    {
-      "title": "Inside Ethiopia's Constitutional Amendment: What Was Amended, What Was Retained, and What It Means - horn review",
-      "description": "Inside Ethiopia's Constitutional Amendment: What Was Amended, What Was Retained, and What It Means horn review",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM1R6OUdVUXBCVzUxNVNvQVVuLVpydG1jdG9HcWR3SnlPSk01LUIxejhKdGtTejltbEgyZGczbTNIZkJLRXJxZWJ3YVRWR2p4NFdNbXlSMW9nOF9OM1dQLVBuZEo1WGhmSTRWM2xmek9idmlaUG9ES2F6cmhfWXNYOU15NEw0WW0zMy1HUXJhd05MN3dyS01kSURmNTE2b2lEZ0IwckJvTnc3ZTN0U1FsNTJvSm1EczFtQ2luQVphd3BETXZQUUptaw?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-18T11:33:33+00:00",
       "impact": false
     },
     {
@@ -821,9 +992,45 @@
       "impact": false
     },
     {
+      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+      "description": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API. A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​ ​Major version upgrades to Db2 12.1 are supported ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T08:08:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Amazon SES now supports automatic domain verification with Domain Connect",
       "description": "Amazon Simple Email Service (SES) now supports domain verification using Domain Connect, an open protocol being adopted by the top DNS providers that enables providers to apply DNS records on a customer’s behalf. Previously, verifying a sending domain required customers to manually create DKIM, custom MAIL FROM, DMARC, and other DNS records at their DNS provider and wait for them to propagate. With Domain Connect, you choose to verify your domain in the SES console, sign in to your DNS provider,",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "description": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, including financial services, healthcare, and the public sector, can now use Anthropic's most capable Opus model while keeping inference and data within South Korea. Claude Opus 5.5 is better at coding, knowledge work, and long-running tasks, and is more cost efficient than earlier Opus models. To learn more, see the Opus 5.5 model card and Regional avail",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "description": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management. Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 a",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-18T08:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "AWS Interconnect - last mile launches partner discovery service",
+      "description": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS, without contacting them one by one. You can also compare their installation times, SLAs, and supported bandwidth, then start your order. At launch, the discovery service returns results for Megaport. In a few easy steps, you can enter your street address, the bandwidth you need, and the AWS Region where you want your connection to land. Results sh",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-18T08:00:00+00:00",
@@ -1136,6 +1343,15 @@
       "impact": true
     },
     {
+      "title": "Trump's top economic diplomat, Jacob Helberg to resign; calls Pax Silica his 'proudest feat' - Firstpost",
+      "description": "Trump's top economic diplomat, Jacob Helberg to resign; calls Pax Silica his 'proudest feat' Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTmRzTUJqX3ZsSUlsdFZSWFVYRU9TVTZuNllzZ3F1RWVkWE5EdmRBVTJfT3JldlhDU0xadnNodm8wcnI3ODhteTlLZkRTbTBhZTk0QTRyLXlBODR5MDZPeFFaVW92VkdTYlpIZXJnNGFWRC03c3NaUjc4ak9Pc0dwTHI1LXZRb2JrMV9saFJjajFFaERLUmUyZmtIVEpOejFTTXd1LXVTNHVLbThYWl9xNkNHdzd5YjhDM0NxaFRXY3lMSF91NWdmRThxRlNQY0JrNk9CN1BSTDg1a3hNYU9zWNIB5gFBVV95cUxObVRPaERlWk5PWlMxV1c2eF9oZWl6MXJHLVZGbzhRbDNpTk1ZdU5EU0V2OXZsb3JVSTByWFVON3M3bm0ycENYQmNiVVVacDNZSk55WGNHLXBFR19fOHpBTlFscS1VRXVSWHJUMldKOW1jQzVCWkV1SXVCOGpjNFQwNkEwSWVVb3ZRVUpLRm5fbldVTkR2dE9lVmp4N3RMYUJqZkNyODdpSG44X084dDBMeUVqekxpMUFwUlZobXg3bFI3NG8tU2pOb0tfSUM1REdOaVZlSVpLdTRRUXRDVDNEUlBlak52QQ?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-18T02:47:53+00:00",
+      "impact": false
+    },
+    {
       "title": "Jacob Helberg, Trump administration's top economic diplomat, to step down on January 5 | Hindustan Times - Hindustan Times",
       "description": "Jacob Helberg, Trump administration's top economic diplomat, to step down on January 5 | Hindustan Times Hindustan Times",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSzY0RndObVFubEdIVTRHREJpNVVaNnRjelQ5V2lmNjJ5V1k4NTdTOVZLNkZISV9ESktGTDFnTzRXZ2lsWjVtSmFZbFU0c3Y1eFJUNGdNeFJXSVVMQ1F1a3JIRUY0bEtvcmxtbE95eHBiVy14Y090Vk9kY1p4VXh3UWV6NG00VzRWQVFSWXBmZ2FWRWFrRkxBUWFYRm51SWZncXZYTFZvcVRaYzU0QnRjdFpEbVpUeDRYTEFQYWF5NS1fOTZJLU9uQUpURmF1RW5aQkZNYkJCZ1AwYnJSNnNQTVliMXI4YVYtSlHSAe8BQVVfeXFMTkN5M3NySk9hNklBUC1fd2JUTGNDUkNpd1Q0ZVdLR1Y1OUduSldCbkpuVC1fbG01UE9ZRkVteVJTeTBQY3RuMnJubGtlVk9pNzRuOXRpLVRWOV8wY254UmpVSVBUWl9xUVl3ZjlRUzdVTUJxLVBURFI3XzNHTEpWT0FUckdKUTkyMTZqUlBXamh3NE9WZVBlZUc1U3M1NTFaN3FKaUlEREtMbmlEM2JIR3l3SkxGQzlWV2I0WjRHcVhxSTllUHlObThMa1dRRVZSQ01rcGROZjAwcWoyS05reVlxaElPLVhYbV9ObE9mYVU?oc=5",
@@ -1163,12 +1379,48 @@
       "impact": false
     },
     {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "category": "Tech Radar",
+      "published": "2026-12-18T00:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "category": "Tech Radar",
+      "published": "2026-12-18T00:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Market beyond your means",
       "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "link": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI News",
       "category": "Tech Radar",
       "published": "2026-12-18T00:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "description": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "category": "Tech Radar",
+      "published": "2026-12-18T00:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Lokala Nyheter Halland – Idag 09:07 - SVT Play",
+      "description": "Lokala Nyheter Halland – Idag 09:07 SVT Play",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YQkNXOGlVanBIWm9saGwxcTl3Nzk0Q1hoaGFEMFVCaWNsTVlEQTI0QWRZaUJzNjk1N09FcGYwUjlFV29NaGR4cDNmZDkyaGJwZWN0Z3pzNnNXcHVsejliZGZDbXV1YmV0RWUyYnpNT2F3OFhVSHFfb1J3?oc=5",
+      "source": "Sweden Regional",
+      "category": "Sweden",
+      "published": "2026-12-17T23:59:34+00:00",
       "impact": false
     },
     {
@@ -1286,6 +1538,15 @@
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T22:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest. - Atlantic Council",
+      "description": "Cuba and Nicaragua are losing friends in their own hemisphere. Colombia is the latest. Atlantic Council",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmFtcXVnVC1pWjcxN0N0cmNFTWd2LW5VdGdCcmxRZUJBZ3RKX0RnTW1mWE92MVpzeEFTdWx1UDl4eFVjRmV3SHZBLXZLSDJWNXA1VnBJbXNKVU9mRFRiOEYyd1B1ckJMeUVXcWtWQjVNcWV4c1R4SndhMFVMSkVzdzZPNzViNFExaG5pUUdLMEpfYVhzV2lWY0dsTnJEMWtkamFueDloYnhGUUhTSE9pQTQzX2lnc2JlS2hjMDQ5eGtBQUFRZHhr?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-17T21:54:06+00:00",
       "impact": false
     },
     {
@@ -1514,18 +1775,18 @@
       "impact": false
     },
     {
-      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
-      "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
+      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
+      "description": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe ",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T18:00:00+00:00",
       "impact": false
     },
     {
-      "title": "Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer",
-      "description": "Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe ",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/",
+      "title": "Amazon MWAA Provisioned environments now available in AWS GovCloud (US)",
+      "description": "Amazon Managed Workflows for Apache Airflow (Amazon MWAA) Provisioned environments are now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), joining Amazon MWAA Serverless, which is already available in both Regions. This expansion helps government agencies and regulated industries orchestrate workflows at scale in AWS GovCloud (US) using Apache Airflow. You can create Amazon MWAA Provisioned environments in AWS GovCloud (US) using the AWS Management Console, AWS CLI, AWS SDKs, and",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T18:00:00+00:00",
@@ -1586,6 +1847,15 @@
       "impact": false
     },
     {
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
+      "description": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-17T17:17:26+00:00",
+      "impact": false
+    },
+    {
       "title": "Allra-grundare döms till fängelse på nytt",
       "description": "En av medgrundarna till Allra gav bort åtta miljoner till sin sambo under den pågående Allra-rättsprocessen. Nu döms han till ett års fängelse för grov oredlighet mot borgenärer, enligt ett domslut på torsdagen som SVT Nyheter tagit del av.",
       "link": "https://www.svt.se/nyheter/inrikes/allra-grundare-doms-till-fangelse-pa-nytt",
@@ -1601,6 +1871,15 @@
       "source": "Ethiopia English",
       "category": "Ethiopia",
       "published": "2026-12-17T17:09:27+00:00",
+      "impact": false
+    },
+    {
+      "title": "Gunmen in southern Ethiopia abduct 22 women for ransom - Africanews",
+      "description": "Gunmen in southern Ethiopia abduct 22 women for ransom Africanews",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeUhVZDBCdlFicDczTTd6UzM4clRrVVFxY3VZUk5BWkI2WFFYbkpMOE1GYi1XMFlnR252RHo5X3JEN1YxWS1xdWFnOWhDS0xwbi1lUlJnT2NZRmpYc1phdlpZa2VSRU1TelRJVGlvVGpuU3B6N3VIUmVObFpqZENSRmtRVXl2ZzdGWXJWYWlkTXFCMVUxQVlDZ9IBngFBVV95cUxNQUc5cThJRHJ3dHVReXdiNnF1ZzQzUnpBR1k3R2pfeDRaeXY3V2Y4ajVUeEdNdUJocmo1cjY0ZTQwYlNjSFFuOXFhU1EzODA0RGZMQVE5Z200WS1mMjNqWHkzcWdnZVNVOGIyV3RYQ0lHT2xGYjk1anZxYnhYWFRKd1Q3bl9tbG9TR3FBaTdWdW4zY0JjOFQwWmhGc0pKdw?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-17T17:08:33+00:00",
       "impact": false
     },
     {
@@ -2333,15 +2612,6 @@
       "impact": false
     },
     {
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions - The New York Times",
-      "description": "How Iran Uses Billions in Gold to Evade U.S. Sanctions The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-17T10:00:35+00:00",
-      "impact": false
-    },
-    {
       "title": "Safaricom Ethiopia and Wingu Africa Unite to Power Local Cloud Access for All Ethiopian Businesses - ethiopiatoday.net",
       "description": "Safaricom Ethiopia and Wingu Africa Unite to Power Local Cloud Access for All Ethiopian Businesses ethiopiatoday.net",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWndHdWNfcHhzbDJvUXlKTGlKaHVQRDU3MmtEZjdNTWc1dEtORTA4NUtDUVBFQ0NPVEptb0IwZ2FjZ0I4NEhaSUdhVzdjclRzcHg0aWxFeXhTeGpEVjlOMjVMNm9rTzVxdVRVZTFLd2p6Y2lSdHYzdUpHeXlRbklXOUxZeXhHSDJ6V2JoSHFnY2luNjF6VGdqNVlqX3NYUVBXdW15V0dSUVNHY0NtNGREU3RaeEhBa3RjS2xvMXgwRTJrMFU?oc=5",
@@ -2504,18 +2774,18 @@
       "impact": false
     },
     {
-      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
-      "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "title": "Amazon Connect Customer now supports persisted flow attributes",
+      "description": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the Connect Customer Administrator Guide . Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps e",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T08:00:00+00:00",
       "impact": false
     },
     {
-      "title": "Amazon Connect Customer now supports persisted flow attributes",
-      "description": "Amazon Connect Customer now supports persisted flow attributes, enabling you to capture information such as a customer verification result once and reuse it across your customer experience flows and modules during the same interaction. To learn more about this feature, see the Connect Customer Administrator Guide . Persisted flow attributes are available in all AWS Regions where Amazon Connect Customer is available. To learn more about Amazon Connect Customer, an agentic AI solution that helps e",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-persist-flow-attributes/",
+      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+      "description": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
       "source": "AWS What's New",
       "category": "Tech Radar",
       "published": "2026-12-17T08:00:00+00:00",
@@ -3341,6 +3611,15 @@
       "impact": false
     },
     {
+      "title": "Oljejätten får böta – efter askregn över Göteborg - Göteborgs-Posten",
+      "description": "Oljejätten får böta – efter askregn över Göteborg Göteborgs-Posten",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVzNORTExd3JoREotMG5weWlRRVZnQ1pYdk52STNyWnkwRHkyd1A2Z21PUVRsd2FjUkY2UXdta09OS2wyZ01mWUZzYmRoZnlXT3FhU0lVUVFkTGZkUHB0M1BlcE1CeEExNlBkYkI2al9FRGJOeDB5VHJPMWNTdzZHdDJDcEpKV01FdEQwZ3VOMkU4dGt1MGNOTEk4RVRUUHZjQzlpXzJ2WUI0Uzl1SVhJVlZzbVZpZnBzUWFPVjc4RWJNRDBsU2tYa21B?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-16T17:23:59+00:00",
+      "impact": false
+    },
+    {
       "title": "Peer-Led Sexual Health Training Reached Disabled Youth in Ethiopia - Bioengineer.org",
       "description": "Peer-Led Sexual Health Training Reached Disabled Youth in Ethiopia Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzBlWUpFX3RYampKZ2FOUXp2dF9MdmJhdXpoRVBsR3QyaE5HNGEzczNwNy1Sd2E4REZMOGI0Uk82OFB1WmlEa0tSTl9qdzZCLTZabFpuVEFXNm5VTVJOWGRBZUpOcFhuVjlkMHVZMEdOdXBxd2tpMExWbWhvUTJuNEJYdDg0TXVLY2ZYWE9WbHJwOTlWWHc?oc=5",
@@ -3683,6 +3962,15 @@
       "impact": false
     },
     {
+      "title": "Skånegranskning: Desperata patienter agerar själva när vården inte går att nå - Läkartidningen",
+      "description": "Skånegranskning: Desperata patienter agerar själva när vården inte går att nå Läkartidningen",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd192ZFA4cDBhUks0aUI1ckF2SVhGaVZ1bExhemRZeVRjczRtNy1Nb2pmelZ2SVkxRkJ6U3c1QVF4UllZTHNkb1dZWVk1SjlmcjBXdEktNXNKTExfOVc2M19GZUk5TTg1cEVnc1NEbEU0dTUzVUNKZktmcDhLVWJXdG5UM0k0OGlpQU9kOFUzZGRSeFJqejNhWm5XUkJHX2kxdWZ4T2h2SkxQS0hTZTVsc0czWUxkUl92cV8w?oc=5",
+      "source": "Sweden Regional",
+      "category": "Sweden",
+      "published": "2026-12-16T15:28:50+00:00",
+      "impact": false
+    },
+    {
       "title": "Influensa och covid: Flera sjukhus i stabsläge",
       "description": "Akademiska sjukhuset i Uppsala har gått upp i epidemiläge efter en kraftig ökning av patienter med influensa och covid. Omkring 50 patienter vårdas, varav två på intensivvården, men enligt verksamhetschefen Fredrik Sund är epidemiläget normalt för årstiden. Sund pekar på kommande jullov och festligheter som en risk för fler infektioner och uppmanar till extra försiktighet för att skydda äldre och sjuka.",
       "link": "https://www.sverigesradio.se/artikel/9366319",
@@ -3878,6 +4166,15 @@
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-12-16T13:46:24+00:00",
+      "impact": false
+    },
+    {
+      "title": "The Latest: Trump administration begins tracking how AI is transforming the US economy - WPLG Local 10",
+      "description": "The Latest: Trump administration begins tracking how AI is transforming the US economy WPLG Local 10",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHVwMk9RM1FBUDkxOHVnU3dkdjBrcERYWndfM2doZjI5Q05nQl9MRVVOamtWM1EwZXpvZW1udld0NS1fZ1VLMGVjSUFUMWQ4WjdaWkJybTcwVEJPcnBrWnpUTmRlb09sS2NRZlJ5UEk3UEsyM3R3RGNqc0xNSGlEdE5aYnZzVTVZcFJQOVJyUG9XRDN4RWNzOUN2b0R4LW5kVjJycG9ETUNuTmJJVzVwd054Z0IwSWVmQ0syaVA2ejl5ejVj?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-16T13:44:45+00:00",
       "impact": false
     },
     {
@@ -4203,309 +4500,9 @@
       "category": "Sweden",
       "published": "2026-12-16T09:44:11+00:00",
       "impact": false
-    },
-    {
-      "title": "Rulltrappan gnisslar på Göteborgs nya central – efter tre dagar",
-      "description": "Det gnisslar om den helt nya rulltrappan på nya centralstationen i Göteborg, bara tre dagar efter invigningen. Det skar i lyssnarnas öron i P4 Göteborg på måndagen. Rulltrappan smordes under tisdagen och då blev det tystare, men gnisslet kvarstår. Jernhusen ägen byggnaden, men Trafikverket äger rulltrappan. Peter Eklind, biträdande kvalitetsansvarig på Jernhusen, berättar att de ansvariga nu letar efter andra lösningar på den gnisslande rulltrappan.",
-      "link": "https://www.sverigesradio.se/artikel/9365875",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T09:41:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "St1 får böta tre miljoner efter askregn och spolvattenutsläpp",
-      "description": "Tre miljoner kronor. Så mycket krävs raffinaderiet St1 på i företagsbot för två miljöbrott i Göteborg sedan åklagare utfärdat ett strafföreläggande efter två händelser: Ett askregn och ett spolvattenutsläpp. St1s kommunikationschef Lise Garback skriver i ett mejl till P4 Göteborg att man samarbetat fullt ut med myndigheterna, genomfört grundliga utredningar och redovisat åtgärder och orsaker för Länsstyrelsen. Företaget godkänner företagsboten.",
-      "link": "https://www.sverigesradio.se/artikel/9365862",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T09:35:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Miljonböter för St1 efter askregnet",
-      "description": "Bolaget St1 ska betala tre miljoner kronor i böter efter att bland annat ha orsakat ett stort askregn, ett utsläpp av oljehaltigt stoft i stadsdelen Eriksberg i Göteborg i september 2023. Detta beslutar Åklagarmyndigheten i ett strafföreläggande.",
-      "link": "https://www.svt.se/nyheter/lokalt/vast/miljonboter-for-st1-efter-askregnet",
-      "source": "SVT Väst",
-      "category": "Local",
-      "published": "2026-12-16T09:31:10+00:00",
-      "impact": false
-    },
-    {
-      "title": "Lennart, 76, om elpriset: ”En katastrof” - Göteborgs-Posten",
-      "description": "Lennart, 76, om elpriset: ”En katastrof” Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0hycTU0R2x5OTNtTW9QV0ZleWpTYTIxc3d0SjRDWjBTdURNUmE0Zkw1dTd1aGVSbjBaWGlqS09WQ0Ntem9JSk9FSUF2S2EwalVsNWlRYTFYaUx6U3JFc2FWWlhMYml6YnRZbWxYNUQ4eHFGclp6dG1qcllScFZLNjdKclpLVi1qV09qNlc3cFg1MUtzSmYxWmJnSVkxRFlDaUlPQVF1YVF0ekMwak5sTGln?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T09:15:24+00:00",
-      "impact": true
-    },
-    {
-      "title": "Oförändrad ränta – och höjning skjuts på framtiden",
-      "description": "Riksbanken har lämnat ett nytt räntebesked, man lämnar styrräntan oförändrad på två procent. Samtidigt ser Riksbanken att nästa räntehöjning kommer senare än vad man tidigare trott. ”Vi har utrymme att gå långsammare fram”, säger Riksbankschef Erik Thedéen.",
-      "link": "https://www.sverigesradio.se/artikel/9365762",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-16T08:30:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Oljejätten får böta – efter askregn över Göteborg - Göteborgs-Posten",
-      "description": "Oljejätten får böta – efter askregn över Göteborg Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVzNORTExd3JoREotMG5weWlRRVZnQ1pYdk52STNyWnkwRHkyd1A2Z21PUVRsd2FjUkY2UXdta09OS2wyZ01mWUZzYmRoZnlXT3FhU0lVUVFkTGZkUHB0M1BlcE1CeEExNlBkYkI2al9FRGJOeDB5VHJPMWNTdzZHdDJDcEpKV01FdEQwZ3VOMkU4dGt1MGNOTEk4RVRUUHZjQzlpXzJ2WUI0Uzl1SVhJVlZzbVZpZnBzUWFPVjc4RWJNRDBsU2tYa21B?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T08:21:18+00:00",
-      "impact": false
-    },
-    {
-      "title": "Bayer Signs Drug Accord With China’s Ribo for Up to €1 Billion - Bloomberg",
-      "description": "Bayer Signs Drug Accord With China’s Ribo for Up to €1 Billion Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzZEa2N5SXB5X1dvaHN4TUgwVUl0MDgtWWpYV3VHanRGR25SWlh5ckc3QWs0bTNtcUkzbHVaTG9DeG5nTWd2cW9sSXM3aHBKd1I3Q1dINTFfX3R1Tmk5OTB4czFnZndtZzlOdUM4c1F1THlnNWllRl82ekRFb1dPUzE5VXFHUTRsV05kQ19FMGNxTTdGNUktcHJHSVk2Z19GUE9yTHdfQ1BOWVBSMS1YbTlB?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-16T08:16:31+00:00",
-      "impact": false
-    },
-    {
-      "title": "A spectacular drone show lights up the skies of Jimma on the eve of the 21st Multinational Ethiopia Day! - የመንግስት ኮሙኒኬሽን አገልግሎት",
-      "description": "A spectacular drone show lights up the skies of Jimma on the eve of the 21st Multinational Ethiopia Day! የመንግስት ኮሙኒኬሽን አገልግሎት",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOblRUOTBpSjZDd0ViamtES0ozRl9CbTgxTk9QSi1BRHdRNjEtOUJVUVNkb19vU2FfM2dNOG5IZG5jUzh2WFJlRnZpQW1Dd3pzbHB4YmNmcE9yUFF2bXRyZ3N2SmJpem1XZF9ha0taZUhzOXF6NXJWZFg4Uy1LTndIVnk2d1RYd3lmbzVMb1FIMU9ueVlCVWZCSXZtYXE2cExkaVp3ZG0zbS1CNFdRM2tKWlY1NGl6dTBIMnFoWnhzRmtEUEJCZzFYTmstRzVSS3B1dVJSaGEtek4?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T08:15:44+00:00",
-      "impact": false
-    },
-    {
-      "title": "A moment radiating pride and unity! The 21st Multinational Ethiopia Day celebrations. - የመንግስት ኮሙኒኬሽን አገልግሎት",
-      "description": "A moment radiating pride and unity! The 21st Multinational Ethiopia Day celebrations. የመንግስት ኮሙኒኬሽን አገልግሎት",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0hMd3hmLVVDMElqeklmM3FMRm5VQk1PUzdXeFRSWkd4cWhwalpjTWVrZzBscjJNWVNhRUdCSjNHUTRUazBpbi1BdTFQdFBjM3oyNVlzOXg2ci1FREk0SDdtbGRwZ05POFpZb1ZNcnowbVc1MnJKMS1QRUt3SER5RGpDMFNfZjlmQ2tsZ2Zfd3FFell1UkxKVFRoM2tTUG94c0JZb0hjaU8wRXVmLS11YU9RTHUtdC1vbVBJT3hR?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T08:15:38+00:00",
-      "impact": false
-    },
-    {
-      "title": "Här kan man fira julafton i Göteborg 2026 - Göteborgs-Posten",
-      "description": "Här kan man fira julafton i Göteborg 2026 Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNXzVIZWJ6WWVaWFpqR3BqcnpaX1ZGd0ZHN3FGYXlqa3JhQ1VJYnByS0tUVGgxdjRENE9qOFloNFBQRFNyaEZmWE1TNWdpNk8yc2c5LVp2bEdVUkZoMHJiYmJXS2FzejIwX0RkOEtUUzFZZWwzRFFPdVhrYmJhemF0eHY2bEhQT1RxX1d5b3NKdFRsNWN4V0ZPTlJ4TXlKTmNZbG45RjNhRnVEVXhoTVAydW5saw?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T08:14:08+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kedjan stänger butik – allt reas ut - Göteborgs-Posten",
-      "description": "Kedjan stänger butik – allt reas ut Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbHlGNEZTbHRvN2NlWGJzeDJDd2pvRG1peC04YWt5cG1pQmJ3ZTZHMU04bWktVXROUmtqdEJFMi01S2wyaXFxSXNXWFpwSk1pVUZKcUQyZGtMcFd0ZTVhSm9teWJ3QUhCajhLeW8tdDU0Q0JQbDBSc3VwRXBSRk9Yc19vWGJURko2eGJrYlhQQ2p5ajM4SWFtNV80RVV2REJ5bHlpZnJuVk5VS00yQVdrMGlScUZrNVE?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T08:09:42+00:00",
-      "impact": false
-    },
-    {
-      "title": "Frehiwot Tamiru, the operator-turned-minister charged with Digital Ethiopia 2030 - The Africa Report",
-      "description": "Frehiwot Tamiru, the operator-turned-minister charged with Digital Ethiopia 2030 The Africa Report",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDFYV2I1LUpzNlR4TXI4U3oxYkJYNUUyVU1lM2ViR1hlQnZzQWhSUzJOUGV0S1RIU3FkSW5IdUlWRlB4ellxSEVZdEZXOXFJenJjdW5vY00wXzJ3T01nTVFkeWIyRlJPaUZfV1h5LWc5bTNwX0c5LVZIVjlGXzJmZV9oT1FNcGJaaGtpc1N6YkVTNThtNXpNZlVYd2NxZHVJLVllLUpkdWczOEZCcDR5Skpyb0Z0Z1UwUkZz?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-16T08:09:04+00:00",
-      "impact": false
-    },
-    {
-      "title": "Lokala Nyheter Västerbotten – Igår 09:07 - SVT Play",
-      "description": "Lokala Nyheter Västerbotten – Igår 09:07 SVT Play",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGpPWXBSeVBNZHRya3d5eFVxWU1PcjJCQzBOa1FCX2FkS0dJUGtrd1Y5N3pwV0NzTnY0cFRMVE5sdWlzR2NwQnYxbHppamdyWHJ3d1lNamtPWkFuSG5vYWZyUnNqdXN1blhLdU9LWWZJQlU3clNOVTFxYm1val9XWg?oc=5",
-      "source": "Sweden Regional",
-      "category": "Sweden",
-      "published": "2026-12-16T08:07:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Nuclear weapon - Proliferation, Arms Race, Deterrence - Britannica",
-      "description": "Nuclear weapon - Proliferation, Arms Race, Deterrence Britannica",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PWDFHQzZURGNKQ0VWNXBUWlk3dDg0a3lDQlVlaVdYSmY5NUplRjh3OTRqWmp4ZjVtalBFNGZ1X0N1M0YzeVJSVmRhdzM2NkhVV1hKakN6c2ZoY1VhUER4ejJweEhUSmlVREdmNzlIakstaDBYSFhB?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-16T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "What makes Singapore Asia’s economic powerhouse - Singapore Economic Development Board (EDB)",
-      "description": "What makes Singapore Asia’s economic powerhouse Singapore Economic Development Board (EDB)",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNlVVYlV3bDhEcGdMT0xBZXlGZWJJZXpKakNJbkRYUjlHTDhlYTNnSmxWaEt4TnRqZWhncnRZR19CVGlrZ1g0ZDVPa0NpcVdEemNsZGRkaVg?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-16T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Stort oljeutsläpp i Göteborg – sju kommuner varnas - Aftonbladet",
-      "description": "Stort oljeutsläpp i Göteborg – sju kommuner varnas Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2FmWEVlVi1aT3h5V01KOWREMlB6Ni1UYUJmQloxSG5IZWtXVEx2X1JoeEp4TlRPQlk4anlkSmNNRkxnNEdMdUVLc0dFc3VaT0ctejdSWUc2RzFrRjF0QWctWnZ6aXFPMDdWamU5aGRidTlLMTdCN05LeFRVRTA3ejlCZUdRSV9tVEE?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "AWS IAM Identity Center now supports multiple external identity providers",
-      "description": "AWS IAM Identity Center now lets you connect up to three external identity providers (IdPs) to a single IAM Identity Center instance. You can connect SAML 2.0 IdPs, such as Okta, Microsoft Entra ID, or Ping Identity, and each IdP provisions its own users and groups. Your users sign in with their existing credentials to access their assigned AWS accounts and applications. Previously, IAM Identity Center supported one external IdP per instance. Organizations with users in more than one IdP had to ",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-16T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Amazon CloudWatch Logs subscription filters now support OpenTelemetry Protocol delivery",
-      "description": "Amazon CloudWatch Logs subscription filters can now deliver logs and traces directly to OpenTelemetry Protocol (OTLP) endpoints over HTTP. Subscription filters give you near real-time delivery of log and trace events from CloudWatch to destinations such as Amazon Kinesis Data Streams, Amazon Data Firehose, and AWS Lambda. Teams that standardize on OpenTelemetry send telemetry to their chosen backend over OTLP. Getting CloudWatch data into these tools meant building and operating custom solutions",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-logs-otlp-delivery/",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-16T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Amazon EMR on EC2 is now available in Middle East (Saudi Arabia) and South America (Chile)",
-      "description": "Amazon EMR on EC2 is now available in the Middle East (Saudi Arabia) and South America (Chile) AWS Regions, enabling customers in these geographies to run big data processing workloads closer to their data sources and end users. Amazon EMR is a managed big data service that accelerates analytics workloads using performance-optimized runtimes for Apache Spark, Trino, Apache Flink, and Hive, helping organizations process petabyte-scale data with reduced costs and processing times. With this expans",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/emr-ec2-saudi-arabia-chile/",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-16T08:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia Among Six Countries Worldwide Hit by Prolonged Double-Digit Food Inflation, IMF Says - ETBusinessView",
-      "description": "Ethiopia Among Six Countries Worldwide Hit by Prolonged Double-Digit Food Inflation, IMF Says ETBusinessView",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS0lBeHFNWm96bUhnc201OGRIX1pJMlV2N2RHRW5JZ25nWTdJUy11cm9VNURqcU82bEVXZ0REQmpVS0ZpU2txS2xLQUpQSU1fcjZQQVVPSjQ2QUs1ek90ZlNkaVE4bkFRaDJLMjZZSGQ4Q1N4c2k3ZlNVWnNuVDh1cW5hSGh3XzUyamlRQlBmNUg5N3Z2eUk3Q0RhM0tWMlJvb3FQLUhvWlg2Y09Xc3pwUGhOVW9Jd0FzbFBBSE9UbmctSVh3WnZhaGYtQQ?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T07:48:12+00:00",
-      "impact": true
-    },
-    {
-      "title": "Kokalari (M): Europa måste vara i framkant med AI",
-      "description": "Arba Kokalari, EU-parlamentariker för Moderaterna som varit chefsförhandlare för parlamentets arbete med AI-lagstiftning , välkomnar samtalen som nu förs på global nivå. Europa har enligt Kokolari fokuserat väldigt mycket på reglering och riskhantering. Hon menar att det är en utmaning att samtidigt vara med och leda inom AI. ”För ska vi vara en stor spelare globalt så måste vi också kunna vara i framkant när det gäller den nya tekniken. Det är ingen i världen som kommer lyssna på Europa om inte",
-      "link": "https://www.sverigesradio.se/artikel/9365747",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-16T07:48:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Ethiopia Readies COP32 as Africa Gets a Third of Climate Cash - Garowe Online",
-      "description": "Ethiopia Readies COP32 as Africa Gets a Third of Climate Cash Garowe Online",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2xxV3d1R1hBRTI2amdHZ21yd3pSdjVleHB4QlZXMF9xanJXdUZGZjF6Q2h0b0VnWDIyMC1oOXVTVTgyVGdCemNTejNWNER1cVJYcXBoWHh3QW9Yc0VTZ3FaNjNMVmJCQm5LQTl1akxYc29LUVc3b1hTNWlabERQelNWa3M2LWdDRHI0dnFnbFBOVmZzeTUtMU5CQzJIOVJaUV9NYkM2U3p1c1N3VzhGZlo5N3h2WEFoTUR4VA?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T07:44:37+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing - ethiopiatoday.net",
-      "description": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing ethiopiatoday.net",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWtIaGlUU0FQNkowWDBZZUQybmFjMVNHNDhNVnRBZExrTzJ5NVZSdlVubW40REVuMWRpbmdUZUk0S0k4VlNOTEUxRU9iSE5SS095cHMzRkFMeTV1TXNKWlJieW8zeVFnc1Q2bGs4dXRiTFU1WDg2ZDFwSVBMcWgzWmFjRllKYURuQ3d1NkJFZnd4dzFJOVJmTUsxTFpwVnVnQUh2RV9oUkFoRF9iVzVV?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T07:43:50+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia-China Trade Reaches US$4.1 Billion as Coffee Exports Gain Momentum - ETBusinessView",
-      "description": "Ethiopia-China Trade Reaches US$4.1 Billion as Coffee Exports Gain Momentum ETBusinessView",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeDRxMVYzblVzQUhfMlpUNnpGeTgxenh0c2Uwczhrd1drd0tlcVNXRlJvTDdZVXVJNWFocW91T1Z2Q3lrd0VVWFFqMFZ6WjlnbUItcl9reTRuUkdzRncxVmVlZnR5c1RUYzVaTUFXMzZkMEZickpRTTd1aS00ZGRIV0FKcmlRQmFkYXZMVF82SW1DTTc1dFBHN1dTTERwMUN5Sk9KUW0tOVJLQXlDVkxuZ05JTQ?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T07:43:28+00:00",
-      "impact": false
-    },
-    {
-      "title": "In Iran, bad economic news is a security threat - Iran International",
-      "description": "In Iran, bad economic news is a security threat Iran International",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMQTFmQmxCRVpZVG1WNjJERVNFRUdEUmhfaG1vaEMzNm9ZT3Z1ejNTS3NTQzdZNXBYSWdkNGk5YW1TZHpPQkhQQ1dOUW9rb2xqT3c?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-16T07:43:04+00:00",
-      "impact": false
-    },
-    {
-      "title": "Akrobatiska ekorren imponerar – festar på fågelmaten",
-      "description": "Den akrobatiska ekorren får sig ett riktigt skrovmål. ”Den har gjort en helt fantastisk akrobatisk rörelse”, konstaterar Ulrika Ernström som fångade det hela med sin kamera. Och ekorren är inte det enda djur som kommer på besök i villaträdgården som blivit som ett minizoo.",
-      "link": "https://www.sverigesradio.se/artikel/9365735",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-12-16T07:26:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles - NBC News",
-      "description": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles NBC News",
-      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE4zc0JGX3QybTRFVHlFdTEtbnUzTWxEM0xmd0JEMFBuOW9Ockl0aEhSZGo5cDdrSmdUMFpZRw?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-16T07:24:39+00:00",
-      "impact": false
-    },
-    {
-      "title": "Trump says Nvidia CEO told him he 'didn't know' he was involved with alleged Chinese spy - ABC News - Breaking News, Latest News and Videos",
-      "description": "Trump says Nvidia CEO told him he 'didn't know' he was involved with alleged Chinese spy ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNVZtSlZYZUF2VmhaczdLeWtobEJWUnp5Z0Y4cUprUVlQdkNpZnBqd2xoaUkyTHpRN1NqdTROaE4xa2pDUC0xejJwcFl3VlY0RWhaVHp0eXJxb0haRS0tOXpvcVZBd2d4dWhwaHZBcUtrS2FKT1htR29mOHV3c3BjR1Ryd3MzSk16eTFvcGwtM1VfSGVRMFpQQUtIanlDMEJvaUx2MzNFQk5GTGhySWdqbU95Z1dNc01P0gG-AUFVX3lxTE53N0tmdkg4TzIyejVSX184MWFMWDdTOU1iMnNRUVVYVTVTTlZhbTdINjlaSVc5Mk5EUTNrTXNlbVhXc056M3ozZ2I3Uk9lcTVDenJmal9nWDAwWnJXYktfUXZVSFFlazE1OWVPN0lha3o2N1h4em4tY0xIb2ZYMnVpdkdFal9qandxckZLMkp2XzZFaG15aEh5OTJrbTdPS0xBMHcwMF8yZGhzdXpPZVpDZklKQjIxb2p6aU9CX1E?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-16T07:20:57+00:00",
-      "impact": false
-    },
-    {
-      "title": "SMHI varnar för ishalka i stora delar av landet: ”Lurigt”",
-      "description": "Under morgonen kommer regn och underkylt regn att falla i stora delar av landet vilket kan leda till plötslig ishalka. – Nu på morgonen kan det bli lite lurigt med halkan, säger SVT:s meteorolog Marcus Sjöstedt.",
-      "link": "https://www.svt.se/nyheter/inrikes/smhi-varnar-for-ishalka-i-stora-delar-av-landet-lurigt",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-12-16T07:19:14+00:00",
-      "impact": false
-    },
-    {
-      "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions - Mongabay",
-      "description": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions Mongabay",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0doZWpjT0t5RUljZWVZTlFHOXJBaUg3Nk45R0M4ZHEyUjdZQnRjU2QxWHltQlRrVEdjV041OXpXdWp3cWJhRjZTRFFEaHJyZUxNVENYTmh5VFhXZWQwbE1qN2FRYXpwRkJZcHZ4MklGWkZIWUZ2S21NUU5abUlRM081bENGbGVRNmhZRkZXS0RrMDJVcmhXMjk0cFl6d3Z3RG9TSjBrQnZZS1AwZ2VUek8zekFacjMxdDJBM3BSWDFnYndLYU5oay1R0gHPAUFVX3lxTE5HbFNDWWZlNVR5MU1GVU1OYU1zcXEtNmd0RTJteUtpVE9EWU8wbXNxRU1vTkxnNzNTVjZyYUlzRUxtakx3TUllU1AzQXFBR3Fhb0p2N1NReU1PbHVCYlA0LXM2ZEdSemUtUUV4SDVXaVJCeVdZYnlob3p3V0VDZ3NCUW80SEp4cVdTTWFBc2t5VE85RzY3TFBNNjlsUEJqX2o3WEpxRnJXOVdVb0I1MFd6bmxNZkdraHlETmNhbS1kR3d0VmNDMmlJd2EtejlJaw?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-16T07:18:18+00:00",
-      "impact": false
-    },
-    {
-      "title": "Två länder trotsar EU-beslut – fortsätter köpa rysk gas",
-      "description": "EU ska en gång för alla fasa ut köp av rysk gas, men två länder har ställt sig på tvären. Det är Slovakien och Ungern, som i stället gjort sig än mer beroende av rysk gas än vad de var 2022 när Ryssland inledde sitt fullskaliga krig mot Ukraina. Länderna fortsätter köpa rysk gas, trots att det finns alternativa energikällor från bland annat Kroatien och Österrike. ”Det finns inga begränsningar när det gäller infrastruktur eller kapacitet, det handlar om politisk vilja”, säger Daryna Dvornichenko",
-      "link": "https://www.sverigesradio.se/artikel/9365541",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-16T07:04:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Så var G20-mötet: ”Trump går sin egen väg”",
-      "description": "G20-mötet i Florida gav ingen skjuts åt fredssamtalen om Ukraina. I stället hamnade Donald Trump i centrum, enligt SVT:s USA-korrespondent Sofia Yohannes. – I stället blev G20 ett möte som handlade om Trump, av Trump och för Trump, säger hon i SVT:s Morgonstudion.",
-      "link": "https://www.svt.se/nyheter/utrikes/efter-g20-trump-gar-sin-egen-vag",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-12-16T07:02:34+00:00",
-      "impact": true
-    },
-    {
-      "title": "Ethiopia Nears the End of Its Six-Year Debt Restructuring Marathon, but Lessons Remain - ETBusinessView",
-      "description": "Ethiopia Nears the End of Its Six-Year Debt Restructuring Marathon, but Lessons Remain ETBusinessView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeDlHdDJVZm1xc3p5THFOVTZGSjZsYXNnWkNCZGlfQXZ0d0EySDJ4V3VoemtaVjFtajh3THhjUE11R2NDVE1IbWdTdG93ay1qbmpsM1oyZEVDV2hvb2otQ282d1VrejhSc1h1dFpFTEZoWHBkX01pR05vT29nTGlGX0VONXBOWnpjcXB0SVNxN29mVlB3SmJSZWhjWWpHN0xxN3hndG1XOUhaZ1NkMFpBZGh4WmxLN2dtdzF0dGNNZnE2dw?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-16T06:53:27+00:00",
-      "impact": false
     }
   ],
   "feedErrors": [
-    "Google News Ale: HTTPError: HTTP Error 429: Too Many Requests",
-    "Sweden Regional English: HTTPError: HTTP Error 429: Too Many Requests",
-    "World English: HTTPError: HTTP Error 429: Too Many Requests",
-    "Ethiopia English: HTTPError: HTTP Error 429: Too Many Requests"
+    "Google News Ale: HTTPError: HTTP Error 429: Too Many Requests"
   ]
 }
