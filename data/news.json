@@ -1,9 +1,45 @@
 {
-  "updatedAt": "2026-12-20T22:28:29.225663+00:00",
+  "updatedAt": "2026-12-21T02:13:39.736995+00:00",
   "articles": [
     {
-      "title": "”Spårvagnarnas Volvo” på plats i Ukraina - Svenska Dagbladet",
-      "description": "”Spårvagnarnas Volvo” på plats i Ukraina Svenska Dagbladet",
+      "title": "Dödliga översvämningar drabbar Ecuador",
+      "description": "Kraftigt regn har orsakat översvämningar i Ecuador och flera personer har dött. Särskilt drabbad är kuststaden San Vicente.",
+      "link": "https://www.svt.se/nyheter/utrikes/dodliga-oversvamningar-drabbar-ecuador",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-12-21T01:59:25+00:00",
+      "impact": false
+    },
+    {
+      "title": "Växande fattigdom i Ukraina – pensionärer köar för mat",
+      "description": "Fattigdomen i Ukraina har fördubblats sedan Rysslands fullskaliga invasion, enligt Världsbanken. Omkring 41 procent av befolkningen lever nu under landets beräknade existensminimum. Stigande matpriser och låga pensioner gör att allt fler söker hjälp för att få mat på bordet. I huvudstaden Kyjiv vittnar hjälporganisationer om ett växande behov, där inte bara pensionärer och hemlösa utan även barnfamiljer söker sig till soppköken.",
+      "link": "https://www.sverigesradio.se/artikel/9368887",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-21T01:56:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Åtta personer döda efter skjutning i Colombia",
+      "description": "I Colombia i Sydamerika har minst åtta personer dödats i en skjutning och ytterligare sju har skadats, rapporterar AFP. Två av dödsoffren var minderåriga. Det var tidigt på söndagsmorgonen som beväpnade gärningspersoner öppnade eld mot en folksamling i regionen Risalda i landets kaffedistrikt. Flera kriminella grupper och knarkkarteller är verksamma i området. I år har minst 122 dödliga attacker utförts i Colombia, enligt ett fredsinstitut.",
+      "link": "https://www.sverigesradio.se/artikel/9368897",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-21T01:55:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Flera döda i skjutning i Colombia",
+      "description": "Minst åtta personer har dödats i en skjutning i Colombias kaffedistrikt. Två av dödsoffren var minderåriga.",
+      "link": "https://www.svt.se/nyheter/utrikes/flera-doda-i-skjutning-i-colombia",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-12-20T23:38:27+00:00",
+      "impact": false
+    },
+    {
+      "title": "”Spårvagnarnas Volvo” ersätter Sovjetvagnar - Svenska Dagbladet",
+      "description": "”Spårvagnarnas Volvo” ersätter Sovjetvagnar Svenska Dagbladet",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hbDJ0eGlST3ZaUEwxRU12MURsaG53WGxrYmhhSE1HY2E1dERRUmpYU1oxS3VLd2xUMVRiZ3VxTVdDTnlPaEhNWVdIX0w?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
@@ -12,7 +48,7 @@
     },
     {
       "title": "USA väntas införa restriktioner för export av mikrochip",
-      "description": "I USA har senaten röstat för att införa restriktioner för export av mikrochip. Syftet är att förhindra export till Kina och de tre förslagen, som stöds av både demokratiska och republikanska senatorer, går nu vidare till representanthuset för en omröstning som väntas ske under måndagen. Förslagen kommer i kölvattnet av misstankar om att chip från Nvidia - vars vd haft en otrohetsaffär med en misstänkt kinesisk spion - har hamnat i Kina.",
+      "description": "I USA har senaten röstat för att införa restriktioner för export av mikrochip. Syftet är att förhindra export till Kina och de tre förslagen, som stöds av både demokratiska och republikanska senatorer, går nu vidare till representanthuset för en omröstning som väntas ske under måndagen. Förslagen kommer i kölvattnet av misstankar om att chip från Nvidia – vars vd haft en otrohetsaffär med en misstänkt kinesisk spion – har hamnat i Kina.",
       "link": "https://www.sverigesradio.se/artikel/9368869",
       "source": "Ekot",
       "category": "Sweden",
@@ -722,6 +758,15 @@
       "impact": true
     },
     {
+      "title": "Federal debt tops $40 trillion. Here's what it means for your wallet - ABC News - Breaking News, Latest News and Videos",
+      "description": "Federal debt tops $40 trillion. Here's what it means for your wallet ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY0ZxQzFWdUZnWEdMeFFScDdLYVpfRkZpNEZidkdtWHIybHdNemE1c3RudTdwbWtnbHJnZmd6cHNvLUNXU1ZkRzA3NE1LeVJnYll5NmpqeTNRdGZ0a0c5R3F0bVhOWk4wS0M1bUpTNFk5S0hCWHRNY0lBREdsb0l0VlFmV0VnaDFRRm1kOFlXb3p1WTNQ0gGaAUFVX3lxTE9sZ3Fpb1FscnNRVVZGRmdQd0JIZ0tNaV9KZjFjSzVFb3ZCTWVEVDF4bHM5SmFtZk4tYkpDRXM1XzRhaHVFTTJxeWRfdFQ0SWZfSlVVd1E3RnJlRktMMS1jb2htSDYxTkpLemZ2VDluZUZmZ0xnS2ZkdU81WXdEeWQ1dUJUOGZxNkx0T0V5Ql9sZHgzRzN6aGdmcVE?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-19T23:25:10+00:00",
+      "impact": false
+    },
+    {
       "title": "Last Volkswagen Beetle drives into the sunset - Yeni Safak English",
       "description": "Last Volkswagen Beetle drives into the sunset Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUVFemRoYkw2b1dXbDRRYWV4MzNCY0pKTlJBNS1NSFVDd3BDQUdmQVUxVTZpeExLVWk4ZGlRSGJmN3pFMUc1RGNOTEVFUU1DdW8zSDNHUWtrMzFTNUp6WGpjcHpJU3dTaHhTTUprbjlNSlZSeHRtcXctT1JLc0JqTjRrblRoMFI5Tk9ENmEwbkVrVTQ?oc=5",
@@ -1217,8 +1262,8 @@
       "impact": false
     },
     {
-      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg",
-      "description": "Charting the Global Economy: ECB, BOJ Raise Interest Rate Bloomberg",
+      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
+      "description": "Charting the Global Economy: ECB, BOJ Raise Interest Rate Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -3044,6 +3089,15 @@
       "impact": false
     },
     {
+      "title": "Global Economic Outlook: December 2026 - S&P Global",
+      "description": "Global Economic Outlook: December 2026 S&P Global",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHZkYzFtSndJcVRwMnhLay14aEY2M2NFOFZJeGJJNW5GdDNTN3pqRlU2b3lQclhWWWRVY2xvN0Y4NU1ld25FaTZWMjlEZE95U3RFenhmZWVGc2w0R2VnbEdscm4tcUhjNzFNdE11ZGQxT2toOUplUHVqYlJueWdZZUJtd1BCUl9LNmVpVlBKSmZmMm5nY3hfcjRmYzdyTDd2VkhRNVUtVGdWUVUxX1JqQm9WMWYwS0k?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-18T00:14:05+00:00",
+      "impact": false
+    },
+    {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -3890,15 +3944,6 @@
       "impact": false
     },
     {
-      "title": "Pustervik och Nefertiti räddas - Aftonbladet",
-      "description": "Pustervik och Nefertiti räddas Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1VpSTAtMlJuaWJUZ0FRZXRHcXp1d1pMSEZFZ21rOE1nVmEtUEJ0Nmp2VTFLekdsV3FkeEhxcTdfRzJ5b0p2SzNaV3EzNlNkMzB5NlRHbW9CUnFQOG56QVdxUDltczNGbFN0dFJDSlNycUJwTkR3ckozc1IwSlRVTWw4M0xhWFF0cGwydHgtOGpMRXNzaWgzWVBnMnZ4ZmhQMVE?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T14:00:00+00:00",
-      "impact": false
-    },
-    {
       "title": "Landsbygdsdebattören om de tomma lägenheterna: \"Lika bra att de rivs\" - Hem & Hyra",
       "description": "Landsbygdsdebattören om de tomma lägenheterna: \"Lika bra att de rivs\" Hem & Hyra",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlpJYlE1SWZOZG9EcnBmcVhsdGNnbWhhZW1INzdrdEc0VDhZUTBzb0p3RFdiLXowbGhSTW1wejFrdUFPSXh4UHNTcGdWYnpjLXZkdW5mMHMyeDNpUmRhcWY0eVhibkVFd1VBNWFKcm5vZWhmcVdTNXdIRS1Ib0Y4dGVEZW5zeGduZEdzMnVfM3o2NldYWlJsWUs2RGlIMjA?oc=5",
@@ -3913,6 +3958,15 @@
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "source": "Google AI Blog",
       "category": "Tech Radar",
+      "published": "2026-12-17T14:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Pustervik och Nefertiti räddas - Aftonbladet",
+      "description": "Pustervik och Nefertiti räddas Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1VpSTAtMlJuaWJUZ0FRZXRHcXp1d1pMSEZFZ21rOE1nVmEtUEJ0Nmp2VTFLekdsV3FkeEhxcTdfRzJ5b0p2SzNaV3EzNlNkMzB5NlRHbW9CUnFQOG56QVdxUDltczNGbFN0dFJDSlNycUJwTkR3ckozc1IwSlRVTWw4M0xhWFF0cGwydHgtOGpMRXNzaWgzWVBnMnZ4ZmhQMVE?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
       "published": "2026-12-17T14:00:00+00:00",
       "impact": false
     },
@@ -4445,60 +4499,6 @@
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-12-17T08:30:13+00:00",
-      "impact": false
-    },
-    {
-      "title": "Johannes Nyholms Weird Elliot inviger den 50:e Göteborg Film Festival - Göteborg Film Festival",
-      "description": "Johannes Nyholms Weird Elliot inviger den 50:e Göteborg Film Festival Göteborg Film Festival",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0doQ1RrMVhQZ1VxM2xSV0U4WWRrNG9aaHVTQlZSTHRQOU1XbDNTR3VqYXJ1U2JpTlV1QTNud3N0ZlEtanNCVFlpWXotbi14UHl0VlBiblpVd0owNTJLZUM1SjhxNUoxa1NEUXdhSDZLZGlqanhmN2doNEhwTTlYMi1YQjNhRlBkNldqcVVnZmw1Zw?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T08:23:43+00:00",
-      "impact": false
-    },
-    {
-      "title": "Amazon RDS for Db2 now supports CloudWatch Database Insights",
-      "description": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating system metrics. This helps you find and fix performance problems faster. Standard mode provides the core performance monitoring you need to see database load and its main causes. Advanced mode adds features such as slow SQL q",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-17T08:09:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "NCC har färdigställt vattenvärlden Oceana i Göteborg - Cision News",
-      "description": "NCC har färdigställt vattenvärlden Oceana i Göteborg Cision News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTVoSy1GdDhSVDV4WlVIbkdBWncxSngzd3JEYmlZM1VONElzLTJhc2FNazRPLWU0a1pzSVdJVmxuNnJIbzZYQnF1X2lHV25BaE5rYmhzbmNQbEpTOXdmbnV0NVV0U2FGRkxSc2dsd21rZ0RKSEpLTGNZTmtiOE9od3hqUnFiWTA3TTlRUFJMRVBOUzdfUEFibmx3?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T08:09:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kungälvsföretag har stenlagt den nya centralstationen - Kungälvs-Posten",
-      "description": "Kungälvsföretag har stenlagt den nya centralstationen Kungälvs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbWMyekc1NjJZUXZBZV9tamF5NTJrZ0RjY2ZtbENKS0JBeGk5dmxqU1RKcXFKelNoRVRiR0ZhMVQ4dm9VbmlXcHRlUDJFTjJ5Qy1GTmhaOHVrMDR6SV9zajUzaXRhUnBJRmlxRmV4MzhtanBKQy1Pa1RDZ0k3dTRuME5NOG1tTDZOLXh0cDZSTno5QjVCQ0huaDU2YURLUlNYZ3FFcHJHUEtFZnpRcnk5YzdPSUoyR2NYdm13S09Wc25vbEVaZnVB?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T08:04:44+00:00",
-      "impact": false
-    },
-    {
-      "title": "Filmen Weird Elliot inviger Göteborg Film Festival - Sveriges Radio",
-      "description": "Filmen Weird Elliot inviger Göteborg Film Festival Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXllX0RpUi0zNkZaclpuMFIzT0JmczFkZWl5UWkyLWRQTEJUYUE1dGxzaG8wZEFjNGVRYWpQLWp3TnZvZndmN0dNb0JwTWFJOHltMzVjM1NlaWs1OVAtSG9zY3BZeGFuRDI1dVN2VTVpcHdvU055TVpxUGlhSFluTHp2N0JVSGlqaVRTczlfT3M?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-17T08:00:36+00:00",
-      "impact": false
-    },
-    {
-      "title": "Amazon Polly adds 6 new languages and eleven new voices to the Generative engine",
-      "description": "Today, we are announcing the general availability of 6 new languages and eleven new voices on the Amazon Polly Generative engine. Each new language comes with one voice: Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane), Turkish (Burcu), and Catalan (Arlet). While Turkish (Burcu) and Catalan (Arlet) exist in Neural engine, Slovak (Lubomír), Galician (Tereixa), Hungarian (Gergely), Basque (Maitane) are net new languages to Amazon Polly. The other five new voices are in B",
-      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/polly-adds-six-languages-voices/",
-      "source": "AWS What's New",
-      "category": "Tech Radar",
-      "published": "2026-12-17T08:00:00+00:00",
       "impact": false
     }
   ],
