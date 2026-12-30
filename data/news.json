@@ -1,13 +1,265 @@
 {
-  "updatedAt": "2026-12-29T18:53:54.658606+00:00",
+  "updatedAt": "2026-12-30T00:45:01.706712+00:00",
   "articles": [
+    {
+      "title": "Över 40 döda i lastbilskrasch i Nigeria",
+      "description": "Minst 41 personer har dött och över 70 skadats efter att en lastbil kraschat i delstaten Niger i norra centrala Nigeria, uppger landets myndigheter under tisdagen.",
+      "link": "https://www.svt.se/nyheter/utrikes/over-40-doda-i-lastbilskrasch-i-nigeria",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-12-30T00:13:56+00:00",
+      "impact": false
+    },
+    {
+      "title": "Åklagare vill stoppa Holmes försök att riva upp domen",
+      "description": "Åklagare i USA vill stoppa grundaren till hälsoteknikföretaget Theranos, Elizabeth Holmes, nya försök att riva upp bedrägeridomen mot henne, rapporterar AP. Holmes hävdar att åklagare undanhållit bevis om bolagets blodtester, men enligt åklagarsidan är argumenten redan prövade. Holmes dömdes 2022 för att ha lurat investerare och avtjänar ett tioårigt fängelsestraff i Texas.",
+      "link": "https://www.sverigesradio.se/artikel/9373252",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-29T23:49:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Ostronauktion i Göteborg gav 49 000 kronor till hemlösa - Sveriges Radio",
+      "description": "Ostronauktion i Göteborg gav 49 000 kronor till hemlösa Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlJnRnRTdVdwclBVd3lERTJXRjFXX0Vxc3lfM0dxVHppTGZpSlA1OHA2dUdNaHM1QUoxdzMtTFJ4cWdVNVF1VnFPdmN1am93MVRPanF5cy10aHpSYXBSSVVWSnN6ejJZd3g3ZVpRU3BBNVI3WWNHMTVDWG9pSWJPZUd3dnotamg1ekFoalBuWnpyc1cxVWZV?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T23:41:14+00:00",
+      "impact": false
+    },
+    {
+      "title": "Rysk robotattack mot Ukraina",
+      "description": "Ukrainas huvudstad Kyjiv utsätts ikväll för en rysk robotattack och det har hörts kraftiga explosioner. President Zelenskyj har varnat för att det kommande dygnet kan bli ytterst svårt eftersom Ryssland planerar omfattande attacker innan vapenvilan över nyårshelgen börjar gälla.",
+      "link": "https://www.sverigesradio.se/artikel/9373251",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-29T23:22:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Kvinna döms till fem års fängelse för våldtäkt mot barn - Sveriges Radio",
+      "description": "Kvinna döms till fem års fängelse för våldtäkt mot barn Sveriges Radio",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGdoamRIajh0cXlYTTRVaTFNR21lWDhBSmxCZER0UWpKS0hvQ25YellQUWM2WkZ4d1lFWFZuVGJzbVJYbW5fVUxxSF96b3Y3SDhMZy1Da2k0ZVd3MlZyVE1ONVMzU2xFM0NNdExZTmNaREVSd01pWGRFVUJvazdyTXhXZGxRM0pYOFJaWk1xQzR0WGJxUmY0?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T23:11:01+00:00",
+      "impact": false
+    },
+    {
+      "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+      "description": "Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request The post A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called appeared first on The New Stack .",
+      "link": "https://thenewstack.io/vercel-sdk-event-loop/",
+      "source": "The New Stack",
+      "category": "Tech Radar",
+      "published": "2026-12-29T22:55:45+00:00",
+      "impact": false
+    },
+    {
+      "title": "30-tal personer halshuggna i Moçambique",
+      "description": "34 män har hittats halshuggna i norra Moçambique, rapporterar CBS News. Männen uppges tillhöra en grupp kristna som kidnappades från en kyrka i början på december.",
+      "link": "https://www.svt.se/nyheter/utrikes/30-tal-personer-halshuggna-i-mocambique",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-12-29T22:14:38+00:00",
+      "impact": false
+    },
+    {
+      "title": "Så blir snöläget på populära skidorterna",
+      "description": "Den som firar nyår i fjällen ser ut att få gott om snö i skidbackarna, enligt SMHI:s mätningar. Snötäcket väntas ligga kvar över nyår och på vissa håll kan det komma några centimeter nysnö. Bland SMHI:s mätstationer har Östra Falmark i Västerbotten störst snödjup, med 71 centimeter.",
+      "link": "https://www.sverigesradio.se/artikel/9373234",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-29T21:16:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Polischefen: De utför mord mot betalning – men ser aldrig röken av pengarna",
+      "description": "Två tonårspojkar är häktade misstänkta på sannolika skäl för dubbelmordet i Tallkrogen. Max Åkerwall, polisområdeschef i Stockholm Syd, berättar i tisdagens Aktuellt att brottet följer många mönster. Han ser även tendenser till en eskalering i den våldsvåg som under senaste åren minskat i omfattning. – Den senaste tiden är det fler utförare som har nappat.",
+      "link": "https://www.svt.se/nyheter/inrikes/polischefen-de-utfor-mord-mot-betalning-men-ser-aldrig-roken-av-pengarna",
+      "source": "SVT Sverige",
+      "category": "Sweden",
+      "published": "2026-12-29T21:12:09+00:00",
+      "impact": false
+    },
+    {
+      "title": "Italiens regering splittrad – leveranser till Ukraina väntas dröja",
+      "description": "Italien väntas inte godkänna fler vapenleveranser till Ukraina före valet nästa år, enligt en regeringsföreträdare. Det rapporterar AFP. Frågan splittrar premiärminister Giorgia Melonis koalition.",
+      "link": "https://www.sverigesradio.se/artikel/9373239",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-29T21:10:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Democratic senators demand answers from Trump on Cuba | America News - Yeni Safak English",
+      "description": "Democratic senators demand answers from Trump on Cuba | America News Yeni Safak English",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLVI4ZkJuNDVKRjJDWmwxbkg2TmpFc2ltNlZpNFZWb0tSOEZ5dFJNQmVLYThtazRmUU45Q2NJYkZoNmYxZndJX0I5QVNSWTRkZHViT3BwZGJreDk0SkpJaUtRdHpSZ2o4UWxVY3BmR2lMUWdjdU0tVUR6aHVmZ1JTU3JiOVRtV1dqV1hBM2tobEdVR3JIZTJj?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T20:52:07+00:00",
+      "impact": false
+    },
+    {
+      "title": "Vance to meet Israeli security chief on Iran war | America News - Yeni Safak English",
+      "description": "Vance to meet Israeli security chief on Iran war | America News Yeni Safak English",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSnpfbEVOTFNOQ1dFQWdoRzdCNVJhbkg2YnIzU296emVlMGhBamV4blB1SzZydkY0am9QRkdyM3F5SElGUndGSnlDTmh6Vm00N2kwNUVMQzQtUE55WmNfQVFoMXBTZE1tSlZuZDJjN1VBZzlfSTdha1pwM0lPeWZrOTJOV0piekUzVDFlUmYtTHg?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T20:49:22+00:00",
+      "impact": false
+    },
+    {
+      "title": "Man öppnade brev med okänt pulver – tre till sjukhus",
+      "description": "En man fick irritation i halsen efter att ha öppnat ett brev med okänt pulver. Polisen utreder det som försök till grov misshandel.",
+      "link": "https://www.svt.se/nyheter/lokalt/vast/man-oppnade-brev-med-okant-pulver-tre-till-sjukhus",
+      "source": "SVT Väst",
+      "category": "Local",
+      "published": "2026-12-29T20:21:14+00:00",
+      "impact": true
+    },
+    {
+      "title": "France, UK Make Rare Break With NATO-Ally US Over Cuba Strikes at UN - U.S. News & World Report",
+      "description": "France, UK Make Rare Break With NATO-Ally US Over Cuba Strikes at UN U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNU1nc29JbGQxUE9UOUxQb1dCcnZJV1dPUTlRbU52c0VhclJvdG9DQVB1VEZWV29obl9GQlJ3SmwwQnlrYkhXdnNUand6bVk0NTh0dEljajNGNmV4RUV2RDd2cm1NT2lTOHZPNjB6ajNpS3d4WS0wUVZrQXlIZzJHb0tSVHc4US1SOVl4dDE1emFpOU1WNlBQVnRiaWVpUktDU19qRUR0Rk1aZ2tLZEpwaFJndkkySHAyWTRMaGJURGRvNmF5?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T20:06:36+00:00",
+      "impact": false
+    },
+    {
+      "title": "Varningen: Brottsligt att ge dina barn fyrverkerier inför nyår",
+      "description": "Föräldrar som ger fyrverkerier till sina barn under 18 år begår ett brott. Det är langning. Enligt Christian Brattgård, presstalesperson på Polisen i region Väst, är straffet för langning böter. Försäljning av pyroteknik till minderåriga är olagligt och kan i vissa fall ge upp till fem års fängelse. Även barnet kan få böter om polisen stoppar dem med fyrverkerier.",
+      "link": "https://www.sverigesradio.se/artikel/9372759",
+      "source": "P4 Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T19:56:00+00:00",
+      "impact": true
+    },
+    {
+      "title": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+      "description": "Amazon EC2 now allows customers to stamp their organization path onto Amazon Machine Images (AMIs), and use that path in Allowed AMIs to allowlist AMIs from an organization or organizational units (OUs). This makes it easy to enforce AMI governance at scale through a single configuration instead of managing a list of individual account lists. Customers can turn on organization path stamping, and EC2 will add the owning account's organization path on every new AMI created in that Region. This pat",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-29T19:50:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Falska poliser ringer äldre i Mölndal – varnade för mördare",
+      "description": "En bedragare som utgav sig för att vara en polis ringde upp en äldre kvinna i Mölndal och sa att en mördare rör sig i hennes bostadsområde. Polisen känner till fyra fall under tisdagen där äldre i Mölndal kontaktades inom loppet av några timmar. I ett av fallen kom bedragarna över kontanter och silverbestick. Polisen bedömer att risken är stor att bedrägeriförsöken fortsätter och uppmanar till vaksamhet.",
+      "link": "https://www.sverigesradio.se/artikel/9373211",
+      "source": "P4 Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T19:48:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Nyheter från dagen: 29 december",
+      "description": "Här är ett urval av händelserna i Västsverige från tisdagen den 28 december.",
+      "link": "https://www.svt.se/nyheter/lokalt/vast/nyheter-fran-dagen-29-december-4mj4hr",
+      "source": "SVT Väst",
+      "category": "Local",
+      "published": "2026-12-29T19:37:48+00:00",
+      "impact": false
+    },
+    {
+      "title": "Göteborgs toppolitiker om den egna karriären – och tipsen för att få jobb - Göteborgs-Posten",
+      "description": "Göteborgs toppolitiker om den egna karriären – och tipsen för att få jobb Göteborgs-Posten",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb0liam1OazRBRVNQY25UR1VnSENUVkRZTzR1UE5VRTZuNE1TR0FHM2VtMU5tYk81RmRTcDAxZEdISGZQZUpRRWVJUm01b1VqZHRZVk45aXVfRXZVYW42em1XYnU1bTZISjhwQU4xNVVtS0MtTXNGRGI0SmtSSWU5bThiSDRwZ0RSOXlzb0lVdHV2Q0YyalpmNzJ6MFBFbl9NeFBEbnA5UTZOWm5KQnJtdkZQX204elVOWEVGWVlFYy1ic3MxNWpTS0hCWW1uWTQ?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T19:37:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Det här är Monroedoktrinen",
+      "description": "Efter USA:s attack mot Kuba lyfte Donald Trump återigen upp den så kallade Monroedoktrinen. Det här i samband med att han skulle förklara varför USA gått till attack mot ett grannland. Hör utrikesreporter Trygve Ulriksen Skogseth om vad doktrinen innebär.",
+      "link": "https://www.sverigesradio.se/artikel/9373186",
+      "source": "Ekot",
+      "category": "Sweden",
+      "published": "2026-12-29T19:31:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Why has the US struck Cuba and what do we know so far? - BBC",
+      "description": "Why has the US struck Cuba and what do we know so far? BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T19:26:38+00:00",
+      "impact": false
+    },
+    {
+      "title": "Ukrainska krigsbarn beter sig som vuxna",
+      "description": "Miljontals barn i Ukraina kan behöva stöd av psykolog för krigstrauman. En uppmärksammad video med en familj under en kraftig attack visar ett psykologiskt fenomen: små barn som under stress beter sig som vuxna.",
+      "link": "https://www.svt.se/nyheter/utrikes/ukrainska-krigsbarn-beter-sig-som-vuxna",
+      "source": "SVT Utrikes",
+      "category": "World",
+      "published": "2026-12-29T19:22:36+00:00",
+      "impact": false
+    },
+    {
+      "title": "Trimmade A-traktor före dödskrasch – man i Göteborg åtalas - Borås Tidning",
+      "description": "Trimmade A-traktor före dödskrasch – man i Göteborg åtalas Borås Tidning",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZV04wejdXZU00cVVfRjlnNC1PZXZPeFZZRmREQ1dmR1d1Z2tGU0JTVWNibVNDZTY2ZEJzRm9DR1RhMVZNV0luMzAxX2YxdGRnVFRuYmtCLUJvaGc3OTdJcWJfOTcyYldzTzBZV3VTZ1dqaUJjZkZV?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T19:19:52+00:00",
+      "impact": false
+    },
     {
       "title": "Här kör ikoniska vagnen från Göteborg i Ukraina – så har den förvandlats - Göteborgs-Posten",
       "description": "Här kör ikoniska vagnen från Göteborg i Ukraina – så har den förvandlats Göteborgs-Posten",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdWNIc3BPYTdtQkl1RXBjNjFLYU5TdkdGZW84T3BneGdXMkFEeGtOSjFmTm1lSlFWWWltNDRwNG1kSHVaaTRwaVpLZDFpTmhBbDB2THcwZ0ViY09wYVRVckJrb29WQWhPVTBJb2p3S1lIeGRHZTRrSDd4MFhNRG8tNFAxTlBwMnJWWjVRcUxtS2t2TDVPcDYxYnVUdnFMeVd3RHMtVnJrbVVJS1ctRDlVU1UzSDdMaUQxVER3WQ?oc=5",
       "source": "Google News Göteborg",
       "category": "Local",
-      "published": "2026-12-29T18:47:24+00:00",
+      "published": "2026-12-29T19:04:08+00:00",
+      "impact": false
+    },
+    {
+      "title": "Tafsade på servitrisen – får böta 38 500 kr - Aftonbladet",
+      "description": "Tafsade på servitrisen – får böta 38 500 kr Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWdLOFJZbDdJVHVadzZFVzNYdTE3ci1fWDJrUzk1NVE2Mm85dFpuOExUVk9LT0RDTWRwWE5ic0gwRGJ1RDFwdHdmcGxZbFFXbmxxSVpmb2pmYUQwcFNKeUhLNnR0X1R0R0RleDliWFZEN1RMOHdhZGFoc3RTQWtodnI3SmRhZlN4SHM2LU5UaUYzSmF2QmVGbHl0bFZjeHc?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T19:00:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "UN Security Council airs condemnations but takes no action on Cuba strike as US defends it - WHEC.com",
+      "description": "UN Security Council airs condemnations but takes no action on Cuba strike as US defends it WHEC.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU1lxS3BHdE5iT3RxcTl3c01FS3B1UlVPUFZBVHY0dU9laUpQTDFqcW1fMUNKbFJycUM0SEQtN2IzQTdrTmVMb2FEZWtLaTRZa1dmOW96Mmk0V09QNDM4aGNEX0JRdW54NWZRQ0ljbFJVekUtUXAtbFM2OTdsbHhCZXlRcXNUT3EyZG5ZMW5QNGhuSXdqMExNc0dnVG9VX2E2Z1h3YjZpczYyeGRzT0t6TnhqSGVVWEJsZ3RlRVNkaVpFYWFlVGZiTUZvX2lTRHV3d1BXZk9KS3lNaDlfUEMxTGI0OTg?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T18:34:05+00:00",
+      "impact": false
+    },
+    {
+      "title": "Par lurade hotell på kvarts miljon: \"Litat på människor\" - PT.se",
+      "description": "Par lurade hotell på kvarts miljon: \"Litat på människor\" PT.se",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc2VFTV9zQzFBY3o3NkZFYUhrMGI2U3RROWhTM09qeWJ2RlI3aURLdkM4Z2xzTkthaDI1OXdFTXczMTRqTzFmeExOU1d2NGU3LWJDaDdtdFRvLXdHczdZNm1CYVFGdjJEZXZPRXhLTmo1ZE5XeW43RnVGNFZSZ0Z3R1E2ZHl4MHRRQTNyaFVLRHRlQ0d4NDJBT3BKUQ?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T18:30:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "description": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole",
+      "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "source": "Kubernetes Blog",
+      "category": "Tech Radar",
+      "published": "2026-12-29T18:30:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Sudanese army reinforces eastern front against RSF amid tensions with Ethiopia: Report - Anadolu Ajansı",
+      "description": "Sudanese army reinforces eastern front against RSF amid tensions with Ethiopia: Report Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUJhZ3pKUlhCUFZ2aWFzTU04T2JnRGhWLUM1S3B3MFZFNDBiNFV1Y1NMWW9VdTRGNFNYNlF1T0xLSzMtZnJBSFBlMFl6aFVjUFpLY2JLcEJJVWtWNF90cW9xUXI3ZXBpYzI4Q2RzQTctZ29zX2hWNTZ3aW9kU0dVQmZPZ1g2LTY4Ym9hSnl0MTNOcEpfcVpkM0VwckhmQXVWV1ZaaEE5MUpSUEhhbjltZnNvX0x3cGJ1WWdpZEZEeWg0Tk0?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-29T18:27:17+00:00",
       "impact": false
     },
     {
@@ -20,6 +272,15 @@
       "impact": false
     },
     {
+      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
+      "description": "Amazon Connect Customer now lets contact center administrators disable After Contact Work (ACW) for individual agents, so an agent moves straight to the next contact as soon as one ends and the contact center runs leaner operations. Previously, ACW applied to every contact, with no way to skip it or let agents enter it only when needed. Administrators can now also let agents manually request ACW with a configurable timeout when follow-up work is needed. For example, an agent handling routine, hi",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-29T18:00:00+00:00",
+      "impact": false
+    },
+    {
       "title": "Dyra delikatessen auktioneras ut – ger frukost till hemlösa",
       "description": "240 ostron auktionerades ut på Göteborgs Fiskauktion på tisdagsmorgonen, till förmån för välgörenhet. 49 000 kronor håvades in och går till Räddningsmissionen. ”Det betyder jättemycket. Den här typen av gåvor gör ju att vi kan driva våra verksamheter”, säger Maria Fabiansson arbetar med företagssamarbeten på organisationen. Summan kommer räcka till två tusen frukostar till hemlösa i Räddningsmissionens frukostcafé, där de kostar 25 kronor.",
       "link": "https://www.sverigesradio.se/artikel/9372857",
@@ -27,15 +288,6 @@
       "category": "Local",
       "published": "2026-12-29T17:57:00+00:00",
       "impact": true
-    },
-    {
-      "title": "Ostronauktion i Göteborg gav 49 000 kronor till hemlösa - Sveriges Radio",
-      "description": "Ostronauktion i Göteborg gav 49 000 kronor till hemlösa Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlJnRnRTdVdwclBVd3lERTJXRjFXX0Vxc3lfM0dxVHppTGZpSlA1OHA2dUdNaHM1QUoxdzMtTFJ4cWdVNVF1VnFPdmN1am93MVRPanF5cy10aHpSYXBSSVVWSnN6ejJZd3g3ZVpRU3BBNVI3WWNHMTVDWG9pSWJPZUd3dnotamg1ekFoalBuWnpyc1cxVWZV?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-29T17:56:39+00:00",
-      "impact": false
     },
     {
       "title": "Kvinna våldtog tonårspojke – aktiv på pedofilforum på darknet",
@@ -57,7 +309,7 @@
     },
     {
       "title": "Så säger vi 2027 – uttal av årtalen kan ha förändrats",
-      "description": "Snart tjugo tju-sju eller tjugohundra tjugosju? Hur vi uttalar årtal, kan ha förändrats enligt språkforskaren i nordiska språk, Susanna Karlsson, vid GU. Ekot frågade några på stan i Stockholm om hur de kommer att uttala det nya året. ”Tjugo tju-sju, är lättare än tjugotusentjugosju, det blir för långt”, säger Hugo Fisherström till Ekot.",
+      "description": "Snart tjugo tju-sju eller tjugohundra tjugosju? Hur vi uttalar årtal, kan ha förändrats enligt språkforskaren i nordiska språk, Susanna Karlsson, vid GU. Ekot frågade några på stan i Stockholm om hur de kommer att uttala det nya året. ”Tjugo tju-sju, är lättare än tvåtusentjugosju, det blir för långt”, säger Hugo Fisherström till Ekot.",
       "link": "https://www.sverigesradio.se/artikel/9373145",
       "source": "Ekot",
       "category": "Sweden",
@@ -75,7 +327,7 @@
     },
     {
       "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
-      "description": "Anomaly, the company behind the open source AI coding agent OpenCode, has introduced a new permission that lets AI agents The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack .",
+      "description": "Anomaly is the company behind an open source AI coding agent called OpenCode, which introduced on Tuesday, a new permission The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack .",
       "link": "https://thenewstack.io/opencode-code-mode-api/",
       "source": "The New Stack",
       "category": "Tech Radar",
@@ -120,12 +372,12 @@
     },
     {
       "title": "Flera länder rasar mot USA: ”Brott mot folkrätten”",
-      "description": "FN:s säkerhetsråd håller ett extrainsatt möte om USA:s attacker mot Kuba. Generalsekreteraren António Guterres beskriver attackerna mot Havanna som ett uppenbart brott mot folkrätten. ”Lagens makt måste väga tyngre än den starkes rätt”, säger FN-chefen. Kina och Ryssland fördömer attackerna, medan USA har fått stöd från regeringarna i Argentina och Colombia.",
+      "description": "FN:s säkerhetsråd har idag haft ett tre timmar långt extrainsatt möte efter USA:s attack mot Kuba. Kina och Ryssland fördömer attackerna, medan USA har fått stöd från regeringarna i Argentina och Colombia. Länderna lyckades inte enas om någon resolution, eftersom USA är en rådets permanenta medlemmar med vetorätt.",
       "link": "https://www.sverigesradio.se/artikel/9373144",
       "source": "Ekot",
       "category": "Sweden",
       "published": "2026-12-29T17:10:00+00:00",
-      "impact": true
+      "impact": false
     },
     {
       "title": "The latest on U.S. strikes on Cuba - PBS",
@@ -134,6 +386,15 @@
       "source": "World English",
       "category": "World",
       "published": "2026-12-29T17:00:41+00:00",
+      "impact": false
+    },
+    {
+      "title": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
+      "description": "Amazon Relational Database Service (Amazon RDS) Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service (KMS) key than the blue environment. You can use this to encrypt an unencrypted database with an AWS managed key or a customer managed key, or to change an encrypted database from one KMS key to another. Previously, changing the encryption configuration of a production database meant taking a snapshot and restoring it with a different KMS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
+      "source": "AWS What's New",
+      "category": "Tech Radar",
+      "published": "2026-12-29T17:00:13+00:00",
       "impact": false
     },
     {
@@ -191,8 +452,8 @@
       "impact": false
     },
     {
-      "title": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba - PBS",
-      "description": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba PBS",
+      "title": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
+      "description": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting PBS",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5",
       "source": "World English",
       "category": "World",
@@ -236,6 +497,15 @@
       "impact": false
     },
     {
+      "title": "New survey exposes critical gap in enterprise security. - Omaha World-Herald",
+      "description": "New survey exposes critical gap in enterprise security. Omaha World-Herald",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTlTYnJRUUJFYnV0QkRhMWYtbmU2YXBTU2dHWWtUYkUzQ3dvdXdBdVdJTEJmazZoS3JWSzJxSHF0bjRIV0FydTZpTlZlVkprRWxnYkVZcXJ2WmJfaDVBNG9DM1h3VHliQTBtNXFZeHBzR25pc1ZvblpsOUJFTzIySmgyVUFkQnNuU3J4N1RxUmtHY1BGTGFaWDdMMmUtRGF3S2w0Sw?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T15:35:06+00:00",
+      "impact": false
+    },
+    {
       "title": "Dödade 55 hamstrar – tjänade över 650 000 kronor",
       "description": "En 36-årig man i Japan döms till 18 månaders fängelse efter att ha dödat minst 55 hamstrar och sålt filmer på djurplågeriet, rapporterar BBC.",
       "link": "https://www.svt.se/nyheter/utrikes/dodade-55-hamstrar-tjanade-over-650-000-kronor",
@@ -272,8 +542,8 @@
       "impact": false
     },
     {
-      "title": "Sweden to Deepen Stegra Analysis Before State Support Decision - Bloomberg.com",
-      "description": "Sweden to Deepen Stegra Analysis Before State Support Decision Bloomberg.com",
+      "title": "Sweden to Deepen Stegra Analysis Before State Support Decision - Bloomberg",
+      "description": "Sweden to Deepen Stegra Analysis Before State Support Decision Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3lxUV9iWlhCMDF5RHNXWjFiaUVldThtN2FnaVF0bkdBbzlrRTdCblB0VGpReW5ldFNqR3RpODVWWFBDaDdud0pTSEhFcXhwX0xkV001Mng2cGJmcGhXWEJweUNJRHk0ZUpObUFTcjhFQmQ0LU4zejBNQ1I2MFZnUG56QzJvbXBQVUR2d2pNbDNKT29CeWFVRHZsb0dQalhicUhNLUNZdHI0QmdFNko1Qy14VQ?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -389,6 +659,15 @@
       "impact": false
     },
     {
+      "title": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say - Reuters",
+      "description": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkIwWkZRUXBRN0VDdzB4TjBSMUs3NUQ4NEQ2M3dacmhDWV9iSDF3TGQyd0RQaXlZWUxZX01UbXd3OWNycXlqRmV0d1BlV1ZVRmc5NVNRU2dyNXFXSXo1ZDF5UFhLWVNuWkNhSXEyd2JIZzlLZ0NhZUd1RHhSTXNkWWluX2lVQkJjTUJhYU82VUlkeF8tdGpVdTlkdmtvbU5aRDdPUmpma1hsYXd4SzB2X2lDUHA5cURPcy1nUGQ2WHJhTEdB?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-29T13:32:12+00:00",
+      "impact": false
+    },
+    {
       "title": "Kubas påstådda drönarhot sågas: ”Kunde ha köpts på Ebay”",
       "description": "USA:s officiella anledning för attacken mot Kuba var landets drönar- och missilprogram, men de presenterade bevisen för hotet sågas nu av en rad internationella experter. – Det här ser ut som drönare som kunde ha köpts på Ebay, säger Jennifer Kavanagh vid tankesmedjan Defense Priorities till ABC News.",
       "link": "https://www.svt.se/nyheter/utrikes/kubas-pastadda-dronarhot-sagas-kunde-ha-kopts-pa-ebay",
@@ -431,15 +710,6 @@
       "source": "SVT Sverige",
       "category": "Sweden",
       "published": "2026-12-29T12:36:23+00:00",
-      "impact": false
-    },
-    {
-      "title": "Styvpappa erkände våldtäkt på sexåring - Aftonbladet",
-      "description": "Styvpappa erkände våldtäkt på sexåring Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1pVMEJPaHd4Qk9aY1RyNWZmQi1qazN3UzMzTGVKX2ZTZmhsYkJDeTVIUEtLOGlWdWxfSVdBRUhXRF8zU0JBeFpwVW0xRkhHeDJRNjlqZWRNTEM0RDBPYTA0VjBaUGpwRXZXTEEtSi1jWFlSZWxVdGFEdU1TZEZTRkVVbno0cVhXaWx2b0hWYlVXT21HS012TmZqN2M0SE1F?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-29T12:23:47+00:00",
       "impact": false
     },
     {
@@ -704,6 +974,15 @@
       "impact": false
     },
     {
+      "title": "Ny tränare klar för IFK Göteborg - Aftonbladet",
+      "description": "Ny tränare klar för IFK Göteborg Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2EzWnYyTVlIaGs1dzN6U3N0X2MtNzgxamJNcE9tdFRlMEhnYVV1dm42cy1rSVlnWjBQLWJpemdIMFVDaUZDSGl0YnBJc2FuWC1qaXdvZ3c3MXVreHVLRDZNMW9SVFQ5U3YtZjdtekJiS0RDS1VCWE8yRkw3ZFo2SVZpLWJsTVlr?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-29T08:33:54+00:00",
+      "impact": false
+    },
+    {
       "title": "Nexi discloses cybersecurity incident involving 42,000 transactions - Yeni Safak English",
       "description": "Nexi discloses cybersecurity incident involving 42,000 transactions Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTJMSGZZRFQzaWYyQW1QTTMycy1oWFRxNnE3LXl3OW5UR3h6S2pvV2tpdVk1NkZGMVlPZE1aUkg4SlVMbkYwMnpmZzI0X3dXOEh4bjhDbjlDQl9KelBGWnpNTjVtTkx3T3lWNU9PR05NUHc3WG4ybDh5UHVsbWo1MklqaGdUbzJ2MXVfdEFxekVPbnN2Ty14YkdpNUNKSy16VXRGRERQcXB1Nmc1dUdn?oc=5",
@@ -728,6 +1007,15 @@
       "source": "SVT Utrikes",
       "category": "World",
       "published": "2026-12-29T07:40:58+00:00",
+      "impact": false
+    },
+    {
+      "title": "Russia is targeting London's global finance hub, experts say, and it could impact \"ordinary American citizens\" - CBS News",
+      "description": "Russia is targeting London's global finance hub, experts say, and it could impact \"ordinary American citizens\" CBS News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlBBdHZwdUZUZXJjaW5JSHJ3Slg2cW9hbzBMT3JyMDM0UjBSd2thR2l4VWhoSGl3NVFpU2N0NDBlOElFR0hNUUVGd2lVeDhuc3laVkkwSzV1Nl9uRkFGbG83UVZxVXRsUjhlZ3F6QktWdFM4MU5CMXJSSlFOWndLSkQwejJOSGhqeFhfaXhfS3I?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-29T07:25:23+00:00",
       "impact": false
     },
     {
@@ -809,15 +1097,6 @@
       "source": "Ekot",
       "category": "Sweden",
       "published": "2026-12-29T05:21:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Why has the US struck Cuba and what do we know so far? - BBC",
-      "description": "Why has the US struck Cuba and what do we know so far? BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-29T05:18:53+00:00",
       "impact": false
     },
     {
@@ -1019,15 +1298,6 @@
       "impact": false
     },
     {
-      "title": "Ethiopia–Sudan Relations in the Shadow of War - horn review",
-      "description": "Ethiopia–Sudan Relations in the Shadow of War horn review",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdW9RZXN3OF83UnJLZEhDZDhqRFc0Ym9xYlNhWFN0NGxOLWRMeDJLZjc5YzgwNThRQldOX3FkRWFETXBmdWZTZG5Wd2ZwM0hfLThUM21YdlZEWTlQQjlnT0VVQU1XLVN1Y3hEREJXT1NkbVdDUnpOaU55QjVvN0lyVTJjRHJpVEk?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-28T20:52:46+00:00",
-      "impact": false
-    },
-    {
       "title": "Kubas president: ”Vi kommer aldrig attackera USA”",
       "description": "Efter USA:s attack mot Kuba höll landets president Miguel Díaz-Canel ett tv-sänt tal, i vilket han underströk att Kuba inte söker konfrontation med USA. \"Ännu en gång bekräftar vi att Kuba aldrig kommer att attackera USA eller någon annan nation. Däremot så kommer vi aldrig att frånsäga oss vår suveränitet eller vår rätt att försvara oss\", sa den kubanska presidenten. Miguel Díaz-Canel riktade sig också till det amerikanska folket och sa att attacken borde ses som ett varningstecken för att dera",
       "link": "https://www.sverigesradio.se/artikel/9372530",
@@ -1091,6 +1361,15 @@
       "impact": false
     },
     {
+      "title": "Why international payment reliability matters in today's travel economy - www.thejournal-news.net",
+      "description": "Why international payment reliability matters in today's travel economy www.thejournal-news.net",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWlRiVVkzZUhPUW9ETDNwU1F3OVBjUl93am03V3NCTnVoRndfN2pHQWJ6RVh2Ni15UE51c1dnak5INjlZa0p1b0JNNFdneElNbzJGMERRUXh4Z1NZcGRQVVhqa2g1NW5DcFBWcmhaZHFWdHdpcV9BQU1kZXlKVmVhVXlUN3JCNzdwUHFJNEdzdVVseDNsUHlYT2NMSUFaOEJQSWd5cFZSanA4TWo4eUJsQkdPYnJ6RnlXTWxCWm5fOUF4by1YUFd6ZmlpemIyVjRjaEE?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-28T19:30:14+00:00",
+      "impact": false
+    },
+    {
       "title": "Ethiopia Accuses Egypt of Airstrikes in Sudan’s Kurmuk, Warns of Military Threat Near Border - ETBusinessView",
       "description": "Ethiopia Accuses Egypt of Airstrikes in Sudan’s Kurmuk, Warns of Military Threat Near Border ETBusinessView",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkFmRnB6MDY0QkVybldGR1I3ZERPcUdHWHVwV3lUYlY4ZXF2UkR2MV8tWHFwb3YyeUp1ekdTSFpTc25XX0FCX25tU1VMZEJzQ0FhazkyM1BFeG13N1VrMzNtelhuMElOY3ZCX1JjRW1lZTBMWnQ4X0FqMzlYbDctR0h2bmVmMzNMT3ZUeDJfOEg2TU5Pem85bXo4WDZwTTZIcEtHSWtDZXJpcVNyUHptcUJ2WFozaXNMV2s1eDc1eEhVek9UWldkTw?oc=5",
@@ -1124,6 +1403,15 @@
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-12-28T19:21:58+00:00",
+      "impact": false
+    },
+    {
+      "title": "What Cuba Has That Venezuela Doesn’t as Trump Launches Strikes - Newsweek",
+      "description": "What Cuba Has That Venezuela Doesn’t as Trump Launches Strikes Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lZ2dOdktkOUo3WTFoMUZneTdKek14TW5LQ05pLVp6QVpkZXROVXh5cjRjTVV4TWtYbWNvTVBfNGM2S3AzVEFBUDFGbGZvZUZ5ZnRSUmZEeEtRcHhwZlRwakVWY1dKM2h4ZWNkb01zYXpFbjhibnNXNWZpa25wYzA?oc=5",
+      "source": "World English",
+      "category": "World",
+      "published": "2026-12-28T19:10:00+00:00",
       "impact": false
     },
     {
@@ -1206,6 +1494,15 @@
       "category": "Sweden",
       "published": "2026-12-28T18:01:00+00:00",
       "impact": true
+    },
+    {
+      "title": "Styvpappa erkände våldtäkt på sexåring - Aftonbladet",
+      "description": "Styvpappa erkände våldtäkt på sexåring Aftonbladet",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1pVMEJPaHd4Qk9aY1RyNWZmQi1qazN3UzMzTGVKX2ZTZmhsYkJDeTVIUEtLOGlWdWxfSVdBRUhXRF8zU0JBeFpwVW0xRkhHeDJRNjlqZWRNTEM0RDBPYTA0VjBaUGpwRXZXTEEtSi1jWFlSZWxVdGFEdU1TZEZTRkVVbno0cVhXaWx2b0hWYlVXT21HS012TmZqN2M0SE1F?oc=5",
+      "source": "Google News Göteborg",
+      "category": "Local",
+      "published": "2026-12-28T18:00:00+00:00",
+      "impact": false
     },
     {
       "title": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters",
@@ -1304,6 +1601,15 @@
       "source": "Ekot",
       "category": "Sweden",
       "published": "2026-12-28T16:59:00+00:00",
+      "impact": false
+    },
+    {
+      "title": "Ethiopia–Sudan Relations in the Shadow of War - horn review",
+      "description": "Ethiopia–Sudan Relations in the Shadow of War horn review",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdW9RZXN3OF83UnJLZEhDZDhqRFc0Ym9xYlNhWFN0NGxOLWRMeDJLZjc5YzgwNThRQldOX3FkRWFETXBmdWZTZG5Wd2ZwM0hfLThUM21YdlZEWTlQQjlnT0VVQU1XLVN1Y3hEREJXT1NkbVdDUnpOaU55QjVvN0lyVTJjRHJpVEk?oc=5",
+      "source": "Ethiopia English",
+      "category": "Ethiopia",
+      "published": "2026-12-28T16:55:42+00:00",
       "impact": false
     },
     {
@@ -1883,15 +2189,6 @@
       "impact": false
     },
     {
-      "title": "DEBATT: Hade Jesus varit välkommen på Lidingö? - Expressen",
-      "description": "DEBATT: Hade Jesus varit välkommen på Lidingö? Expressen",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc012VkdSY0JDb3p1cENmSEtlTE54VF96bjlTNDZITEdGTzVQOEtCUjh6c3dnRzBFRXhGVzhSY2tlWXNjekU4a2VuaWxBZFR4WV9fTmJ1WVlPdk5seHBZMW5WSndXN2dJaUNnNTZUTFVxby11elZWYWdLNmtsd3JZd1g1aw?oc=5",
-      "source": "Sweden Regional",
-      "category": "Sweden",
-      "published": "2026-12-28T08:39:10+00:00",
-      "impact": false
-    },
-    {
       "title": "Ukraine claims Russia ‘significantly’ intensified military activities against Europe in 2026 | Asia News - Yeni Safak English",
       "description": "Ukraine claims Russia ‘significantly’ intensified military activities against Europe in 2026 | Asia News Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb1RyeE83a2VWNmFwd1lTSGVuQmhoeDdOaTkwQXNXOU5IZWpTX0lKQmVKc2Q2Y3JuRWZ6dGc2TzZCcDN3MTlkWDVSS0RMUTZCeXk0d2RNeEdfWjdvWElVdS1xSmZlU29DSVJZY2puc292Y2FhMDVfUGVDTG9KMTFPQkJ4aHpYRmgyNHRxT1RGbWF6V2dDQ3paVk9MakQ5cWhOMjl2NHU0Q0lvR0NDZWEzckFWYXRKWm85MEdydFNlN2tQd0d0N0RxUQ?oc=5",
@@ -1919,8 +2216,8 @@
       "impact": false
     },
     {
-      "title": "Sanders questions OpenAI CEO Altman's reported 'doomsday' preparations - Yeni Safak English",
-      "description": "Sanders questions OpenAI CEO Altman's reported 'doomsday' preparations Yeni Safak English",
+      "title": "Sanders questions OpenAI CEO Altman's reported 'doomsday' preparations | America News - Yeni Safak English",
+      "description": "Sanders questions OpenAI CEO Altman's reported 'doomsday' preparations | America News Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnhaaEx3czRXamQxZ0FxWG1JdUh1U2NqT2xDSGtHY0lKZHJ1OWp3Yk01WDZaZnA0ZW1VOXprUklmZVlfSVhtbzkxbU1GNFhFa0lpWHgtNHpfLVZ6elpaTTNVMUNyRW94eEtaOUFxWVBhMXRnbWh3Nzc1V2FhOHRZZnFYaDkyaGhXS29JdGhYR2YwN2R0b1JwbWpZMFRQcWJsQXVPNnQ4cTdRUQ?oc=5",
       "source": "Sweden English",
       "category": "Sweden",
@@ -2030,8 +2327,8 @@
       "title": "Trump calls Federal Reserve US’ ‘biggest and most dangerous enemy’ | World Economy News - Yeni Safak English",
       "description": "Trump calls Federal Reserve US’ ‘biggest and most dangerous enemy’ | World Economy News Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOakE0eTgxNmprMjlVZDFtN2g0X1NKWjRUWFRnbjYtMWxBaWRhdDRXQmpTT3NFM2lRVDhLN1d3VjdGV1A1UUsybzU0eGJ3SWRyUldyWEJ5MXpuNk40VllDdy1rOGIydU5PX1ExbDY1TUFsWWZTS19ralBZNXd6OU51dXdRWGxEVllJaVk4WkNacVVTeWZwOVIzaElHLWxKZTJpQ3pLbHNadw?oc=5",
-      "source": "World English",
-      "category": "World",
+      "source": "Sweden English",
+      "category": "Sweden",
       "published": "2026-12-28T07:27:33+00:00",
       "impact": false
     },
@@ -2057,8 +2354,8 @@
       "title": "Trump warns Iran is 'treading on very dangerous territory' | America News - Yeni Safak English",
       "description": "Trump warns Iran is 'treading on very dangerous territory' | America News Yeni Safak English",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTZNdC00ZkRTdUJmTmZKckJmSDNUTXR1YnhhdzZ2VlNMaW1FQkNjYXB0N29fRUduVkd0ZDdUSWdyZDhlVVhRUi1jRkt1ZWNtZkZtWGE2MjR0bU8tN0pvSFJieERrZmNCaU9vZ2d5MG9iR3U3WjRaNVZyZzlQQktHV0ZRRWhOMURoMEpESU8ycmg1ZkxRaG00ZmN5bw?oc=5",
-      "source": "World English",
-      "category": "World",
+      "source": "Sweden English",
+      "category": "Sweden",
       "published": "2026-12-28T07:26:02+00:00",
       "impact": false
     },
@@ -2276,15 +2573,6 @@
       "source": "Google News Göteborg",
       "category": "Local",
       "published": "2026-12-27T23:46:14+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ny tränare klar för IFK Göteborg - Aftonbladet",
-      "description": "Ny tränare klar för IFK Göteborg Aftonbladet",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa2EzWnYyTVlIaGs1dzN6U3N0X2MtNzgxamJNcE9tdFRlMEhnYVV1dm42cy1rSVlnWjBQLWJpemdIMFVDaUZDSGl0YnBJc2FuWC1qaXdvZ3c3MXVreHVLRDZNMW9SVFQ5U3YtZjdtekJiS0RDS1VCWE8yRkw3ZFo2SVZpLWJsTVlr?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-27T23:06:20+00:00",
       "impact": false
     },
     {
@@ -4211,294 +4499,6 @@
       "source": "SVT Utrikes",
       "category": "World",
       "published": "2026-12-25T16:13:51+00:00",
-      "impact": false
-    },
-    {
-      "title": "Alling: ”Avsiktligt eller ej – det är ytterst allvarligt”",
-      "description": "Efter robotkränkningen över Finland ska Nato förstärka luftförsvaret längs sin östra gräns, enligt generalsekreteraren Mark Rutte. Finlands president Alexander Stubb bedömer tills vidare kränkningen som oavsiktlig, medan flera experter varnar för ett kalkylerat ryskt test. ”Att roboten flög 20–30 mil in över Finland rakt mot ett stort vapenförråd väcker frågor om vad som egentligen låg bakom händelsen”, säger vår internationelle korrespondent Daniel Alling.",
-      "link": "https://www.sverigesradio.se/artikel/9371556",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T16:10:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "#Video_News :-Fires, civilian flight rock Ethiopia’s Metema; Sudan holds Addis Abeba responsible for cross-border attacks watch - Facebook",
-      "description": "#Video_News :-Fires, civilian flight rock Ethiopia’s Metema; Sudan holds Addis Abeba responsible for cross-border attacks watch Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdzNUYlM0R2w4MGpZeUFyaDIzZ3BQVFdKQU9OVmxoNFhKYmNYVWJDTjBXU0lycFMwT3Y4VWdwd085aTNfWXNhREhqWWdvTWdxLU43WkxWMmNwS1Z1a1phaHdhVDFoUjdJREd4Tm01LVR6Z3FVWUFEanBWd0hQbl9ncm1maHRCVXpORmdaUTJyTUpVX09JSC1yd01qSERuT2c2U0wzdTlUZDdnTWlmaDFsd3FpMXA0a082YVFrWkdOYmZkZnNRQzZLLVUtZXdRM2xCMjhYd2RfWkhxVzc0enhOZDhR?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-25T15:48:09+00:00",
-      "impact": false
-    },
-    {
-      "title": "Region Värmland bäst på att rapportera misstänkta biverkningar",
-      "description": "Genom att skapa en rutin som avlastar läkarna har region Värmland gått från att rapportera väldigt få läkemedelsbiverkningar till att rapportera i särklass mest i landet. ”Vi tar på oss att göra själva rapporterna så får de diagnostisera och hjälpa patienten”, säger Louise Bredberg som är arbetar som sjukvårdsadministratör och fyller i rapporterna för att läkarna ska slippa. 2025 stod region Värmland för nästan en fjärdedel av alla sjukvårdens rapporterade biverkningar till Läkemedelsverket.",
-      "link": "https://www.sverigesradio.se/artikel/9365414",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T15:30:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
-      "description": "Det är ”mycket sannolikt” att den kryssningsrobot som det finska försvaret sköt ner den 23 december var rysk, säger Finlands president Alexander Stubb. – En skarp kryssningsrobot i finsk luftrum i fredstid tillhör inte vanligheterna, säger överstelöjtnant Johan Huovinen.",
-      "link": "https://www.svt.se/nyheter/utrikes/experterna-om-nedskjutna-ryska-roboten-valdigt-allvarligt",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-12-25T15:27:08+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kidu Addis - Emalem Gojam - ኪዱ አዲስ - እማለም ጎጃም - New Ethiopian Amharic Music 2026 (Official Video) - YouTube",
-      "description": "Kidu Addis - Emalem Gojam - ኪዱ አዲስ - እማለም ጎጃም - New Ethiopian Amharic Music 2026 (Official Video) YouTube",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXRzJQbFpTQkhGUDBRTVBjTWczUWd2aXlJcThPeDJjNHY2WW5PR2ZmcWpLS015aS1VclZRWGh0S0ZuT0R0ejktY1Jxa0dUOXdzY2dXSDBJclFZV19f?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-25T15:00:06+00:00",
-      "impact": false
-    },
-    {
-      "title": "Julbad i Fiskebäck på juldagen i Göteborg - Sveriges Radio",
-      "description": "Julbad i Fiskebäck på juldagen i Göteborg Sveriges Radio",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ0x6Tk1QYTNIc3llQWdqajZFWVZZWU15T0JOclNqdXBzR0ljUS1ySUt2QzdDUkNkWGtVYzQ5UE43aWVpaDd5VVp2ZUozdHNBaDkxN2duRWYwYjBhT0htSXJfZWlXc2dqbXFyUUJOQUxMLUpYMEdUS2VRQlVTR2trV0ZzQzU?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-25T14:59:01+00:00",
-      "impact": false
-    },
-    {
-      "title": "Flera hundra deltog i julbadet i Fiskebäck – i fyragradigt vatten",
-      "description": "Julbadet i Fiskebäck i Göteborg genomfördes på juldagen för 12:e året. Temperaturen i luften och i havet var fyra grader. Badet genomförs i välgörenhetens tecken, i år till förmån för Ågrenska som stöder barn med sällsynta diagnoser, och deras familjer. Det berättar Jimmy Pervik som är en av arrangörerna",
-      "link": "https://www.sverigesradio.se/artikel/9371485",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-12-25T14:58:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kristna firar jul i Nasaret – försöker lägga oron åt sidan",
-      "description": "Palestinska kristna i Israel firar jul samtidigt som oron växer efter den senaste tidens attacker mot arabiska medborgare. I Nasaret samlades människor längs gatorna på julafton för att ta del av den traditionella julparaden. Maria, som firar jul med sin man och sina två barn, oroar sig för barnens framtid och funderar på att lämna landet. Men under julen försöker hon lägga oron åt sidan och fira för barnens skull.",
-      "link": "https://www.sverigesradio.se/artikel/9371541",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T14:54:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Felicia Hassan: ”Hade kunnat göra mycket stor skada”",
-      "description": "Föremålet som kränkte finskt luftrum i onsdags var mest troligt en rysk kryssningsrobot, sa Finlands president Alexander Stubb på en presskonferens på juldagen. ”Det har faktiskt aldrig tidigare hänt i Finland att en rysk kryssningsrobot flyger in och alltså skjuts ner över finländskt territorium”, säger Sveriges Radios Östersjökorrespondent Felicia Hassan i P4 Extra. Den ryska robottypen, KH-101, används flitigt i kriget mot Ukraina och hade kunnat göra stora skador om den hade träffat bebyggel",
-      "link": "https://www.sverigesradio.se/artikel/9371547",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T14:47:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Top 12 Business Trends To Watch For In 2027 - Forbes",
-      "description": "Top 12 Business Trends To Watch For In 2027 Forbes",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcW5FNlhYNHVwalFSazctaWlVRmp0TkdwRTNINS12N3ZoeU5TUFg1WFpwYUEzeHN6el8yaUQtQWFvZGk5X2NsTFVEUUI0aHM3V1N2dTJzVnBXVTVxVzVvSFV4QVc0a1hYNUo1Y0lXdllLRll5eFRMSVMtTWwwWWoyYmw4MUdMLVd0Q0hQYWtSU2FSVEY0YTVrYjFrLXZBUQ?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-25T14:12:29+00:00",
-      "impact": false
-    },
-    {
-      "title": "Three dead as Sudan army says RSF attacked from Ethiopia - RFI",
-      "description": "Three dead as Sudan army says RSF attacked from Ethiopia RFI",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMnhrWjNKNl9zLVVXd0ItMTFLVFNIRnRGNi1wNjQ2TnBzLS1TRVZfQVl4ZkprWGNfWW5UYVJlN3d3SlQ1OUl5NHBPZEltYVVjXzZRYi1fU0tYZ2ttVUp5OHVkaDczUUctOGdWSG1zejlIaTlEcEpVUklIV1ZCYVJzZmtiM1FBUzlObGhrNWp3NVNGNE15M0lxVTNR?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-25T14:03:30+00:00",
-      "impact": false
-    },
-    {
-      "title": "China warns of global economic chaos over US chip law - BBC",
-      "description": "China warns of global economic chaos over US chip law BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
-      "source": "World English",
-      "category": "World",
-      "published": "2026-12-25T14:01:20+00:00",
-      "impact": false
-    },
-    {
-      "title": "Detta kan du göra i Göteborg i mellandagarna - Göteborgs-Posten",
-      "description": "Detta kan du göra i Göteborg i mellandagarna Göteborgs-Posten",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPajBrVTRSVHR1NTBLNl9RZzR4Qklsc0xDV1JHZnVSSkpnelc5N0N4b2lZNnNoT0JBYl9Ial9mQ1N1NHBwMk02WTBvSHhjcXphUWZlRHlhb1VWeG1LaEtXZ2c2ay1lQ1VDMUhpYXU5U2dLTFllV0tfcTU1YmZ1aW5mZjkxanBHNkd5T280dUJJRm0xMTNFOHc1bHVXb2s2dEVsZ21SNGwybW4?oc=5",
-      "source": "Google News Göteborg",
-      "category": "Local",
-      "published": "2026-12-25T13:59:56+00:00",
-      "impact": false
-    },
-    {
-      "title": "Three dead as Sudan army says RSF attacked from Ethiopia - Africanews",
-      "description": "Three dead as Sudan army says RSF attacked from Ethiopia Africanews",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVQzdmtjUXBkTlFWLXRHTFNicW5hNlp6cTNCYm9aVVlYSWpwRmVUZlRDZlQyWEV0SzdZSVFJaEFrVjZ1WUtxQUt4ZHVPUEZkTVRIbVNNaEJzcFNKQnNWYmdMOW1NQ2tBcjhGdk16R09ubEtQRHh3QlFrZjNJbm5kUkdXalpBQmVuU1NJSDZ1RlZxeHRLeC1MLVJHUdIBoAFBVV95cUxPbUNmSDk4WWhUV0lvelpMV2tfMzZvcHRuYmpiTG84YkZjTlVqdURLR2pRYmhVYTZObnQteFB2QmtxQldDNmxaVUJrWG1qWDhwUXNrS2dXTEZWN2JBMW5idHk5QlBjLUphb0dkbUt1dGwxUktlYVhWUk9xYkFpM0YzLUltZ1ZTNzlUdzBiSmNnSExzQTBhNmxQd3l2WlpJM2Vp?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-25T13:57:54+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil - Middle East Eye",
-      "description": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil Middle East Eye",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOREI1MnFpZ0tEUEI1bTBIRDVLRHlleVBFNS0wcTRzMXFIeUtnc0JXOVl0N084YTZYMzRkWmZZR21iSW9uTWVMWWNRbTNxMHdMeHJzQXZGaDNTWXlmY2x4b1FUNkdqWUZELVZ1TGloX2FlOTNWUUJ3b0l4a1VKZ3dEcVUxdUEtR2FZUTMzbE9GU1FISTVjNVBxU0J1NGNGa2JvSnBz?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-25T13:26:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "#Video_News :- 12 injured after heavy weapon lands near police station in #Ethiopia’s #Metema watch - Facebook",
-      "description": "#Video_News :- 12 injured after heavy weapon lands near police station in #Ethiopia’s #Metema watch Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZGJ4LUQwZWV1VjhjaTloVWFQNkZuNk55Y2txVlB0OGRxVDR3b3MzYS05ZUhwZmk0a3FYR0dkMHhidTBUS19vaF9vUDdfaGZRdDc2RmczRFNRb1JvUERlYUR1TnFmdDNvdEEyWmZlczZmcUk4d2U4WEtkNENiU0NzbkhUamNNaWFzUExsOUpBNC1wdkNQekxSaGdxRlp5WExLM1dyVW5QWmJPMnQ1VjZpa05tUUhLeTdkWmVaenMwamg2N2xfcjNycXV0LXdwcnZfOXFFUjZQZmRUeFFfSFZF?oc=5",
-      "source": "Ethiopia Amharic",
-      "category": "Ethiopia",
-      "published": "2026-12-25T13:23:02+00:00",
-      "impact": false
-    },
-    {
-      "title": "Ethiopia Tells Sudan’s RSF Fighters to Stay Clear of Its Border - The Defense Post",
-      "description": "Ethiopia Tells Sudan’s RSF Fighters to Stay Clear of Its Border The Defense Post",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlNBeTdfa0l4U0RTN0hOMlRwQjZwcFhybmJHWFJRWlViN0JpYnJNRGFMWTRaT1pYcnA4aXJQUjBfUmJnX1pKcExjbHBCQlNKZE9TQ2tPTUlqUWRkUUFUT3pwRFlCclFDblVYaDlfTE9UZHdBcVE5UExESUpwM1BUclRMdVluYzVtLWdVVU5WcmJlRkVmSzF0WDJZSTRZYlRMYkdR?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-25T13:07:02+00:00",
-      "impact": false
-    },
-    {
-      "title": "When can you retire a signing algorithm?",
-      "description": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
-      "link": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-      "source": "CNCF Blog",
-      "category": "Tech Radar",
-      "published": "2026-12-25T12:30:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Skjutningarna halveras – för andra året i rad",
-      "description": "Fram till sista november i år har det varit 71 skjutningar i Sverige, enligt polisens siffror. Vilket blir andra året i rad som skjutningarna näst intill halveras. Manne Gerell, forskare i kriminologi vid Malmö universitet tror att ett bakslag kan komma. ”Det är ovanligt med en sån här kraftig minskning av skjutningarna på kort tid”.",
-      "link": "https://www.sverigesradio.se/artikel/9371530",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T12:21:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Stödet till Ukraina minskar i Polen: ”Det räcker nu”",
-      "description": "Stödet för Ukraina sjunker bland polacker. Det visar nya siffror från det Polen-baserade opinionsinstitutet Pollster Research Institute. Enligt undersökningen stöttas nu Ukraina av 55 procent av polackerna. Samma siffra för ett år sedan var 61 procent och 2022 låg stödet på över 90 procent. En som är kritisk är Warszawa-bon Maria. Hon tycker att Polen har tagit emot för många ukrainska flyktingar och skickat för mycket pengar till Ukraina, resurser som enligt henne borde gå till polackerna själv",
-      "link": "https://www.sverigesradio.se/artikel/9368973",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T12:14:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Sudan accuses RSF of launching attacks from Ethiopia - Al Jazeera",
-      "description": "Sudan accuses RSF of launching attacks from Ethiopia Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGJyUG9jTm0wOVF3OW9mbmtXTjRmWnJ0SURRVnBDNEk4OFdnQnlHanVYZUlTSS1lYlVKVFQ2N1JKeDhoMWRkNzNpbEstNzdsaUhtRWRxVUVNcjFnUGhqVHBEQl9qR2x0ZHBmazI0RHE4OGtWSGRjekVFejM0Qy1jWVVtbjE3RGk0ZEFzZ0lONVhfT3o3WWFhbjFqS19wSTFjeUhtVzNrd9IBrAFBVV95cUxQbmMyVHo3WWdob25FdnFSeEtuZHN4TkduYXQweTFsLTZjUUxJSFlqalpvUlk5RTBqd0tJU2NBQk9TOWFtNGpMLWwtT2hCclFsTG5VT3hiOGRNYkFHNXowTExtbnhaeVdrMks2ekl5M3VKN1FZV0w4c3pIMzg3cU1IeGc2eTVPU3Q5Y0VYUU90NkhoejRlSy1CMHhjZTNQV0dDcFZOdFNRUDRQd0NS?oc=5",
-      "source": "Ethiopia English",
-      "category": "Ethiopia",
-      "published": "2026-12-25T12:05:50+00:00",
-      "impact": false
-    },
-    {
-      "title": "Kungens jultal: Vi har utmaningar som inte stannar vid nationsgränser",
-      "description": "I kung Carl XVI Gustafs årliga jultal lyfter han bland annat kriget i Ukraina och de utmaningar den nya regeringen står inför. ”Säkerhetsfrågor och klimatförändringar kräver samarbete, ansvar och långsiktighet.”, säger kungen. Något annat som kungen berör, är hur saknaden efter personer som gått bort ofta gör sig påmind under årets slut. Utöver sin syster, prinsessan Désirée, nämner han bland annat den sjuttonåriga flickan som dödades i skoldådet i Fagersta – och en femtonårig pojke som sköts ih",
-      "link": "https://www.sverigesradio.se/artikel/9370014",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T12:01:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
-      "description": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
-      "link": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
-      "source": "CNCF Blog",
-      "category": "Tech Radar",
-      "published": "2026-12-25T12:00:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Prices of Christmas food in Europe: what has gone up and what has gone down - logos-pres",
-      "description": "Prices of Christmas food in Europe: what has gone up and what has gone down logos-pres",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXlPcGs0VU1hV2RPeVUzcktENFRUdmUzYWRhY3oyQm1OUTVmaUlybVhvaU1sSnlWazVqQTl3eGpQRnZ0Um9MYTkyR3htcHFyTEF5cndsenNFejdqcVZUSWZPME5kV3hoMHNjM29zT3dnRm16NjhEVXFoRkQ0SVRiR081VUpjZVptaUhFM3NLLXp1bVZHS2t2Q25VSUxYTElyelpQSWlZUVM?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-25T11:54:24+00:00",
-      "impact": false
-    },
-    {
-      "title": "Se kungens årliga jultal – ”medkänsla och humanitet förenar oss”",
-      "description": "Omvärldsläget, 80-årsfest och en ny regering – det är några av ämnena som kungen lyfter i sitt jultal. – Säkerhetsfrågor och klimatförändringar kräver samarbete, ansvar och långsiktighet i Norden, i Europa och i världen, säger Kung Carl XVI Gustaf.",
-      "link": "https://www.svt.se/nyheter/inrikes/se-kungens-arliga-jultal-medkansla-och-humanitet-forenar-oss",
-      "source": "SVT Sverige",
-      "category": "Sweden",
-      "published": "2026-12-25T11:48:29+00:00",
-      "impact": true
-    },
-    {
-      "title": "Ebba Busch (KD) kallar upp Rysslands ambassadör",
-      "description": "Efter uppgiften om att den farkost som sköts ner i finska Österbotten antagligen var en rysk robot som bar på sprängämnen, reagerar nu svenska regeringen. Statsminister Ulf Kristersson skriver på X att han, tillsammans med ledare för de nordiska och baltiska länderna, ”står i solidaritet med Finland”. Utrikesminister Ebba Busch beskriver kränkningen av Finlands luftrum som farlig och oacceptabel, och uppger att man i närtid kommer kalla upp den ryska ambassadören.",
-      "link": "https://www.sverigesradio.se/artikel/9371520",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T11:27:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Huovinen om misstänkta ryska roboten: ”Extremt allvarligt”",
-      "description": "Det var högst sannolikt en rysk kryssningsrobot som det finska flygvapnet sköt ner den 23 december, det uppger nu den finska presidenten Alexander Stubb. Överstelöjtnanten och läraren vid svenska Försvarshögskolan Johan Huovinen ser allvarligt på de nya uppgifterna. ”Det är den typen som vi har sett frekvent användas i Ukraina från rysk sida”, säger han.",
-      "link": "https://www.sverigesradio.se/artikel/9371517",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T11:27:00+00:00",
-      "impact": true
-    },
-    {
-      "title": "Distance Education in Turkey 2027: Study System, Admission Requirements and Registration Process - نيو ترك بوست",
-      "description": "Distance Education in Turkey 2027: Study System, Admission Requirements and Registration Process نيو ترك بوست",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU0FMM2ZtWG4ySDNldjJBOHJ2UlROY1NKVGR4MEJLdmtwVm5NRUs3YXhQTDgwVVdDdk9iVy1zeEowNU1aNDFGQkFaTXhUMjR0ZTd2aXo4LV9OVFlIV1k2RDJnamdTMVhQVDRwclNyYnZxSHBodlRYVWQ3U3JoOExMbWh5QVdIdnYwck1rSC1NeE9jbldRR1Rvc2kyM0NIUkcwZWN2Zlk1TWxEYVVpRFJaQ2NZQ0U0Q3FoVEFWR3VjQTlXcWJa?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-25T10:56:19+00:00",
-      "impact": false
-    },
-    {
-      "title": "Hunden får följa med in i matbutiken — åker i korgen",
-      "description": "Hunden får följa med in i matbutiken och sitta i en specialmarkerad korg. I snart ett år har personalkooperativet vid Järntorget i Göteborg tillåtit lugna hundar i koppel att följa med in i matbutiken. Genom att tillåta hundar vill butiken slippa stressade kunder och oroliga hundar på gatan utanför. P4 Göteborgs reporter Hasse Andersson testade konceptet med sin shih tzu Renaida och träffade då hundägaren Solveig. Livsmedelsverkets handläggare Alexander Sobestiansky jämför hundbesöken med vad ku",
-      "link": "https://www.sverigesradio.se/artikel/9366173",
-      "source": "P4 Göteborg",
-      "category": "Local",
-      "published": "2026-12-25T10:55:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Finska presidenten: Försvaret sköt ner rysk robot",
-      "description": "Finlands president Alexander Stubb uppger att det ”med mycket stor sannolikhet” var en rysk kryssningsrobot som det finska flygvapnet sköt ner i onsdags. – Vi har inga skäl, tills vidare, att anta att det rörde sig om en avsiktligt handling riktad mot Finland, säger Stubb.",
-      "link": "https://www.svt.se/nyheter/utrikes/finska-presidenten-forsvaret-skot-ner-rysk-robot",
-      "source": "SVT Utrikes",
-      "category": "World",
-      "published": "2026-12-25T10:49:35+00:00",
-      "impact": false
-    },
-    {
-      "title": "Finland: Troligen en rysk robot i finskt luftrum",
-      "description": "Föremålet som Finlands flygvapen sköt ner över norra Österbotten var med mycket stor sannolikhet en rysk kryssningsrobot med sprängämne, enligt president Alexander Stubb. Enligt Finlands ledning finns inget förhöjt militärt hot och inget tyder på att roboten avsiktligt riktats mot Finland. Ryssland har ännu inte besvarat Finlands begäran om information. Föremålet hittades sedan under torsdagen i Österbotten, men det var från början inte känt varifrån det kom eller om det var en drönare eller en ",
-      "link": "https://www.sverigesradio.se/artikel/9371505",
-      "source": "Ekot",
-      "category": "Sweden",
-      "published": "2026-12-25T10:47:00+00:00",
-      "impact": false
-    },
-    {
-      "title": "Former AIIB Chief Economist Warns: China's Over-reliance on Tech Fails to Heal Pandemic Trauma as Households Prioritize Saving - VOCO News",
-      "description": "Former AIIB Chief Economist Warns: China's Over-reliance on Tech Fails to Heal Pandemic Trauma as Households Prioritize Saving VOCO News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rdXpma1Flb1YxMmNFcnFaV0hzZGlqYU1rQ2xhYWJndmRqWC1BNVgyRlpKRVBqbHhRLWNSQ0kwci01cXlWSDFKWEZEcWtIM1kwRENxZ0l0RDZhOEFISWpkZ3ZfSm1rYTdGR3hmV01XWldiakx6a0ZwX1JpTQ?oc=5",
-      "source": "Sweden English",
-      "category": "Sweden",
-      "published": "2026-12-25T10:40:22+00:00",
       "impact": false
     }
   ],
